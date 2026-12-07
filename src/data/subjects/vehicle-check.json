@@ -139,12 +139,6 @@
       "usageNote": "Official exam brochure; section 3 'Controles' (p. 7) lists what the examiner expects for each random check."
     },
     {
-      "id": "src-photo-1",
-      "label": "Wikimedia Commons - Opel Corsa E Motorraum (KarleHorn, CC BY 3.0)",
-      "url": "https://commons.wikimedia.org/wiki/File:Opel_Corsa_E_Motorraum.JPG",
-      "usageNote": "Engine-bay photo; numbered markers added. Licence: https://creativecommons.org/licenses/by/3.0"
-    },
-    {
       "id": "src-photo-2",
       "label": "Wikimedia Commons - Engine oil dipstick (Dvortygirl, CC BY-SA 3.0)",
       "url": "https://commons.wikimedia.org/wiki/File:Engine_oil_dipstick.JPG",
@@ -155,12 +149,6 @@
       "label": "Wikimedia Commons - Autoreifen mit Verschleissanzeige (Quallyptus, CC0)",
       "url": "https://commons.wikimedia.org/wiki/File:Autoreifen_mit_Verschlei%C3%9Fanzeige.JPG",
       "usageNote": "Tyre tread photo with TWI marking; ring and number added. Licence: CC0 1.0"
-    },
-    {
-      "id": "src-photo-4",
-      "label": "Wikimedia Commons - Opel Corsa-e engine bay seen from top (Harald Linden, CC BY-SA 4.0)",
-      "url": "https://commons.wikimedia.org/wiki/File:Opel_Corsa-e_engine_bay_seen_from_top.jpg",
-      "usageNote": "Washer-cap photo; cropped, marker 5 added. Licence: https://creativecommons.org/licenses/by-sa/4.0"
     }
   ],
   "topics": [
@@ -1519,14 +1507,13 @@
       "correctOptionIds": [
         "a"
       ],
-      "explanation": "Nummer 1 is de oliepeilstok. Nummer 2 is de olievuldop. / 1 is the dipstick; 2 is the oil filler cap. Foto / Photo: KarleHorn, CC BY 3.0, Wikimedia Commons (nummers toegevoegd / numbers added).",
+      "explanation": "Nummer 1 is de oliepeilstok. Nummer 2 is de olievuldop. / 1 is the dipstick; 2 is the oil filler cap. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
       "sourceUrls": [
-        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-controleer-ik-het-oliepeil-van-mijn-auto",
-        "https://commons.wikimedia.org/wiki/File:Opel_Corsa_E_Motorraum.JPG"
+        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-controleer-ik-het-oliepeil-van-mijn-auto"
       ],
       "image": {
-        "src": "/images/vehicle-check/engine-bay-photo.jpg",
-        "alt": "Photo of a real engine bay (Opel Corsa E, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap (yellow), 3 coolant reservoir (pressure cap with warning symbol), 4 brake fluid reservoir, 6 battery."
+        "src": "/images/vehicle-check/engine-bay-own.jpg",
+        "alt": "Photo of the engine bay of the learner's own car (Toyota, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap, 3 coolant reservoir (cream tank), 4 brake fluid reservoir (white), 5 washer fluid cap (black, left), 6 battery, 7 radiator cap (yellow, with warning sticker)."
       },
       "id": "q-42"
     },
@@ -1555,14 +1542,13 @@
       "correctOptionIds": [
         "b"
       ],
-      "explanation": "Nummer 3. Het reservoir is doorzichtig met MIN en MAX. / 3 is the coolant reservoir. Foto / Photo: KarleHorn, CC BY 3.0, Wikimedia Commons (nummers toegevoegd / numbers added).",
+      "explanation": "Nummer 3. Het reservoir is doorzichtig met MIN en MAX. / 3 is the coolant reservoir. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
       "sourceUrls": [
-        "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen",
-        "https://commons.wikimedia.org/wiki/File:Opel_Corsa_E_Motorraum.JPG"
+        "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen"
       ],
       "image": {
-        "src": "/images/vehicle-check/engine-bay-photo.jpg",
-        "alt": "Photo of a real engine bay (Opel Corsa E, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap (yellow), 3 coolant reservoir (pressure cap with warning symbol), 4 brake fluid reservoir, 6 battery."
+        "src": "/images/vehicle-check/engine-bay-own.jpg",
+        "alt": "Photo of the engine bay of the learner's own car (Toyota, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap, 3 coolant reservoir (cream tank), 4 brake fluid reservoir (white), 5 washer fluid cap (black, left), 6 battery, 7 radiator cap (yellow, with warning sticker)."
       },
       "id": "q-43"
     },
@@ -1591,14 +1577,13 @@
       "correctOptionIds": [
         "c"
       ],
-      "explanation": "Nummer 4 is het remvloeistofreservoir. / Number 4 is the brake fluid reservoir. Foto / Photo: KarleHorn, CC BY 3.0, Wikimedia Commons (nummers toegevoegd / numbers added).",
+      "explanation": "Nummer 4 is het remvloeistofreservoir. / Number 4 is the brake fluid reservoir. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
       "sourceUrls": [
-        "https://ownersmanual.kia.com/docview/webhelp/doc/51376c09-deee-4dbe-b8c6-d4408a11ce66/topics/chapter8_9_1.html",
-        "https://commons.wikimedia.org/wiki/File:Opel_Corsa_E_Motorraum.JPG"
+        "https://ownersmanual.kia.com/docview/webhelp/doc/51376c09-deee-4dbe-b8c6-d4408a11ce66/topics/chapter8_9_1.html"
       ],
       "image": {
-        "src": "/images/vehicle-check/engine-bay-photo.jpg",
-        "alt": "Photo of a real engine bay (Opel Corsa E, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap (yellow), 3 coolant reservoir (pressure cap with warning symbol), 4 brake fluid reservoir, 6 battery."
+        "src": "/images/vehicle-check/engine-bay-own.jpg",
+        "alt": "Photo of the engine bay of the learner's own car (Toyota, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap, 3 coolant reservoir (cream tank), 4 brake fluid reservoir (white), 5 washer fluid cap (black, left), 6 battery, 7 radiator cap (yellow, with warning sticker)."
       },
       "id": "q-44"
     },
@@ -1608,10 +1593,9 @@
       "type": "shortText",
       "options": [],
       "correctOptionIds": [],
-      "explanation": "Ruitenwisservloeistof / ruitensproeiervloeistof. Op de foto is dat de blauwe dop met het ruitensproeiersymbool. / Washer fluid. In the photo it is the blue cap with the windscreen-washer symbol. Foto / Photo: Harald Linden, CC BY-SA 4.0, Wikimedia Commons (elektrische Opel Corsa-e; uitsnede en nummer toegevoegd / electric Opel Corsa-e; cropped, number added).",
+      "explanation": "Ruitenwisservloeistof / ruitensproeiervloeistof. Op de foto is dat de zwarte dop met het ruitensproeiersymbool. / Washer fluid. In the photo it is the black cap with the windscreen-washer symbol. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
       "sourceUrls": [
-        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-vul-ik-mijn-ruitensproeiervloeistof-bij",
-        "https://commons.wikimedia.org/wiki/File:Opel_Corsa-e_engine_bay_seen_from_top.jpg"
+        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-vul-ik-mijn-ruitensproeiervloeistof-bij"
       ],
       "acceptedAnswers": [
         "washer fluid",
@@ -1623,8 +1607,8 @@
         "washer reservoir"
       ],
       "image": {
-        "src": "/images/vehicle-check/washer-cap-photo.jpg",
-        "alt": "Photo of part of an engine bay (Opel Corsa-e, seen from above) with a numbered marker: 5 points to the blue washer fluid cap with a windscreen-washer symbol, below the grey coolant reservoir."
+        "src": "/images/vehicle-check/washer-cap-own.jpg",
+        "alt": "Close-up photo of the washer fluid cap of the learner's own car (Toyota): a black cap with a windscreen-washer symbol, marked with number 5."
       },
       "id": "q-45"
     },
@@ -1634,10 +1618,9 @@
       "type": "shortText",
       "options": [],
       "correctOptionIds": [],
-      "explanation": "Olievuldop (oil filler cap). Niet verwarren met de peilstok. / Do not confuse it with the dipstick. Foto / Photo: KarleHorn, CC BY 3.0, Wikimedia Commons (nummers toegevoegd / numbers added).",
+      "explanation": "Olievuldop (oil filler cap). Niet verwarren met de peilstok. / Do not confuse it with the dipstick. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
       "sourceUrls": [
-        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-controleer-ik-het-oliepeil-van-mijn-auto",
-        "https://commons.wikimedia.org/wiki/File:Opel_Corsa_E_Motorraum.JPG"
+        "https://www.kwik-fit.nl/kennisbank/gidsen/hoe-controleer-ik-het-oliepeil-van-mijn-auto"
       ],
       "acceptedAnswers": [
         "olievuldop",
@@ -1646,8 +1629,8 @@
         "de olievuldop"
       ],
       "image": {
-        "src": "/images/vehicle-check/engine-bay-photo.jpg",
-        "alt": "Photo of a real engine bay (Opel Corsa E, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap (yellow), 3 coolant reservoir (pressure cap with warning symbol), 4 brake fluid reservoir, 6 battery."
+        "src": "/images/vehicle-check/engine-bay-own.jpg",
+        "alt": "Photo of the engine bay of the learner's own car (Toyota, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap, 3 coolant reservoir (cream tank), 4 brake fluid reservoir (white), 5 washer fluid cap (black, left), 6 battery, 7 radiator cap (yellow, with warning sticker)."
       },
       "id": "q-46"
     },
@@ -2851,6 +2834,111 @@
         "de motorkap"
       ],
       "id": "q-88"
+    },
+    {
+      "id": "q-89",
+      "topicId": "t-4",
+      "prompt": "Wat controleer je bij nummer 3, en wanneer? (What do you check at number 3, and when?)",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Het oliepeil, bij een warme motor (The oil level, with a warm engine)"
+        },
+        {
+          "id": "b",
+          "label": "Het koelvloeistofniveau, bij een koude motor (The coolant level, with a cold engine)"
+        },
+        {
+          "id": "c",
+          "label": "De remvloeistof, terwijl de motor draait (The brake fluid, with the engine running)"
+        },
+        {
+          "id": "d",
+          "label": "De ruitenwisservloeistof, enkel in de winter (The washer fluid, only in winter)"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Nummer 3 is het koelvloeistofreservoir (de dop zegt 'COOLANT'). Lees het niveau af, tussen MIN en MAX, bij een koude motor. Open de dop nooit bij een warme motor. / Number 3 is the coolant reservoir (the cap says 'COOLANT'). Read the level between MIN and MAX on a cold engine; never open the cap when hot. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
+      "sourceUrls": [
+        "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen"
+      ],
+      "image": {
+        "src": "/images/vehicle-check/coolant-tank-own.jpg",
+        "alt": "Close-up photo of the coolant reservoir of the learner's own car (Toyota): a cream tank with a grey cap that says COOLANT, marked with number 3."
+      }
+    },
+    {
+      "id": "q-90",
+      "topicId": "t-4",
+      "prompt": "Welke vloeistof zit in nummer 4? (Which fluid is in number 4?)",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Koelvloeistof (Coolant)"
+        },
+        {
+          "id": "b",
+          "label": "Motorolie (Engine oil)"
+        },
+        {
+          "id": "c",
+          "label": "Ruitenwisservloeistof (Washer fluid)"
+        },
+        {
+          "id": "d",
+          "label": "Remvloeistof (Brake fluid)"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Nummer 4 is het remvloeistofreservoir, het witte reservoir met de zwarte dop bovenaan de rempomp. Een trage daling van het peil hoort bij slijtage van de remblokken; een plotse grote daling vraagt de garage. / Number 4 is the brake fluid reservoir, the white tank with a black cap. A slow drop follows brake pad wear; a sudden big drop needs a workshop. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
+      "sourceUrls": [
+        "https://ownersmanual.kia.com/docview/webhelp/doc/51376c09-deee-4dbe-b8c6-d4408a11ce66/topics/chapter8_9_1.html"
+      ],
+      "image": {
+        "src": "/images/vehicle-check/brake-reservoir-own.jpg",
+        "alt": "Close-up photo of the brake fluid reservoir of the learner's own car (Toyota): a white translucent tank with a black cap, marked with number 4, next to the battery."
+      }
+    },
+    {
+      "id": "q-91",
+      "topicId": "t-4",
+      "prompt": "Welk nummer is de radiateurdop, die je nooit opent bij een warme motor? (Which number is the radiator cap, which you never open on a hot engine?)",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "3"
+        },
+        {
+          "id": "b",
+          "label": "4"
+        },
+        {
+          "id": "c",
+          "label": "6"
+        },
+        {
+          "id": "d",
+          "label": "7"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Nummer 7 is de radiateurdop (geel, met een waarschuwingssticker). Open een dop van het koelsysteem nooit bij een warme motor: de hete vloeistof kan eruit spuiten. / Number 7 is the radiator cap (yellow, with a warning sticker). Never open a cooling-system cap on a hot engine: the hot liquid can spray out. Foto / Photo: eigen foto van de leerling (Toyota); nummers toegevoegd / own photo of the learner's car (Toyota); numbers added.",
+      "sourceUrls": [
+        "https://www.anwb.nl/auto/onderhoud-en-reparatie/vloeistoffen/koelvloeistof-bijvullen"
+      ],
+      "image": {
+        "src": "/images/vehicle-check/engine-bay-own.jpg",
+        "alt": "Photo of the engine bay of the learner's own car (Toyota, bonnet open, seen from the front) with numbered markers: 1 oil dipstick (yellow loop), 2 oil filler cap, 3 coolant reservoir (cream tank), 4 brake fluid reservoir (white), 5 washer fluid cap (black, left), 6 battery, 7 radiator cap (yellow, with warning sticker)."
+      }
     }
   ],
   "notes": [

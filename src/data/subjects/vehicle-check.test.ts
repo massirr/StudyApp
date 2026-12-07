@@ -1,4 +1,4 @@
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import { getSubjectBySlug } from './index';
@@ -70,17 +70,35 @@ describe('vehicle-check subject', () => {
     }
   });
 
-  // ponytail: "photo" = any non-SVG image (the SVGs are the app's own diagrams).
-  // If the learner adds their own photos, give them a credit-free path here.
-  it('credits every photo with author, licence and a listed source', () => {
+  // "photo" = any non-SVG image (the SVGs are the app's own diagrams).
+  // Own photos (file name ends in -own.jpg) need an own-photo note instead of an author and licence.
+  const photos = () => subject!.questions.filter((q) => q.image && !q.image.src.endsWith('.svg'));
+  const isOwn = (src: string) => /-own\.jpg$/.test(src);
+
+  it('credits every third-party photo with author, licence and a listed source', () => {
     const listed = new Set(subject!.sources.map((s) => s.url));
-    const photos = subject!.questions.filter((q) => q.image && !q.image.src.endsWith('.svg'));
-    expect(photos.length).toBeGreaterThan(0);
-    for (const q of photos) {
+    const thirdParty = photos().filter((q) => !isOwn(q.image!.src));
+    expect(thirdParty.length).toBeGreaterThan(0);
+    for (const q of thirdParty) {
       expect(q.explanation, q.id).toMatch(/Foto \/ Photo: .+, (CC|Public domain)/);
       const commons = q.sourceUrls.filter((u) => u.startsWith('https://commons.wikimedia.org/wiki/File:'));
       expect(commons.length, q.id).toBeGreaterThan(0);
       for (const u of commons) expect(listed, `${q.id} ${u}`).toContain(u);
+    }
+  });
+
+  it('marks the learner\'s own photos as such', () => {
+    const own = photos().filter((q) => isOwn(q.image!.src));
+    expect(own.length).toBeGreaterThan(0);
+    for (const q of own) expect(q.explanation, q.id).toContain('eigen foto van de leerling');
+  });
+
+  it('keeps location metadata out of the learner\'s own photos', () => {
+    const files = new Set(photos().filter((q) => isOwn(q.image!.src)).map((q) => q.image!.src));
+    for (const src of files) {
+      const bytes = readFileSync(resolve(__dirname, '../../../public', src.replace(/^\//, '')));
+      // JPEG APP1 segment with the "Exif" header; absent when metadata was stripped.
+      expect(bytes.includes(Buffer.from('Exif\0\0')), src).toBe(false);
     }
   });
 

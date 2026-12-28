@@ -478,6 +478,38 @@
       ],
       "level": 2,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The same payment message arrives twice. The customer still gets one invoice. Which word describes this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Idempotent"
+        },
+        {
+          "id": "b",
+          "label": "Event-based"
+        },
+        {
+          "id": "c",
+          "label": "Encrypted"
+        },
+        {
+          "id": "d",
+          "label": "Scheduled"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Doing it twice gives the same result as doing it once. You need this because a sender tries again when it gets no answer. A usual way: store the event or order number and check it first. Source: public page (Hookdeck).",
+      "sourceUrls": [
+        "https://hookdeck.com/guides/webhooks/implement-webhook-idempotency"
+      ],
+      "level": 2,
+      "id": "q-10"
     }
   ],
   "notes": []

@@ -677,6 +677,38 @@
       ],
       "level": 2,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "An automation costs €3,000 to build and €100 a month to run. It saves work worth €400 a month. After how many months have you earned it back?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "7.5 months"
+        },
+        {
+          "id": "b",
+          "label": "30 months"
+        },
+        {
+          "id": "c",
+          "label": "10 months"
+        },
+        {
+          "id": "d",
+          "label": "6 months"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "€400 minus €100 leaves €300 a month, and €3,000 divided by €300 is 10. If you forget the running cost you get 7.5. In the exam, write your assumptions and say that saved hours are not cash. Source: Canvas, course overview, names time saved and cost as part of the evaluation; the numbers are invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-16"
     }
   ],
   "notes": []

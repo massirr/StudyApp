@@ -1166,6 +1166,39 @@
       ],
       "level": 2,
       "id": "q-29"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 1. Why does MAPE fit your bank example?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It punishes large errors in dollars the most"
+        },
+        {
+          "id": "b",
+          "label": "It looks at the error relative to the price: $30,000 wrong is worse on a $100,000 house than on a $400,000 house"
+        },
+        {
+          "id": "c",
+          "label": "It always gives the lowest number"
+        },
+        {
+          "id": "d",
+          "label": "It works only for forests"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "$30,000 is 30% of the cheap house and 7.5% of the expensive one. Your forest has 17.69%, the median baseline 50.16%. A weak point: MAPE becomes very large when the real value is near 0. Say it out loud: why do you also report MAE and RMSE? Source: lecture 4, regression metrics (MAPE itself is in lecture 7).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 1,
+      "id": "q-30"
     }
   ],
   "notes": []

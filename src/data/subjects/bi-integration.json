@@ -848,6 +848,38 @@
       },
       "level": 2,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You need: total cost per company, with one column per month, only for the Operations department. Where does 'department' go in the pivot table?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Values"
+        },
+        {
+          "id": "b",
+          "label": "Filter"
+        },
+        {
+          "id": "c",
+          "label": "Columns"
+        },
+        {
+          "id": "d",
+          "label": "Rows"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "'Only for' means Filter. Cost goes to Values, company to Rows, month to Columns. Source: Canvas, Pivot tables & charts.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055395"
+      ],
+      "level": 1,
+      "id": "q-20"
     }
   ],
   "notes": []

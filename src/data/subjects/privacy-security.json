@@ -758,6 +758,38 @@
       ],
       "level": 1,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Likelihood is Medium. The impact is High for people and Low for the organisation. What is the rating?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "6, High"
+        },
+        {
+          "id": "b",
+          "label": "4, Medium"
+        },
+        {
+          "id": "c",
+          "label": "2, Low"
+        },
+        {
+          "id": "d",
+          "label": "9, High"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You use the higher of the two impacts, so High (3). Medium (2) times High (3) is 6, which is High. Source: session 5, slides 8 to 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 1,
+      "id": "q-18"
     }
   ],
   "notes": []

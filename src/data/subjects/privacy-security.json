@@ -726,6 +726,38 @@
       ],
       "level": 1,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which layer of a data platform should have the fewest users, and why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The presentation layer, because it has the dashboards"
+        },
+        {
+          "id": "b",
+          "label": "The logical layer, because it has the business rules"
+        },
+        {
+          "id": "c",
+          "label": "The landing zone, because it holds raw personal data"
+        },
+        {
+          "id": "d",
+          "label": "All layers should have the same users"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Raw data comes in at the landing zone with every personal detail. Deeper in the platform there is less detail, so more people may look. Source: session 4, slides 36 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 1,
+      "id": "q-17"
     }
   ],
   "notes": []

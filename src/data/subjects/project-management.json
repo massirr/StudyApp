@@ -80,6 +80,39 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "team-control-closing",
+      "title": "Team, monitoring and closing",
+      "summary": "Who does what, how you follow the plan, and how you end well.",
+      "subtopics": [
+        {
+          "id": "team",
+          "title": "RACI and team phases",
+          "summary": "One Accountable per task; every team goes through storming."
+        },
+        {
+          "id": "control",
+          "title": "Monitoring, change and closing",
+          "summary": "Compare plan and reality, control changes, hand over, evaluate."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: week 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+        },
+        {
+          "label": "Canvas: week 3 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+        },
+        {
+          "label": "Canvas: KICK chapter 5, life cycle",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638160"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

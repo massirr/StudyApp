@@ -345,6 +345,39 @@
       ],
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which tool answers which question?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "WBS: what. Network diagram: in which order. Gantt chart: when"
+        },
+        {
+          "id": "b",
+          "label": "WBS: when. Network diagram: who. Gantt chart: what"
+        },
+        {
+          "id": "c",
+          "label": "WBS: who. Network diagram: when. Gantt chart: why"
+        },
+        {
+          "id": "d",
+          "label": "All three answer the same question"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You make them in this order. 'Who' belongs in the RACI matrix, not in the WBS. Source: KICK chapter 3; week 2, pages 21 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-6"
     }
   ],
   "notes": []

@@ -1199,6 +1199,38 @@
       ],
       "level": 1,
       "id": "q-30"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 1. The teacher asks why you did no grid search. Which answer is strongest?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A forest has no hyperparameters"
+        },
+        {
+          "id": "b",
+          "label": "Grid search is only for linear models"
+        },
+        {
+          "id": "c",
+          "label": "I used the default settings and that is a limit; next I would tune max_depth and min_samples_leaf with CV on the training data"
+        },
+        {
+          "id": "d",
+          "label": "I would tune the settings on the test set"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Say honestly what you did, and show that you know the next step. Tuning belongs inside cross-validation on the training data. Your test score was already seen, so a tuned model needs care: the test set is no longer completely fresh. Say it out loud: which values would you put in the grid? Source: lecture 3, GridSearchCV.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-31"
     }
   ],
   "notes": []

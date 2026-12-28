@@ -576,6 +576,38 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What are the three causes of Excessive Agency?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Too much data, too many users, too much cost"
+        },
+        {
+          "id": "b",
+          "label": "Hallucination, bias and overreliance"
+        },
+        {
+          "id": "c",
+          "label": "Too much functionality, permissions and autonomy"
+        },
+        {
+          "id": "d",
+          "label": "Weak passwords, old software and open ports"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Functionality is which tools it has. Permissions are what those tools may touch. Autonomy is what it does without asking a person. Source: deck 3, page 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-15"
     }
   ],
   "notes": []

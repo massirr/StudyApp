@@ -179,6 +179,35 @@
       ],
       "studyOrder": 1,
       "id": "t-6"
+    },
+    {
+      "slug": "service-learning",
+      "title": "5. Service learning and volunteer work",
+      "summary": "Helping and learning together, with reflection.",
+      "subtopics": [
+        {
+          "id": "definition",
+          "title": "What it is and is not",
+          "summary": "Reciprocal, tied to learning goals, with reflection."
+        },
+        {
+          "id": "types",
+          "title": "Four types",
+          "summary": "Direct, indirect, advocacy, research."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Session 5 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+        },
+        {
+          "label": "Service learning PDF",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/3910761"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-7"
     }
   ],
   "questions": [],

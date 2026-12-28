@@ -489,6 +489,38 @@
       ],
       "level": 1,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Decision = 2, Question = 0, Data = 2 (easy to get). What does the formula in chapter 6 tell you?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Do it: the total is 4"
+        },
+        {
+          "id": "b",
+          "label": "Do not do the analysis: the total is 0"
+        },
+        {
+          "id": "c",
+          "label": "Do it, because the data is cheap"
+        },
+        {
+          "id": "d",
+          "label": "Collect more data first"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You multiply: 2 x 0 x 2 = 0. If the answer does not help you choose, cheap data does not save it. Between 1 and 2, a high score can make up for a lower one, but nothing makes up for a zero. Source: book, chapter 6, p. 84-87.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-9"
     }
   ],
   "notes": []

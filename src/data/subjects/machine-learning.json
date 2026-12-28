@@ -841,6 +841,38 @@
       ],
       "level": 1,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A bank must explain every decision to its clients, and has 200 features. Boruta or PCA?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Boruta, because it keeps the original features"
+        },
+        {
+          "id": "b",
+          "label": "PCA, because it keeps the original features"
+        },
+        {
+          "id": "c",
+          "label": "PCA, because it uses the target"
+        },
+        {
+          "id": "d",
+          "label": "Neither, because 200 features is not a problem"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "After Boruta you can still say 'income was important'. After PCA you only have mixes of all 200 features. PCA fits better when you want to compress or draw the data. Say it out loud: what goes wrong with too many features and few rows? Source: lecture 5, which method when.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-20"
     }
   ],
   "notes": []

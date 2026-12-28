@@ -637,6 +637,38 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "VoltStream: the licences take 3 weeks longer than planned. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first shipment is 3 weeks later, unless you make another critical task shorter"
+        },
+        {
+          "id": "b",
+          "label": "Nothing, the Thai contract has 35 weeks of float"
+        },
+        {
+          "id": "c",
+          "label": "Only the training starts later"
+        },
+        {
+          "id": "d",
+          "label": "The budget phase changes, not the date"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The licences are on the critical path with zero float: the fit-out cannot start before them. Float on another task does not help. Source: your network diagram; theory in week 2, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-15"
     }
   ],
   "notes": []

@@ -507,6 +507,40 @@
       ],
       "level": 1,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What belongs to closing a project? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Formal handover to the sponsor"
+        },
+        {
+          "id": "b",
+          "label": "Evaluation, such as a post mortem"
+        },
+        {
+          "id": "c",
+          "label": "Making the WBS"
+        },
+        {
+          "id": "d",
+          "label": "Closing contracts and arranging aftercare"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "At the handover you check completeness, quality, warranty and aftercare. Then you close budget and contracts, evaluate, and dissolve the team. The WBS belongs to planning. Source: week 3, pages 24 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 1,
+      "id": "q-11"
     }
   ],
   "notes": []

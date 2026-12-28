@@ -6,7 +6,37 @@
   "tagline": "Oral exam, 18 January 2027, 09:45",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "recap",
+      "title": "Lesson 1: from data to first model",
+      "summary": "Know the problem, look at the data, prepare it, and read the first scores.",
+      "subtopics": [
+        {
+          "id": "project",
+          "title": "The project in five stages",
+          "summary": "Explore, refine, build, validate, inspect."
+        },
+        {
+          "id": "prepare",
+          "title": "Prepare the data",
+          "summary": "Missing values, text columns, scaling and outliers."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 1",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+        },
+        {
+          "label": "Canvas: exam recap",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

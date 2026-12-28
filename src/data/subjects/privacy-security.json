@@ -1080,6 +1080,38 @@
       ],
       "level": 1,
       "id": "q-27"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A company adds MFA. Stolen passwords are now much harder to misuse, but the damage of a successful break-in stays the same. What changed?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The impact went down, the likelihood stayed the same"
+        },
+        {
+          "id": "b",
+          "label": "The likelihood went down, the impact stayed the same"
+        },
+        {
+          "id": "c",
+          "label": "The risk is now zero"
+        },
+        {
+          "id": "d",
+          "label": "The threat became a vulnerability"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Risk is likelihood times impact, and a measure can lower one or both. What is left is the residual risk, which is almost never zero. Source: session 2, slides 6 to 19.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 1,
+      "id": "q-28"
     }
   ],
   "notes": []

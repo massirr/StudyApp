@@ -191,6 +191,44 @@
       ],
       "studyOrder": 1,
       "id": "t-5"
+    },
+    {
+      "slug": "mindmaps-story",
+      "title": "Mind maps, storyboard, KPIs",
+      "summary": "The mind map checklist first. Storyboard and Goodhart's law are lower priority.",
+      "subtopics": [
+        {
+          "id": "checklist",
+          "title": "Mind map checklist",
+          "summary": "Structure, key words, connections, red and green, by hand."
+        },
+        {
+          "id": "storyboard",
+          "title": "Storyboard",
+          "summary": "Characters, challenge, outcome; know your audience."
+        },
+        {
+          "id": "goodhart",
+          "title": "Goodhart's law",
+          "summary": "A measure that becomes a target stops being a good measure."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: slides mind maps",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3999822"
+        },
+        {
+          "label": "Canvas: slides story board",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4058305"
+        },
+        {
+          "label": "Canvas: slides intro",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3999821"
+        }
+      ],
+      "studyOrder": 6,
+      "id": "t-6"
     }
   ],
   "questions": [],

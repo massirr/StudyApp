@@ -886,6 +886,39 @@
       ],
       "level": 1,
       "id": "q-21"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What is the difference between ISO/IEC 27001 and ISO/IEC 27701?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "27001 is about information security (ISMS), 27701 is about personal data (PIMS)"
+        },
+        {
+          "id": "b",
+          "label": "27001 is the law, 27701 is voluntary"
+        },
+        {
+          "id": "c",
+          "label": "27701 is an official GDPR certificate, 27001 is not"
+        },
+        {
+          "id": "d",
+          "label": "27001 is for processors, 27701 is for controllers"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Both are standards for a management system, not laws. 27701 helps to show accountability but is not an official GDPR certificate, and it covers controllers and processors. Source: session 5, slide 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4081173"
+      ],
+      "level": 1,
+      "id": "q-22"
     }
   ],
   "notes": []

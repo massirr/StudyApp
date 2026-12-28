@@ -579,6 +579,42 @@
       ],
       "level": 1,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What does GridSearchCV do with this grid and cv=5?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It chooses the best features and the best train/test split"
+        },
+        {
+          "id": "b",
+          "label": "It tries all 42 combinations with cross-validation: 210 fits, plus one final fit"
+        },
+        {
+          "id": "c",
+          "label": "It tries 13 settings, one after the other"
+        },
+        {
+          "id": "d",
+          "label": "It replaces cross-validation"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "6 x 7 = 42 combinations, times 5 folds = 210 fits. Then it trains the best combination again on all the training data. It chooses hyperparameters, not features or splits, and it uses cross-validation inside. Say it out loud: the best alpha is the largest value in your grid. What do you do next? Source: lecture 3, GridSearchCV.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "codeSnippet": {
+        "language": "python",
+        "code": "param_grid = {\n    'alpha': [0.1, 1, 5, 10, 50, 100],\n    'l1_ratio': [.1, .5, .7, .9, .95, .99, 1]\n}"
+      },
+      "level": 2,
+      "id": "q-12"
     }
   ],
   "notes": []

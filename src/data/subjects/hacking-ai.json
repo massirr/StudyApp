@@ -188,6 +188,38 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A chatbot writes text that contains a script. The website shows it without cleaning, and the script runs in the visitor's browser. Which risk is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Improper Output Handling"
+        },
+        {
+          "id": "b",
+          "label": "Misinformation"
+        },
+        {
+          "id": "c",
+          "label": "Supply Chain"
+        },
+        {
+          "id": "d",
+          "label": "Vector and Embedding Weaknesses"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The website trusts the output of the model. The result is cross-site scripting (XSS). Misinformation is about wrong content, this is about unsafe use of the content. Source: deck 3, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-3"
     }
   ],
   "notes": []

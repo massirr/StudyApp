@@ -812,6 +812,42 @@
       ],
       "level": 2,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does this formula show when the grade in A2 is 9?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Passed"
+        },
+        {
+          "id": "b",
+          "label": "Failed"
+        },
+        {
+          "id": "c",
+          "label": "Almost passed"
+        },
+        {
+          "id": "d",
+          "label": "An error"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "9 is not 10 or more, so Excel goes to the second IF. 9 is 8 or more, so 'Almost passed'. The second IF stands in the last part of the first one. Source: Canvas, Xlookup If.xlsx (the grades exercise).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055394"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "=IF(A2>=10,\"Passed\",IF(A2>=8,\"Almost passed\",\"Failed\"))"
+      },
+      "level": 2,
+      "id": "q-19"
     }
   ],
   "notes": []

@@ -640,6 +640,39 @@
       ],
       "level": 2,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "PoisonGPT was a changed model, shared online, that gave a wrong answer about the first man on the moon. Which risks can you explain with it? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Unbounded Consumption"
+        },
+        {
+          "id": "b",
+          "label": "Supply Chain"
+        },
+        {
+          "id": "c",
+          "label": "Hidden Context Exposure"
+        },
+        {
+          "id": "d",
+          "label": "Data and Model Poisoning"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Somebody changed the model (poisoning), and you get it from a source you did not check (supply chain). Slide 29 therefore mentions SBOM and AIBOM: lists of all parts. Source: deck 3, pages 10, 11 and 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-17"
     }
   ],
   "notes": []

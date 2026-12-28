@@ -919,6 +919,38 @@
       ],
       "level": 1,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Why are STRIDE and LINDDUN not enough for an AI system?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are too old to be used for software"
+        },
+        {
+          "id": "b",
+          "label": "They only work with a data flow diagram, and AI has none"
+        },
+        {
+          "id": "c",
+          "label": "The AI Act forbids them"
+        },
+        {
+          "id": "d",
+          "label": "They miss a model that is simply wrong or unfair, without an attacker or a data leak"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "That is why you add a third lens: is the output correct, is it fair for every group, and can a human still stop it? STRIDE and LINDDUN stay useful, and a model can be drawn as a process. Source: session 6, theory slides on the three lenses.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 1,
+      "id": "q-23"
     }
   ],
   "notes": []

@@ -436,6 +436,38 @@
       ],
       "level": 1,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which weak point belongs to the ethics of care?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Duties can clash with each other"
+        },
+        {
+          "id": "b",
+          "label": "Results are hard to predict"
+        },
+        {
+          "id": "c",
+          "label": "It is unclear what you owe people with whom you have no bond"
+        },
+        {
+          "id": "d",
+          "label": "It treats people as a tool for the total result"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Gilligan starts from relationships and context, so strangers in need are the difficult case. Clashing duties belong to deontology, the other two to utilitarianism. Source: session 2, slides 48 to 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-8"
     }
   ],
   "notes": []

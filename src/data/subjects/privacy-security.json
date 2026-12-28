@@ -374,6 +374,38 @@
       ],
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Your data flow diagram has an arrow that goes straight from one database to another. What is wrong?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing, this is a normal data flow"
+        },
+        {
+          "id": "b",
+          "label": "Databases must always be outside the trust boundary"
+        },
+        {
+          "id": "c",
+          "label": "The arrow should point both ways"
+        },
+        {
+          "id": "d",
+          "label": "There must be a process between them that moves the data"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Data does not move by itself. Something copies it, and that process can be attacked too, so it belongs in the diagram. Source: session 2, slides 22 to 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 1,
+      "id": "q-6"
     }
   ],
   "notes": []

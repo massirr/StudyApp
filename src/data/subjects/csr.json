@@ -759,6 +759,38 @@
       ],
       "level": 1,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "You raise money for a food bank, but never meet the people it helps. Which type of service learning is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Direct"
+        },
+        {
+          "id": "b",
+          "label": "Indirect"
+        },
+        {
+          "id": "c",
+          "label": "Advocacy"
+        },
+        {
+          "id": "d",
+          "label": "Research"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Indirect service helps without contact with the people. Advocacy uses your voice for a cause. Source: session 5, slide 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 1,
+      "id": "q-18"
     }
   ],
   "notes": []

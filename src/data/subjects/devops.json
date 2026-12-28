@@ -64,6 +64,35 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "actions",
+      "title": "GitHub Actions",
+      "summary": "Test, scan and publish automatically, in the right order.",
+      "subtopics": [
+        {
+          "id": "structure",
+          "title": "Workflow structure",
+          "summary": "An event starts jobs; a job has steps on its own machine."
+        },
+        {
+          "id": "publish",
+          "title": "Publish and scan",
+          "summary": "Push images with a commit tag, and stop on serious security problems."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 10, GitHub Actions",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+        },
+        {
+          "label": "Canvas: lecture 11, complete pipeline",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

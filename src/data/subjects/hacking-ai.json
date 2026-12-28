@@ -284,6 +284,38 @@
       ],
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Two customers share one search index (RAG). When must the system check who may see a document?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "After the model has written the answer"
+        },
+        {
+          "id": "b",
+          "label": "Only when the document is uploaded"
+        },
+        {
+          "id": "c",
+          "label": "It is not needed, embeddings are only numbers"
+        },
+        {
+          "id": "d",
+          "label": "Inside the search itself, before results reach the model"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "After the search is too late: result counts and timing already tell something about the other customer. Embeddings are not safe numbers either, text can be rebuilt from them. Source: deck 3, page 6; OWASP 2026, LLM09.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-6"
     }
   ],
   "notes": []

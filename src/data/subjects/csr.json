@@ -1050,6 +1050,38 @@
       ],
       "level": 2,
       "id": "q-26"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Who mainly uses ESG criteria, and for what?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Investors, to judge risk and long-term sustainability"
+        },
+        {
+          "id": "b",
+          "label": "Schools, to grade service learning projects"
+        },
+        {
+          "id": "c",
+          "label": "Customers, to compare product prices"
+        },
+        {
+          "id": "d",
+          "label": "Courts, to punish fraud"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ESG stands for Environmental, Social and Governance and is tied to capital markets and data. Source: final session, slide 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 1,
+      "id": "q-27"
     }
   ],
   "notes": []

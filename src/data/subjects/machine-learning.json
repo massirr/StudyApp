@@ -110,6 +110,31 @@
       ],
       "studyOrder": 4,
       "id": "t-4"
+    },
+    {
+      "slug": "features-pca",
+      "title": "Lesson 5: feature selection and PCA",
+      "summary": "Keep the useful columns, or build fewer new ones.",
+      "subtopics": [
+        {
+          "id": "selection",
+          "title": "Feature selection",
+          "summary": "Filter, wrapper, embedded, Boruta."
+        },
+        {
+          "id": "pca",
+          "title": "PCA",
+          "summary": "New components that keep most of the spread."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 5, features and PCA",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-5"
     }
   ],
   "questions": [],

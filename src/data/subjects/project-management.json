@@ -43,6 +43,43 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "charter-planning",
+      "title": "Charter and planning",
+      "summary": "Agree why and what, then plan the work, the order and the dates.",
+      "subtopics": [
+        {
+          "id": "charter",
+          "title": "Charter, scope and SMART",
+          "summary": "The official start, with a clear list of what is out of scope."
+        },
+        {
+          "id": "planning",
+          "title": "WBS, network, Gantt, critical path",
+          "summary": "What, in which order, when, and which tasks have no float."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: week 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+        },
+        {
+          "label": "Canvas: KICK chapter 3, time",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638158"
+        },
+        {
+          "label": "Canvas: project charter guide",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638165"
+        },
+        {
+          "label": "Canvas: writing a scope statement",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638174"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

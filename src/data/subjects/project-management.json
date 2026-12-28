@@ -246,6 +246,40 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which signs point to waterfall? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "The result is clear before you start"
+        },
+        {
+          "id": "b",
+          "label": "The client wants to give feedback every two weeks"
+        },
+        {
+          "id": "c",
+          "label": "Changes halfway are very expensive, such as in construction"
+        },
+        {
+          "id": "d",
+          "label": "Each phase needs the previous one to be finished"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Waterfall is linear, with a fixed scope. Regular feedback on small results points to agile. Source: week 2, pages 2 to 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-3"
     }
   ],
   "notes": []

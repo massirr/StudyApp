@@ -280,6 +280,39 @@
       ],
       "level": 1,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Why do you write down what is out of scope?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "To make the charter longer"
+        },
+        {
+          "id": "b",
+          "label": "Because the sponsor does not read the scope"
+        },
+        {
+          "id": "c",
+          "label": "To hide work from the client"
+        },
+        {
+          "id": "d",
+          "label": "So that nobody can add it later without a change request"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A clear list of non-goals prevents scope creep: the scope that grows without a decision. In your case, Indonesia is out of scope. Source: week 2, page 12; scope statement document.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638174"
+      ],
+      "level": 1,
+      "id": "q-4"
     }
   ],
   "notes": []

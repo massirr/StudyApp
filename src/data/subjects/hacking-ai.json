@@ -35,6 +35,31 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "defences",
+      "title": "Causes and defences",
+      "summary": "For each risk: what causes it, and which defence takes that cause away.",
+      "subtopics": [
+        {
+          "id": "agency",
+          "title": "Excessive Agency in depth",
+          "summary": "Functions, permissions, autonomy."
+        },
+        {
+          "id": "limits",
+          "title": "Limit the damage",
+          "summary": "What still works when an attack succeeds."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: deck 3, AI risks",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

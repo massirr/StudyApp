@@ -780,6 +780,38 @@
       ],
       "level": 1,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Column A holds the department and column B the salary. Which formula gives the total salary cost of IT?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "=SUMIF(A2:A90,\"IT\",B2:B90)"
+        },
+        {
+          "id": "b",
+          "label": "=SUMIF(B2:B90,\"IT\",A2:A90)"
+        },
+        {
+          "id": "c",
+          "label": "=COUNTIF(A2:A90,\"IT\")"
+        },
+        {
+          "id": "d",
+          "label": "=XLOOKUP(\"IT\",A2:A90,B2:B90)"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Read it as a sentence: look in A for IT, and add what stands in B. COUNTIF counts the people. XLOOKUP gives only the first IT salary. In SUMIFS the range to add comes first. Source: Canvas, Countif Sumif.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055393"
+      ],
+      "level": 2,
+      "id": "q-18"
     }
   ],
   "notes": []

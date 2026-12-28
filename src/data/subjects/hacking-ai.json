@@ -415,6 +415,38 @@
       ],
       "level": 2,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the main lesson of the kill chain?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Every attack starts with a phishing mail"
+        },
+        {
+          "id": "b",
+          "label": "One strong firewall is enough"
+        },
+        {
+          "id": "c",
+          "label": "Attackers always finish all steps"
+        },
+        {
+          "id": "d",
+          "label": "An attack has several steps, so you have several chances to stop it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "That is defence in depth. It is also why two or three good controls can be better than one almost perfect control. Source: deck 2, pages 5 and 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 1,
+      "id": "q-10"
     }
   ],
   "notes": []

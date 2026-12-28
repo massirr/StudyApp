@@ -246,6 +246,38 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which LoopCasts task is the weakest candidate for automation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Password resets, 15 to 20 a week"
+        },
+        {
+          "id": "b",
+          "label": "Workshop quotes, four to six a year"
+        },
+        {
+          "id": "c",
+          "label": "Invoices, 30 to 35 a week"
+        },
+        {
+          "id": "d",
+          "label": "Renewal mails, 80 to 100 a month"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Quotes are rare, different every time, and Marieke likes making them. The other three happen often and follow clear rules. Say both parts in the exam: low volume and no fixed rules. Source: your own file, 10-analysis_first-glance.md, and handbook chapter 3 in the LoopCasts zip on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020875"
+      ],
+      "level": 2,
+      "id": "q-3"
     }
   ],
   "notes": []

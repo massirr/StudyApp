@@ -662,6 +662,38 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Rule: 'A doctor may open a record only for patients of their own department, and only during a shift.' Which model is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "RBAC, because doctor is a role"
+        },
+        {
+          "id": "b",
+          "label": "SSO"
+        },
+        {
+          "id": "c",
+          "label": "PAM"
+        },
+        {
+          "id": "d",
+          "label": "ABAC, because the rule also uses department and time"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "RBAC looks only at the role. As soon as the rule also uses attributes such as department, place or time, it is ABAC. Source: session 4, theory slides on RBAC and ABAC.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-15"
     }
   ],
   "notes": []

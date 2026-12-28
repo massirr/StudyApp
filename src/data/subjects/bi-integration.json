@@ -295,6 +295,40 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You have a wide list of options. Which tests does chapter 2 use to make it shorter? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Is it feasible?"
+        },
+        {
+          "id": "b",
+          "label": "Is the data for it already available?"
+        },
+        {
+          "id": "c",
+          "label": "Is it in our control?"
+        },
+        {
+          "id": "d",
+          "label": "Do the options lead to clearly different results?"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Control, feasibility and impact. 'The data is available' is the trap of this chapter: then the data chooses for you. Source: book, chapter 2, p. 23-31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-3"
     }
   ],
   "notes": []

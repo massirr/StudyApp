@@ -1047,6 +1047,39 @@
       ],
       "level": 2,
       "id": "q-26"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "An AI assistant gets access to the company database to answer questions. Which measures limit the damage it can do? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give it read-only rights by default"
+        },
+        {
+          "id": "b",
+          "label": "Give it an administrator account, so it never gets stuck"
+        },
+        {
+          "id": "c",
+          "label": "Use a larger model"
+        },
+        {
+          "id": "d",
+          "label": "Ask a person to approve risky actions, and log every tool call"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "This is least privilege for an agent, plus human approval and a trail. A larger model can still make a mistake, and with full rights that mistake is expensive. Source: session 6, slides 26 to 44.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 1,
+      "id": "q-27"
     }
   ],
   "notes": []

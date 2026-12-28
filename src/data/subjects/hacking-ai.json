@@ -544,6 +544,38 @@
       ],
       "level": 1,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A real, old photo is shared as if it was taken yesterday. Which type of disinformation is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Imposter content"
+        },
+        {
+          "id": "b",
+          "label": "Fabricated content"
+        },
+        {
+          "id": "c",
+          "label": "Manipulated content"
+        },
+        {
+          "id": "d",
+          "label": "False context"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The photo is real, the story around it is not. A reverse image search helps you find the original. Source: deck 4, 'Types of dis/misinformation'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

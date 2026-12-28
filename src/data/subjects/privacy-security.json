@@ -566,6 +566,38 @@
       ],
       "level": 1,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Security wants to log everything recruiters do. Data protection wants few logs. What is a good design?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "No logs, because privacy always wins"
+        },
+        {
+          "id": "b",
+          "label": "Log who opened which record and when, limit who can read the log, and delete it after a fixed period"
+        },
+        {
+          "id": "c",
+          "label": "Log the full content of every record and keep it forever"
+        },
+        {
+          "id": "d",
+          "label": "Let every recruiter switch the log off"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "This keeps the proof that STRIDE needs against repudiation, and limits what the log says about people. Source: session 3, slide 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-12"
     }
   ],
   "notes": []

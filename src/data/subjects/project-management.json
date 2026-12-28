@@ -6,7 +6,45 @@
   "tagline": "Oral exam, 19 January 2027, 11:30",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "basics",
+      "title": "Basics: triangle and approach",
+      "summary": "Scope, time and resources, and what waterfall and agile each keep fixed.",
+      "subtopics": [
+        {
+          "id": "triangle",
+          "title": "Project and triangle",
+          "summary": "Change one side and the others move, or quality drops."
+        },
+        {
+          "id": "approach",
+          "title": "Waterfall or agile",
+          "summary": "Waterfall fixes the scope, agile fixes time and resources."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: KICK chapter 1, introduction",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638156"
+        },
+        {
+          "label": "Canvas: KICK chapter 2, triangle and scope",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638157"
+        },
+        {
+          "label": "Canvas: KICK chapter 6, approaches",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/3638161"
+        },
+        {
+          "label": "Canvas: week 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

@@ -85,6 +85,31 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "metrics",
+      "title": "Lesson 4: measuring performance",
+      "summary": "Pick the metric that fits the cost of each mistake.",
+      "subtopics": [
+        {
+          "id": "regression",
+          "title": "Regression metrics",
+          "summary": "MAE, MSE, RMSE, R²."
+        },
+        {
+          "id": "classification",
+          "title": "Classification metrics",
+          "summary": "Confusion matrix, precision, recall, threshold, ROC and AUC."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 4, performance",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

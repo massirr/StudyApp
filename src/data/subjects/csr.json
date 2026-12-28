@@ -824,6 +824,38 @@
       ],
       "level": 2,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What do the letters in the MORE professional of Thomas More stand for?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Motivated, Organised, Respectful, Ethical"
+        },
+        {
+          "id": "b",
+          "label": "Moral, Objective, Rational, Efficient"
+        },
+        {
+          "id": "c",
+          "label": "Monitors own learning, Open to the world, Ready to act, Engaged in society"
+        },
+        {
+          "id": "d",
+          "label": "Mentors others, Owns mistakes, Reflects, Evaluates"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Thomas More sees service learning as one way to become this professional. Source: session 5, slide 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 2,
+      "id": "q-20"
     }
   ],
   "notes": []

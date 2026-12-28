@@ -406,6 +406,38 @@
       ],
       "level": 1,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A student changes the student number in the web address and sees the grades of somebody else, because the server does not check it. Which measure fits best?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check on the server, for every request, whether this user may see this record"
+        },
+        {
+          "id": "b",
+          "label": "Send all traffic over TLS"
+        },
+        {
+          "id": "c",
+          "label": "Limit the number of login attempts"
+        },
+        {
+          "id": "d",
+          "label": "Make a backup every night"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The student is logged in correctly but gets more than their rights allow, so authorisation is missing. TLS protects the data on the way, not against this user. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-7"
     }
   ],
   "notes": []

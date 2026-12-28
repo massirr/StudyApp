@@ -694,6 +694,38 @@
       ],
       "level": 2,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the main new risk when a company introduces single sign-on?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Users must remember more passwords"
+        },
+        {
+          "id": "b",
+          "label": "One stolen login opens many applications"
+        },
+        {
+          "id": "c",
+          "label": "Applications can no longer be logged"
+        },
+        {
+          "id": "d",
+          "label": "Leavers are harder to remove"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "SSO is one door for everything, so that door must be strong: MFA is a must. Removing a leaver becomes easier, because you do it in one place. Source: session 4, slides 22 to 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 1,
+      "id": "q-16"
     }
   ],
   "notes": []

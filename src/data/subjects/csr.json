@@ -565,6 +565,38 @@
       ],
       "level": 2,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What did Ford's own calculation for the Pinto show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Repairing the cars was cheaper than paying for the damage"
+        },
+        {
+          "id": "b",
+          "label": "Both options cost about the same"
+        },
+        {
+          "id": "c",
+          "label": "Paying for deaths and injuries was cheaper than repairing the cars"
+        },
+        {
+          "id": "d",
+          "label": "The fuel tank was safe in most crash tests"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Repair: about 137 million dollars. Doing nothing: about 49.5 million. Critics call this narrow utilitarianism, because a life became a price. Source: session 3 slides, Ford Pinto case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-12"
     }
   ],
   "notes": []

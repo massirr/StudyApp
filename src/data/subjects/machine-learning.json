@@ -288,6 +288,39 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "ocean_proximity has 5 text categories. Why use one-hot encoding and not the numbers 0 to 4?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A model cannot read whole numbers"
+        },
+        {
+          "id": "b",
+          "label": "One-hot encoding makes fewer columns"
+        },
+        {
+          "id": "c",
+          "label": "Numbers would create missing values"
+        },
+        {
+          "id": "d",
+          "label": "Numbers would suggest an order that does not exist"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "With 0 to 4 the model can think that category 4 is more than category 0. One-hot encoding gives each category its own 0/1 column. Numbers are fine when there is a real order, such as bad, average, good. Say it out loud: how many columns do you get here? Sources: lecture 1; exam recap.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 1,
+      "id": "q-3"
     }
   ],
   "notes": []

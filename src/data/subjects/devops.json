@@ -459,6 +459,42 @@
       ],
       "level": 1,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You open a pull request. What happens with the job build-push?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It runs before ci"
+        },
+        {
+          "id": "b",
+          "label": "It is skipped"
+        },
+        {
+          "id": "c",
+          "label": "It runs at the same time as ci"
+        },
+        {
+          "id": "d",
+          "label": "It fails and turns the run red"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The condition is only true on main. On a pull request the job is skipped, which is not a failure. On main it runs after ci succeeds, because of 'needs'. Source: lecture 11, pages 7 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "build-push:\n  needs: ci\n  if: github.ref == 'refs/heads/main'\n  runs-on: ubuntu-latest"
+      },
+      "level": 2,
+      "id": "q-9"
     }
   ],
   "notes": []

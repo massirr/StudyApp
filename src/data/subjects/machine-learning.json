@@ -483,6 +483,38 @@
       ],
       "level": 2,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the most important difference between Ridge and Lasso?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ridge is for classification, Lasso for regression"
+        },
+        {
+          "id": "b",
+          "label": "Ridge needs scaled data, Lasso does not"
+        },
+        {
+          "id": "c",
+          "label": "Lasso can make weights exactly 0; Ridge only makes them smaller"
+        },
+        {
+          "id": "d",
+          "label": "Lasso has no alpha"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Lasso (L1) adds a cost for the absolute size of each weight, so weak features fall out. Ridge (L2) uses the squared weights and shrinks them, but they rarely reach 0. Elastic Net mixes both: l1_ratio 1 is pure Lasso, 0 is pure Ridge. Say it out loud: in your Ames exercise 66 of the 273 features got weight 0. Which penalty did that? Source: lecture 3, regularization types.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 1,
+      "id": "q-9"
     }
   ],
   "notes": []

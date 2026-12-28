@@ -220,6 +220,38 @@
       ],
       "level": 1,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Why can you not fully prevent Prompt Injection?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Because models are always connected to the internet"
+        },
+        {
+          "id": "b",
+          "label": "Because the model sees instructions and data as one stream of text"
+        },
+        {
+          "id": "c",
+          "label": "Because users never read the rules"
+        },
+        {
+          "id": "d",
+          "label": "Because encryption is too slow"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The model has no hard border between an order and a piece of data. So you limit the damage: few rights, a person who approves, and checks outside the model. Source: deck 3, page 13; OWASP 2026, LLM01.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-4"
     }
   ],
   "notes": []

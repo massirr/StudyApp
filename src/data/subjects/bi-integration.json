@@ -40,6 +40,44 @@
       ],
       "studyOrder": 2,
       "id": "t-1"
+    },
+    {
+      "slug": "charts-dashboards",
+      "title": "Charts and dashboards",
+      "summary": "Read a chart in six steps and find a number in a dashboard.",
+      "subtopics": [
+        {
+          "id": "six-steps",
+          "title": "Six steps",
+          "summary": "Title, axis, chart, trends and deviations, questions, story."
+        },
+        {
+          "id": "navigation",
+          "title": "Dashboard elements",
+          "summary": "Tabs, filters, slicers, search bar, visuals, AI, switches."
+        },
+        {
+          "id": "periods",
+          "title": "Periods",
+          "summary": "YTD, YoY, MoM, WoW, rolling 12 months."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: slides reading charts",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3997137"
+        },
+        {
+          "label": "Canvas: practice reading charts",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3997139"
+        },
+        {
+          "label": "Canvas: slides navigating dashboards",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-2"
     }
   ],
   "questions": [],

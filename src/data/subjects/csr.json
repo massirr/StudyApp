@@ -1082,6 +1082,39 @@
       ],
       "level": 1,
       "id": "q-27"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which are barriers to CSR in small companies (SMEs)? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "A strong bond with the local community"
+        },
+        {
+          "id": "b",
+          "label": "Less money and staff"
+        },
+        {
+          "id": "c",
+          "label": "The personal values of the owner"
+        },
+        {
+          "id": "d",
+          "label": "Rules and examples made for large companies"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "The local bond and the values of the owner are chances, not barriers. SME CSR is often informal. Source: final session, slide 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-28"
     }
   ],
   "notes": []

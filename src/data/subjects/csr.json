@@ -372,6 +372,38 @@
       ],
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "How does Mill differ from Bentham?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Mill looks at duties, Bentham at results"
+        },
+        {
+          "id": "b",
+          "label": "Mill separates low and high quality happiness"
+        },
+        {
+          "id": "c",
+          "label": "Mill counts only the happiness of the person who acts"
+        },
+        {
+          "id": "d",
+          "label": "Mill rejects happiness as a goal"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Both are utilitarians. Bentham looks at the amount of pleasure. Mill says that some happiness is of a higher quality, because it develops you. Source: session 2, slides 28 and 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-6"
     }
   ],
   "notes": []

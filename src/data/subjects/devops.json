@@ -35,6 +35,35 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "compose",
+      "title": "Docker Compose",
+      "summary": "Several containers on one machine: names, ports, networks, health and data.",
+      "subtopics": [
+        {
+          "id": "network",
+          "title": "Names, ports and networks",
+          "summary": "The service name is the address; publish only the frontend."
+        },
+        {
+          "id": "health-data",
+          "title": "Health and data",
+          "summary": "Wait until the database is ready, and keep its data in a volume."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 7, Docker Compose",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+        },
+        {
+          "label": "Canvas: TaskFlow task 13, Docker Compose",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066757"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

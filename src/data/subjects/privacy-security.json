@@ -598,6 +598,38 @@
       ],
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which login is real multi-factor authentication?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A password and a security question"
+        },
+        {
+          "id": "b",
+          "label": "A password and a PIN code"
+        },
+        {
+          "id": "c",
+          "label": "A password and a security key"
+        },
+        {
+          "id": "d",
+          "label": "Two different passwords"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The factors must be of a different kind: something you know, have or are. A password is something you know, a security key is something you have. The other options only use things you know. Source: session 4, slides 10 to 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 1,
+      "id": "q-13"
     }
   ],
   "notes": []

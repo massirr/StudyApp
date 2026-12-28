@@ -355,6 +355,42 @@
       },
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "With these networks, which connection is not possible?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Frontend to backend"
+        },
+        {
+          "id": "b",
+          "label": "Backend to database"
+        },
+        {
+          "id": "c",
+          "label": "Backend to frontend"
+        },
+        {
+          "id": "d",
+          "label": "Frontend to database"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The frontend and the database share no network. If somebody breaks into the frontend, the database is still out of reach. Source: lecture 7, page 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "services:\n  frontend:\n    networks: [frontend-net]\n  backend:\n    networks: [frontend-net, backend-net]\n  database:\n    networks: [backend-net]"
+      },
+      "level": 1,
+      "id": "q-6"
     }
   ],
   "notes": []

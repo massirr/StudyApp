@@ -711,6 +711,38 @@
       ],
       "level": 2,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A hospital model has an AUC of 0.92, but it still misses sick patients. What do you change?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Raise the threshold; there are fewer false alarms"
+        },
+        {
+          "id": "b",
+          "label": "Lower the threshold; you find more sick patients but get more false alarms"
+        },
+        {
+          "id": "c",
+          "label": "Nothing, 0.92 is high enough"
+        },
+        {
+          "id": "d",
+          "label": "Use accuracy instead of AUC"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "AUC describes all thresholds together, so you must still choose one. A lower threshold raises the true positive rate and also the false positive rate: you move up and to the right on the ROC curve. Say it out loud: what is on the x-axis and the y-axis of a ROC curve? Source: lecture 4, ROC curve and cut-off.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

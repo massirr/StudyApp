@@ -922,6 +922,38 @@
       ],
       "level": 1,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The 17 SDGs are grouped in 5 Ps. Under which P does SDG 13, climate action, fall?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "People"
+        },
+        {
+          "id": "b",
+          "label": "Prosperity"
+        },
+        {
+          "id": "c",
+          "label": "Partnership"
+        },
+        {
+          "id": "d",
+          "label": "Planet"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Planet holds goals 6, 12, 13, 14 and 15. People is 1 to 5, Prosperity 7 to 11, Peace 16 and Partnership 17. Source: session 6, slides 7 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-23"
     }
   ],
   "notes": []

@@ -703,5 +703,16 @@
       "id": "q-16"
     }
   ],
-  "notes": []
+  "notes": [
+    {
+      "topicId": "t-1",
+      "text": "SAY IT ALOUD (open questions, about 1 minute each)\n\n1. What is a project, and why do you need project management?\nKey points: temporary, start and end, own result, limited time and resources. Management gives control: agree, plan, compare with reality. (KICK chapter 1)\n\n2. Explain the project management triangle with an example.\nKey points: scope, time, resources, quality in the middle; one side changes, the others move. (KICK chapter 2)\n\n3. When do you choose waterfall and when agile? Can you mix them?\nKey points: clear result and expensive changes = waterfall; unclear result and cheap feedback = agile; a mix is possible. (Week 2, pages 2 to 7)",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638156",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638157",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "id": "note-1"
+    }
+  ]
 }

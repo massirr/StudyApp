@@ -804,6 +804,38 @@
       ],
       "level": 2,
       "id": "q-21"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A tool that the model can call accepts any text without a check. In 2023-24 this was a risk of its own. Which one?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Model Theft"
+        },
+        {
+          "id": "b",
+          "label": "Overreliance"
+        },
+        {
+          "id": "c",
+          "label": "Training Data Poisoning"
+        },
+        {
+          "id": "d",
+          "label": "Insecure Plugin Design"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It is LLM07 in the 2023-24 list. It has no own place in 2025 and 2026, and deck 3 has no slide about it. Today you would explain it with Excessive Agency, Supply Chain or Improper Output Handling. The exam slide asks you to look at previous years, so know it. Source: deck 5, page 3, link to the 2023-24 list.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 2,
+      "id": "q-22"
     }
   ],
   "notes": []

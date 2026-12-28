@@ -444,6 +444,40 @@
       ],
       "level": 2,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What does an error workflow do in n8n?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It repairs the broken node by itself"
+        },
+        {
+          "id": "b",
+          "label": "It starts when another workflow fails, for example to warn somebody"
+        },
+        {
+          "id": "c",
+          "label": "It stops all workflows until a person logs in"
+        },
+        {
+          "id": "d",
+          "label": "It tests a workflow before you publish it"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It begins with the Error Trigger node, and you choose it in the settings of the workflow it must watch. It does not run when you test by hand. Without it, a failure can stay unseen until a customer complains. Source: public page (n8n docs); Canvas calls it 'design for failure: nothing fails silently'.",
+      "sourceUrls": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger",
+        "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-9"
     }
   ],
   "notes": []

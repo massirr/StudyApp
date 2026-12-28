@@ -443,6 +443,38 @@
       ],
       "level": 1,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A new team starts to argue about who does what. Which phase is this, and what helps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Forming; wait until it stops"
+        },
+        {
+          "id": "b",
+          "label": "Performing; give more work"
+        },
+        {
+          "id": "c",
+          "label": "Adjourning; stop the project"
+        },
+        {
+          "id": "d",
+          "label": "Storming; talk about it and agree on rules, which leads to norming"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Forming, storming, norming, performing, adjourning. Conflict in storming is normal. Say aloud one example from your own team. Source: week 2, pages 46 and 47.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-9"
     }
   ],
   "notes": []

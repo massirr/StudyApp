@@ -447,6 +447,38 @@
       ],
       "level": 1,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Look at the pyramid of pain. What hurts an attacker most when you detect it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The hash of a file"
+        },
+        {
+          "id": "b",
+          "label": "The way they work (TTPs)"
+        },
+        {
+          "id": "c",
+          "label": "An IP address"
+        },
+        {
+          "id": "d",
+          "label": "A domain name"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A hash or an IP address is changed in seconds. A way of working is hard to change. The trade-off: low in the pyramid is more accurate, high is more robust. Source: deck 2, page 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 1,
+      "id": "q-11"
     }
   ],
   "notes": []

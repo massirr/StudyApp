@@ -180,6 +180,40 @@
       "id": "t-5"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "The client wants one extra feature, on the same date and with the same team. What do you answer?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, one feature never matters"
+        },
+        {
+          "id": "b",
+          "label": "No, a project can never change"
+        },
+        {
+          "id": "c",
+          "label": "First look at the effect on time and resources; without more of those, quality drops"
+        },
+        {
+          "id": "d",
+          "label": "Yes, but the team does not tell anybody"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Scope, time and resources hold each other in balance, with quality in the middle. Say it aloud: name the three sides, then give this example. Source: KICK chapter 2; week 3, page 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638157",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

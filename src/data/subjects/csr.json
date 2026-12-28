@@ -695,6 +695,38 @@
       ],
       "level": 1,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why is Johnson & Johnson's Tylenol recall used as an example of ethical leadership?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The company put public safety before money and was open about it"
+        },
+        {
+          "id": "b",
+          "label": "The company waited until the government ordered the recall"
+        },
+        {
+          "id": "c",
+          "label": "The company moved production to a safer country"
+        },
+        {
+          "id": "d",
+          "label": "The company gave its profit to an environmental fund"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In 1982 poisoned capsules were found and the product was taken off the shelves in the whole US. Source: session 4, slides 48 and 49.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

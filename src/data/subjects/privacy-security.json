@@ -213,6 +213,39 @@
       "id": "t-6"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "A gym app stores an age group (18-25, 26-40, ...) instead of the exact birth date. Which strategy is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hide"
+        },
+        {
+          "id": "b",
+          "label": "Separate"
+        },
+        {
+          "id": "c",
+          "label": "Abstract"
+        },
+        {
+          "id": "d",
+          "label": "Inform"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Abstract means you keep the data, but with less detail. Minimise would mean you do not collect the age at all. Source: session 1, slides 18 to 63 (the 8 strategies).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

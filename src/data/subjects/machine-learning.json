@@ -937,6 +937,42 @@
       ],
       "level": 1,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You put this pipeline in 5-fold cross-validation, with 1,600 rows in X_train. On which rows does the imputer learn its median in each round?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All 1,600 rows"
+        },
+        {
+          "id": "b",
+          "label": "The 320 rows that are held out"
+        },
+        {
+          "id": "c",
+          "label": "The 1,280 rows of the 4 training folds"
+        },
+        {
+          "id": "d",
+          "label": "The test set"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The pipeline fits every step again in each round, on the 4 training folds. The held-out fold is only transformed and scored, so nothing leaks. Say it out loud: what goes wrong when you scale all the data first and cross-validate afterwards? Source: lecture 6, ML pipelines.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "codeSnippet": {
+        "language": "python",
+        "code": "model = Pipeline([\n    ('imputer', SimpleImputer(strategy='median')),\n    ('scaler', StandardScaler()),\n    ('classifier', LogisticRegression())\n])\ncross_val_score(model, X_train, y_train, cv=5)"
+      },
+      "level": 2,
+      "id": "q-23"
     }
   ],
   "notes": []

@@ -6,7 +6,46 @@
   "tagline": "Written exam, 4 January 2027, 15:00",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "processes",
+      "title": "Processes and choosing",
+      "summary": "Look at how a company works today, find what is worth automating, and design the new way.",
+      "subtopics": [
+        {
+          "id": "as-is-to-be",
+          "title": "As-is and to-be",
+          "summary": "The process today and the process after the change."
+        },
+        {
+          "id": "bpmn",
+          "title": "BPMN basics",
+          "summary": "Circle = event, rounded box = task, diamond = decision, lane = who does it."
+        },
+        {
+          "id": "opportunity-log",
+          "title": "Opportunity log",
+          "summary": "Candidates with frequency, time, errors and a score."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: course overview (names the terms)",
+          "url": "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+        },
+        {
+          "label": "Public page: as-is and to-be, SAP Signavio",
+          "url": "https://www.signavio.com/wiki/process-discovery/as-is-to-be-process-mapping/"
+        },
+        {
+          "label": "Public page: BPMN symbols, Lucid",
+          "url": "https://lucid.co/diagram/bpmn/tutorial"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

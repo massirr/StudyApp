@@ -44,6 +44,48 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "triggers-tools",
+      "title": "Triggers and choosing a tool",
+      "summary": "Time or event, and then the simplest tool that does the job.",
+      "subtopics": [
+        {
+          "id": "cron",
+          "title": "Cron and schedules",
+          "summary": "Start a job at a fixed time."
+        },
+        {
+          "id": "polling-webhook",
+          "title": "Polling and webhooks",
+          "summary": "Keep asking, or be called."
+        },
+        {
+          "id": "tool-choice",
+          "title": "Script, n8n, code, agent or person",
+          "summary": "Which one fits which step, and when not to use it."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: course overview",
+          "url": "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+        },
+        {
+          "label": "Public page: webhook or polling, Hookdeck",
+          "url": "https://hookdeck.com/webhooks/faq/webhook-vs-api-polling"
+        },
+        {
+          "label": "Public page: Schedule Trigger, n8n docs",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger"
+        },
+        {
+          "label": "Your own file: decision 0001, n8n or code",
+          "url": "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0001-n8n-or-code.md"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

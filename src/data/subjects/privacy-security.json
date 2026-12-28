@@ -854,6 +854,38 @@
       ],
       "level": 1,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which sentence is a complete policy rule?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Access must be reviewed regularly"
+        },
+        {
+          "id": "b",
+          "label": "We take the security of our data seriously"
+        },
+        {
+          "id": "c",
+          "label": "Every quarter the HR manager checks all recruiter accounts and signs the list"
+        },
+        {
+          "id": "d",
+          "label": "Managers should think about access rights"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A rule has four parts: who, does what, when, and with what proof. Only option c has all four. Source: session 5, slide 19.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 1,
+      "id": "q-21"
     }
   ],
   "notes": []

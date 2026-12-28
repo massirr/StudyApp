@@ -1018,6 +1018,38 @@
       ],
       "level": 1,
       "id": "q-25"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What does double materiality mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A company reports both its profit and its loss"
+        },
+        {
+          "id": "b",
+          "label": "A company reports how sustainability affects it, and how it affects people and the environment"
+        },
+        {
+          "id": "c",
+          "label": "Two auditors check every sustainability report"
+        },
+        {
+          "id": "d",
+          "label": "A company uses each raw material at least twice"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Example: drought threatens a drinks company (inward), and the company uses a lot of local water (outward). Source: final session, slide 6 with the notes.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-26"
     }
   ],
   "notes": []

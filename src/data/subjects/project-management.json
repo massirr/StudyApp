@@ -213,6 +213,39 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does agile keep fixed, and what can change?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Time and resources are fixed, the scope can change"
+        },
+        {
+          "id": "b",
+          "label": "The scope is fixed, time and resources are estimated"
+        },
+        {
+          "id": "c",
+          "label": "Everything is fixed at the start"
+        },
+        {
+          "id": "d",
+          "label": "Nothing is fixed"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The triangle turns upside down. Answer b describes waterfall. Say aloud why a client may like the agile version, and what is harder to promise. Source: KICK chapter 6, picture; week 2, page 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638161",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

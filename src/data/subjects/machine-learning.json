@@ -647,6 +647,38 @@
       ],
       "level": 1,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "100 people are tested, 5 are infected. The test finds 4 of them and also flags 2 healthy people. What are precision and recall?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Precision 4/6, recall 4/5"
+        },
+        {
+          "id": "b",
+          "label": "Precision 4/5, recall 4/6"
+        },
+        {
+          "id": "c",
+          "label": "Precision 97/100, recall 4/100"
+        },
+        {
+          "id": "d",
+          "label": "Precision 2/6, recall 1/5"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Precision: of the 6 people you flagged, 4 were really sick. Recall: of the 5 sick people, you found 4. Rows are the truth and columns are the prediction, so precision reads a column and recall reads a row. Say it out loud: a test that says 'healthy' to everybody is 95% accurate. Why is it useless? Source: lecture 4, confusion matrix.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

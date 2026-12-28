@@ -673,6 +673,39 @@
       ],
       "level": 2,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In the OWASP list of 2026, what is the new name of 'System Prompt Leakage'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Insecure Plugin Design"
+        },
+        {
+          "id": "b",
+          "label": "Sensitive Information Disclosure"
+        },
+        {
+          "id": "c",
+          "label": "Hidden Context Exposure"
+        },
+        {
+          "id": "d",
+          "label": "Overreliance"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The name became wider, because tool descriptions and internal policy text can leak too. The exam slide links to the 2026 list and asks you to look at earlier years. Sources: deck 5, page 3; deck 3, page 7; OWASP 2026, LLM08.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-18"
     }
   ],
   "notes": []

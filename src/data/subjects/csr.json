@@ -210,6 +210,39 @@
       "id": "t-7"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-6",
+      "prompt": "When is an action morally right, according to the course?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "When it follows the rules of your company or profession"
+        },
+        {
+          "id": "b",
+          "label": "When most people in your society find it normal"
+        },
+        {
+          "id": "c",
+          "label": "When the rights, interests and wishes of everyone concerned are taken into account enough"
+        },
+        {
+          "id": "d",
+          "label": "When it gives the best result for the person who acts, now and later"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Morally right means doing justice to the other. Fitting the norms of a company or society only makes an action ethically correct, so customary. Source: session 1, slides 14 to 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

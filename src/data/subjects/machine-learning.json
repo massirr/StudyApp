@@ -1101,6 +1101,38 @@
       ],
       "level": 2,
       "id": "q-27"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "In class, holidays lowered the MAE from 0.563 to 0.505 on one test period, but only from 0.553 to 0.545 in cross-validation. What do you report?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The test period, because the gain is larger"
+        },
+        {
+          "id": "b",
+          "label": "The average of 0.505 and 0.545"
+        },
+        {
+          "id": "c",
+          "label": "The cross-validation result: one split can be lucky"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, because the results do not agree"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Cross-validation tests several periods, so luck counts less. Holidays help a little here, not a lot. Say it out loud: the weekly block raised the test MAE from 0.54 to 0.56. Would you remove it at once? Source: lecture 7, one split can be lucky.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-28"
     }
   ],
   "notes": []

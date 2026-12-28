@@ -177,6 +177,43 @@
       "id": "t-5"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "You change one line in server.js and build again. Which steps does Docker run again?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All steps, from FROM"
+        },
+        {
+          "id": "b",
+          "label": "Only RUN npm ci"
+        },
+        {
+          "id": "c",
+          "label": "COPY . . and everything below it"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, the image is cached"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Docker reuses a layer until something in it changes. The package files did not change, so npm ci stays cached. From COPY . . down, everything is built again. Source: lecture 6, pages 6 to 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "codeSnippet": {
+        "language": "dockerfile",
+        "code": "FROM node:22-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nCMD [\"npm\", \"start\"]"
+      },
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

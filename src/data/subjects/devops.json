@@ -596,6 +596,43 @@
       },
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Both objects exist, but the Service has no endpoints. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Service needs a LoadBalancer"
+        },
+        {
+          "id": "b",
+          "label": "The selector does not match the Pod label"
+        },
+        {
+          "id": "c",
+          "label": "The Service must be created first"
+        },
+        {
+          "id": "d",
+          "label": "Labels work only in the default namespace"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A Service finds its Pods by label. The two values must be the same. Check with 'kubectl get endpoints'. Sources: lecture 8, pages 19 and 22; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "# Deployment, Pod template\nlabels:\n  app: backend\n---\n# Service\nselector:\n  app: backend-api"
+      },
+      "level": 2,
+      "id": "q-13"
     }
   ],
   "notes": []

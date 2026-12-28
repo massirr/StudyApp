@@ -661,6 +661,40 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Is it a gift or a bribe? Which three things do you look at?",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Intent"
+        },
+        {
+          "id": "b",
+          "label": "Value"
+        },
+        {
+          "id": "c",
+          "label": "Brand"
+        },
+        {
+          "id": "d",
+          "label": "Transparency"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Is it thanks or influence, is it small or large, and would you tell everybody? Source: session 4, slide 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 1,
+      "id": "q-15"
     }
   ],
   "notes": []

@@ -1296,6 +1296,39 @@
       ],
       "level": 2,
       "id": "q-33"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 1. Your forest has a MAPE of 6.6% on training data, 18.2% in cross-validation and 17.7% on the test set. What is the best answer when the teacher asks if it overfits?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "No, because the test score is better than cross-validation"
+        },
+        {
+          "id": "b",
+          "label": "Yes, so the 17.7% cannot be trusted"
+        },
+        {
+          "id": "c",
+          "label": "No, a forest can never overfit"
+        },
+        {
+          "id": "d",
+          "label": "Yes, partly: training is much better. But CV and test agree, so about 18% is an honest estimate"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Deep trees remember a lot of their training rows, so the training score is too good. What you may expect on new districts is the CV or test score, and those two agree. The training score is not in your notebook; it was calculated afterwards with the same model. Say it out loud: which settings could make the gap smaller? Source: exam recap, underfitting and overfitting.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-34"
     }
   ],
   "notes": []

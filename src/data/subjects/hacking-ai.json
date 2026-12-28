@@ -382,6 +382,39 @@
       ],
       "level": 1,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A company, a newspaper and an outside expert tell the same AI incident differently. What is the best way to work against bias in your report?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Compare them, and ask who gains from each version"
+        },
+        {
+          "id": "b",
+          "label": "Use only the company, because it knows the facts"
+        },
+        {
+          "id": "c",
+          "label": "Let the model choose the best version"
+        },
+        {
+          "id": "d",
+          "label": "Take the average of the three stories"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Deck 1 asks this for every case: compare the interpretations, look for outside views, and ask which interest is behind a story. The model can add its own bias too, so keep the sources visible. Source: deck 1, pages 35 to 38.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 2,
+      "id": "q-9"
     }
   ],
   "notes": []

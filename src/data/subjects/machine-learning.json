@@ -60,6 +60,31 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "regularization-cv",
+      "title": "Lesson 3: regularization, cross-validation, grid search",
+      "summary": "Keep a model simple and choose its settings without touching the test set.",
+      "subtopics": [
+        {
+          "id": "penalty",
+          "title": "Ridge, Lasso, Elastic Net",
+          "summary": "A penalty on large weights."
+        },
+        {
+          "id": "cv",
+          "title": "Cross-validation and grid search",
+          "summary": "Several small exams inside the training data."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 3, regularization and CV",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

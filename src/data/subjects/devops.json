@@ -665,6 +665,42 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Is a Kubernetes Secret safe to commit to Git, because its value is base64?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "No, anybody can turn base64 back into text"
+        },
+        {
+          "id": "b",
+          "label": "Yes, base64 is encryption"
+        },
+        {
+          "id": "c",
+          "label": "Yes, if the repository is private"
+        },
+        {
+          "id": "d",
+          "label": "No, because Git cannot store base64"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Base64 is only another way to write the value. Create the Secret on the command line and refer to its name in the manifest. Source: lecture 9, pages 19 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "kind: Secret\ndata:\n  password: c2VjcmV0"
+      },
+      "level": 1,
+      "id": "q-15"
     }
   ],
   "notes": []

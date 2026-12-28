@@ -510,6 +510,42 @@
       ],
       "level": 2,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "This is the order of steps in your renewal reminder. The mail server is down this morning, so 'Reminder e-mail' fails and the workflow stops. What happens to this customer?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are marked as reminded and never get a mail"
+        },
+        {
+          "id": "b",
+          "label": "They get two mails tomorrow"
+        },
+        {
+          "id": "c",
+          "label": "They are not marked, so tomorrow's run tries again"
+        },
+        {
+          "id": "d",
+          "label": "Their account is closed"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Marking comes after sending, so a failed mail is tried again the next day. If the two steps were swapped, the customer would be forgotten. What is still missing: nobody gets a message that it failed. Source: your own file, n8n.md, section 4.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "Every day at 08:00\n  -> Accounts ending soon (asks the site)\n  -> Reminder e-mail\n  -> Mark as reminded"
+      },
+      "level": 3,
+      "id": "q-11"
     }
   ],
   "notes": []

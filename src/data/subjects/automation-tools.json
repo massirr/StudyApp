@@ -214,6 +214,38 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In a BPMN drawing, which shape shows the question 'Is the VAT number filled in?'",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A diamond"
+        },
+        {
+          "id": "b",
+          "label": "A circle"
+        },
+        {
+          "id": "c",
+          "label": "A rounded rectangle"
+        },
+        {
+          "id": "d",
+          "label": "A lane"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A diamond is a gateway: the path splits there. A circle is an event such as start or end, a rounded rectangle is a task, and a lane shows who does the work. Source: public page (Lucid), not course material.",
+      "sourceUrls": [
+        "https://lucid.co/diagram/bpmn/tutorial"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

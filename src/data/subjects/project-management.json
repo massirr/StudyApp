@@ -5,7 +5,14 @@
   "shortLabel": "PM",
   "tagline": "Oral exam, 19 January 2027, 11:30",
   "sourcePolicy": "any",
-  "sources": [],
+  "sources": [
+    {
+      "label": "Canvas: Project Management modules",
+      "url": "https://thomasmore.instructure.com/courses/56030/modules",
+      "usageNote": "All slides, the KICK videos (chapters 1 to 7) and the charter templates.",
+      "id": "src-1"
+    }
+  ],
   "topics": [
     {
       "slug": "basics",

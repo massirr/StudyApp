@@ -947,6 +947,39 @@
       ],
       "level": 2,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What are the six steps for reading a chart, in the right order?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Title, chart, axis, story, questions, trends and deviations"
+        },
+        {
+          "id": "b",
+          "label": "Axis, title, chart, trends and deviations, story, questions"
+        },
+        {
+          "id": "c",
+          "label": "Title, axis, chart, trends and deviations, questions, story"
+        },
+        {
+          "id": "d",
+          "label": "Story, title, axis, chart, questions, trends and deviations"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Canvas says you must know these by heart. First what you see (title, axis, chart), then what stands out, then what you still want to know, then the story. Source: slides Reading charts, slide 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997139"
+      ],
+      "level": 1,
+      "id": "q-23"
     }
   ],
   "notes": []

@@ -111,6 +111,52 @@
       ],
       "studyOrder": 4,
       "id": "t-3"
+    },
+    {
+      "slug": "excel",
+      "title": "Excel",
+      "summary": "Data tables, goal seek, XLOOKUP, SUMIF, IF and pivot tables.",
+      "subtopics": [
+        {
+          "id": "what-if",
+          "title": "What-if analysis",
+          "summary": "Data table for scenarios, goal seek for one unknown."
+        },
+        {
+          "id": "functions",
+          "title": "Functions",
+          "summary": "XLOOKUP finds, SUMIF adds, IF chooses."
+        },
+        {
+          "id": "pivot",
+          "title": "Pivot tables",
+          "summary": "Rows, columns, values and filters."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: goal seek",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4047053"
+        },
+        {
+          "label": "Canvas: data tables",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4047054"
+        },
+        {
+          "label": "Canvas: Countif Sumif.xlsx",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4055393"
+        },
+        {
+          "label": "Canvas: Xlookup If.xlsx",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4055394"
+        },
+        {
+          "label": "Canvas: Pivot tables & charts.xlsx",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/4055395"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-4"
     }
   ],
   "questions": [],

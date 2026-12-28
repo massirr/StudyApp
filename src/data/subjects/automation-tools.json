@@ -86,6 +86,48 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "reliability",
+      "title": "Reliability and reading a workflow",
+      "summary": "Nothing may fail silently: find where a workflow breaks and what is missing.",
+      "subtopics": [
+        {
+          "id": "error-workflow",
+          "title": "n8n error workflow",
+          "summary": "A second workflow that starts when a published workflow fails."
+        },
+        {
+          "id": "idempotency",
+          "title": "Idempotency",
+          "summary": "The same event twice gives the same result as once."
+        },
+        {
+          "id": "reading",
+          "title": "Reading a workflow",
+          "summary": "Trigger, strange input, empty branches, failure, duplicates, secrets."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: course overview",
+          "url": "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+        },
+        {
+          "label": "Public page: handle errors, n8n docs",
+          "url": "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully"
+        },
+        {
+          "label": "Public page: Error Trigger, n8n docs",
+          "url": "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.errortrigger"
+        },
+        {
+          "label": "Public page: idempotency, Hookdeck",
+          "url": "https://hookdeck.com/guides/webhooks/implement-webhook-idempotency"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

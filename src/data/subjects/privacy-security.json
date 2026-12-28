@@ -790,6 +790,38 @@
       ],
       "level": 1,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Management stops the export button for ID scans completely, because the risk is too high. Which risk option is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reduce"
+        },
+        {
+          "id": "b",
+          "label": "Transfer"
+        },
+        {
+          "id": "c",
+          "label": "Accept"
+        },
+        {
+          "id": "d",
+          "label": "Avoid"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Avoid means you stop the risky activity. Reduce would keep the export and protect it, for example with a limit and an approval. Source: session 5, slide 28.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 1,
+      "id": "q-19"
     }
   ],
   "notes": []

@@ -6,7 +6,42 @@
   "tagline": "Multiple choice + 1 oral question, 21 January 2027, 10:40",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "by-design",
+      "title": "Session 1: thinking by design",
+      "summary": "Article 25 GDPR, measures, the CIA triad, the 8 strategies, CISA and the Cyber Resilience Act.",
+      "subtopics": [
+        {
+          "id": "art25",
+          "title": "By design and by default",
+          "summary": "Article 25(1) builds protection in; article 25(2) makes the safe setting the standard one."
+        },
+        {
+          "id": "strategies",
+          "title": "The 8 strategies",
+          "summary": "Minimise, separate, abstract, hide; inform, control, enforce, demonstrate."
+        },
+        {
+          "id": "secure",
+          "title": "Secure by design",
+          "summary": "CISA: own, inform, lead. The CRA sets rules for products with digital elements."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 1 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+        },
+        {
+          "label": "Canvas: Hoepman, the blue book",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

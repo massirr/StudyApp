@@ -983,6 +983,38 @@
       ],
       "level": 1,
       "id": "q-24"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A bank's model refuses loans in one district. No loans means no repayment data, so the next model refuses that district again. What is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A feedback loop"
+        },
+        {
+          "id": "b",
+          "label": "A hallucination"
+        },
+        {
+          "id": "c",
+          "label": "Goal drift"
+        },
+        {
+          "id": "d",
+          "label": "Elevation of privilege"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The output of the model decides which data it gets next, so the unfairness confirms itself. Nobody attacks anything, so only the AI lens finds it. Source: session 6, slides 26 to 44.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 1,
+      "id": "q-25"
     }
   ],
   "notes": []

@@ -1015,6 +1015,38 @@
       ],
       "level": 1,
       "id": "q-25"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Recruiters always follow the AI score without thinking. Which AI Act requirement answers this risk most directly?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Logs (article 12)"
+        },
+        {
+          "id": "b",
+          "label": "Data governance (article 10)"
+        },
+        {
+          "id": "c",
+          "label": "Human oversight (article 14)"
+        },
+        {
+          "id": "d",
+          "label": "Cybersecurity (article 15)"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The risk is loss of human control. Oversight means that a person understands the output and can really say no. Logs only show afterwards what happened. Source: session 6, slides 51 to 59.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-26"
     }
   ],
   "notes": []

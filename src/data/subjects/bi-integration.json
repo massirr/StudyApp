@@ -361,6 +361,38 @@
       ],
       "level": 2,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A company can give a discount to 100 customers so that they stay. According to the book, who should get it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The customers with the highest risk of leaving"
+        },
+        {
+          "id": "b",
+          "label": "The customers with the lowest risk of leaving"
+        },
+        {
+          "id": "c",
+          "label": "The customers whose behaviour the discount changes most"
+        },
+        {
+          "id": "d",
+          "label": "The customers who buy the most"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The book calls this lift, and you learn it from a small random experiment. In one company the reward made high-risk customers leave more, in another it helped them. So risk alone does not tell you. Source: book, chapter 3, p. 35-40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-5"
     }
   ],
   "notes": []

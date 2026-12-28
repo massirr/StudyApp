@@ -650,6 +650,38 @@
       ],
       "level": 2,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A well-dressed, friendly candidate is hired as accountant. Nobody checked if they can do the work. Which bias fits best?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Authority bias"
+        },
+        {
+          "id": "b",
+          "label": "Anchoring bias"
+        },
+        {
+          "id": "c",
+          "label": "Halo effect"
+        },
+        {
+          "id": "d",
+          "label": "Negativity bias"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "One good impression colours the whole judgement. Authority bias needs a position of power or expertise, and a candidate does not have that here. Source: slides Biases, slide 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-14"
     }
   ],
   "notes": []

@@ -181,6 +181,36 @@
       ],
       "studyOrder": 5,
       "id": "t-5"
+    },
+    {
+      "slug": "ai",
+      "title": "Session 6: AI risks and the AI Act",
+      "summary": "15 AI risks, read with STRIDE, LINDDUN and a third lens, and the AI Act measures.",
+      "subtopics": [
+        {
+          "id": "risks",
+          "title": "15 risks in five families",
+          "summary": "Agentic AI, bias and fairness, reliability, security and privacy, scale and control."
+        },
+        {
+          "id": "lenses",
+          "title": "Three lenses",
+          "summary": "STRIDE and LINDDUN miss a model that is simply wrong or unfair."
+        },
+        {
+          "id": "aiact",
+          "title": "EU AI Act and frameworks",
+          "summary": "Capabilities for high-risk AI, the dates, and five frameworks."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 6 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+        }
+      ],
+      "studyOrder": 6,
+      "id": "t-6"
     }
   ],
   "questions": [],

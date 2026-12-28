@@ -1037,6 +1037,38 @@
       ],
       "level": 1,
       "id": "q-25"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Why is a random 80/20 split wrong for a time series?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The test set becomes too small"
+        },
+        {
+          "id": "b",
+          "label": "The model trains on days that come after the test days"
+        },
+        {
+          "id": "c",
+          "label": "Prophet cannot read dates that are not sorted"
+        },
+        {
+          "id": "d",
+          "label": "The weekly pattern disappears"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The model would already have seen the future. That is leakage, and the score is too good. Train on the past and test on the period after it. Say it out loud: how is this linked to lesson 6? Source: lecture 7, split by time.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 1,
+      "id": "q-26"
     }
   ],
   "notes": []

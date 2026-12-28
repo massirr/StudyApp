@@ -451,6 +451,38 @@
       ],
       "level": 1,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "On the Melbourne prices, a tree without a limit has an MAE of $864 on training data and $251,689 on test data. What helps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Set max_depth, or use a random forest"
+        },
+        {
+          "id": "b",
+          "label": "Scale the features"
+        },
+        {
+          "id": "c",
+          "label": "Let the tree grow deeper"
+        },
+        {
+          "id": "d",
+          "label": "Test on the training data"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The gap shows overfitting. A limit on depth stops the tree from memorizing. In class the forest lowered the test MAE to $190,415. Scaling changes almost nothing, because a split only uses the order of the values. Say it out loud: what happens if max_depth is too small? Source: lecture 2, disadvantages and solutions.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-8"
     }
   ],
   "notes": []

@@ -1146,6 +1146,38 @@
       ],
       "level": 2,
       "id": "q-29"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Candidates do not know that an AI gives them a score, and they cannot object. Which strategies answer this threat?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Inform and control"
+        },
+        {
+          "id": "b",
+          "label": "Hide and separate"
+        },
+        {
+          "id": "c",
+          "label": "Abstract and minimise"
+        },
+        {
+          "id": "d",
+          "label": "Enforce and demonstrate"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The threat is unawareness and unintervenability. Inform solves the part 'they do not know', control solves the part 'they cannot act'. Source: session 3, slides 27 to 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 1,
+      "id": "q-30"
     }
   ],
   "notes": []

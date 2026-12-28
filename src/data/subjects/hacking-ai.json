@@ -316,6 +316,40 @@
       ],
       "level": 2,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The exam slide lists what the case paper must explain. Which of these are on it? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "The work you did manually"
+        },
+        {
+          "id": "b",
+          "label": "How you combat bias"
+        },
+        {
+          "id": "c",
+          "label": "A full copy of the AI output"
+        },
+        {
+          "id": "d",
+          "label": "The effect of setups on quality, speed and token usage"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "The slide asks what you did, how you automated it, which models you tried, and what the effect was. Copied AI output is on the 'don't' list. Source: deck 5, pages 2 and 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 1,
+      "id": "q-7"
     }
   ],
   "notes": []

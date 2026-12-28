@@ -870,6 +870,38 @@
       ],
       "level": 2,
       "id": "q-23"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which risk climbed in every list: place 8 in 2023-24, place 6 in 2025, place 3 in 2026?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Improper Output Handling"
+        },
+        {
+          "id": "b",
+          "label": "Excessive Agency"
+        },
+        {
+          "id": "c",
+          "label": "Prompt Injection"
+        },
+        {
+          "id": "d",
+          "label": "Misinformation"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "AI agents use more and more tools, so too much freedom matters more; that reason is our explanation, not a quote. Improper Output Handling did the opposite: 2, 5, 10. Prompt Injection stayed number 1. In the oral, say the 2026 name and number first, then the older one. Source: deck 5, page 3, links to the three lists.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 1,
+      "id": "q-24"
     }
   ],
   "notes": []

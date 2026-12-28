@@ -340,6 +340,38 @@
       ],
       "level": 1,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A manager says: \"We promised job security, so we keep the staff, whatever it costs.\" Which theory is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Consequentialism"
+        },
+        {
+          "id": "b",
+          "label": "Virtue ethics"
+        },
+        {
+          "id": "c",
+          "label": "Ethics of care"
+        },
+        {
+          "id": "d",
+          "label": "Deontology"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The manager follows a duty (keep your promise) and does not look at the results. That is Kant's ethics of duty. Source: session 2, slides 33 to 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

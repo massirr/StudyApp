@@ -135,6 +135,39 @@
       ],
       "studyOrder": 4,
       "id": "t-4"
+    },
+    {
+      "slug": "git-troubleshooting",
+      "title": "Git and troubleshooting",
+      "summary": "Work safely on shared code, and find out why something fails.",
+      "subtopics": [
+        {
+          "id": "git",
+          "title": "Git workflow",
+          "summary": "Branch, pull request, merge, rebase and revert."
+        },
+        {
+          "id": "debug",
+          "title": "Troubleshooting",
+          "summary": "Symptom, logs, status and events, one change, test again."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 3, branching",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4042168"
+        },
+        {
+          "label": "Canvas: lecture 4, workflows",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+        },
+        {
+          "label": "Canvas: lecture 13, exam preparation",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-5"
     }
   ],
   "questions": [],

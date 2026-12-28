@@ -573,6 +573,38 @@
       ],
       "level": 1,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The team cannot work, because the client does not send the logo files. Who removes this obstacle, and who decides what gets priority?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Product Owner does both"
+        },
+        {
+          "id": "b",
+          "label": "The Scrum Master removes the obstacle, the Product Owner decides the priority"
+        },
+        {
+          "id": "c",
+          "label": "The team does both, without telling anybody"
+        },
+        {
+          "id": "d",
+          "label": "The Scrum Master decides the priority, the Product Owner removes the obstacle"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Scrum Master: process. Product Owner: product. The Scrum Master helps the team and is not its boss. Source: week 9, pages 19 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-13"
     }
   ],
   "notes": []

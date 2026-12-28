@@ -5,7 +5,14 @@
   "shortLabel": "ML",
   "tagline": "Oral exam, 18 January 2027, 09:45",
   "sourcePolicy": "any",
-  "sources": [],
+  "sources": [
+    {
+      "label": "Canvas: exam recap",
+      "url": "https://thomasmore.instructure.com/courses/56444/modules/items/4078448",
+      "usageNote": "The whole course as one project in five stages. Forecasting is not in it: use lecture 7.",
+      "id": "src-1"
+    }
+  ],
   "topics": [
     {
       "slug": "recap",

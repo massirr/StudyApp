@@ -31,6 +31,35 @@
       ],
       "studyOrder": 2,
       "id": "t-1"
+    },
+    {
+      "slug": "argumentation",
+      "title": "3. Argumentation models",
+      "summary": "Toulmin for one argument, the 7 steps for a whole decision.",
+      "subtopics": [
+        {
+          "id": "toulmin",
+          "title": "Toulmin",
+          "summary": "Claim, grounds, warrant, backing, qualifier, rebuttal."
+        },
+        {
+          "id": "seven-steps",
+          "title": "7-step procedure",
+          "summary": "Label arguments R, C, F or E; rights weigh more than consequences."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 3 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+        },
+        {
+          "label": "Canvas: worked 7-step exercise",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/3910748"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-2"
     }
   ],
   "questions": [],

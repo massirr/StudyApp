@@ -128,6 +128,57 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "agents-risk-cost",
+      "title": "Agents, risks and cost",
+      "summary": "Why an agent, what it may never do, what can go wrong, and what it costs.",
+      "subtopics": [
+        {
+          "id": "agent-workflow",
+          "title": "Agent or workflow",
+          "summary": "An agent chooses its own steps; a workflow follows fixed ones."
+        },
+        {
+          "id": "human-in-the-loop",
+          "title": "Human-in-the-loop",
+          "summary": "A person approves before something important happens."
+        },
+        {
+          "id": "security-privacy",
+          "title": "Security and privacy",
+          "summary": "Prompt injection, least privilege, data minimisation, telling people it is an AI."
+        },
+        {
+          "id": "cost",
+          "title": "Cost",
+          "summary": "Hours saved, running cost and months to earn it back."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: course overview",
+          "url": "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+        },
+        {
+          "label": "Public page: workflows and agents, Anthropic",
+          "url": "https://www.anthropic.com/research/building-effective-agents"
+        },
+        {
+          "label": "Public page: prompt injection, OWASP",
+          "url": "https://genai.owasp.org/llm2026/llm012026-prompt-injection/"
+        },
+        {
+          "label": "Public page: GDPR principles, European Commission",
+          "url": "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+        },
+        {
+          "label": "Your own file: decision 0008, what Marieke approves",
+          "url": "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0008-agents-act-marieke-approves-refunds-and-promises.md"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

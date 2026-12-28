@@ -1264,6 +1264,38 @@
       ],
       "level": 2,
       "id": "q-32"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 2. Prophet has a test MAE of about 121 cyclists per day, ARIMA(1,1,1) about 226. Why is this comparison not completely fair?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "ARIMA was tested on other dates"
+        },
+        {
+          "id": "b",
+          "label": "Prophet also gets weather, holidays and seasonal patterns; this ARIMA sees only past counts"
+        },
+        {
+          "id": "c",
+          "label": "ARIMA was trained on the test set"
+        },
+        {
+          "id": "d",
+          "label": "MAE cannot compare two models"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Both models were scored on the same 151 days, so the scores are right. But you compare two models with different information, not only two methods. This ARIMA has no weekly part. A fairer test would give it a seasonal part and the same weather. Say it out loud: what can you still conclude? Source: lecture 7, evaluation (ARIMA was your own bonus and may not be on the slides).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-33"
     }
   ],
   "notes": []

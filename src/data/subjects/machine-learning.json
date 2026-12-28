@@ -905,6 +905,38 @@
       ],
       "level": 1,
       "id": "q-21"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What does fit do, and what does transform do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "fit learns the numbers from the training rows; transform uses them on any rows"
+        },
+        {
+          "id": "b",
+          "label": "fit is for the test set; transform is for the training set"
+        },
+        {
+          "id": "c",
+          "label": "fit changes the data; transform trains the model"
+        },
+        {
+          "id": "d",
+          "label": "They do the same, but transform is faster"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The scaler learns one mean and one standard deviation per column, from the training rows only. The test rows then use the same numbers. If you fit on all rows, the test set has helped, and the exam is no longer fair. Say it out loud: what are the mean and the standard deviation after scaling? Source: lecture 6, how to avoid leakage.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 1,
+      "id": "q-22"
     }
   ],
   "notes": []

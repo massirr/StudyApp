@@ -527,6 +527,39 @@
       ],
       "level": 2,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why do you tag an image with the commit SHA and not with 'latest'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The tag tells exactly which code is inside, so you can go back to it"
+        },
+        {
+          "id": "b",
+          "label": "The image becomes smaller"
+        },
+        {
+          "id": "c",
+          "label": "GHCR refuses the tag 'latest'"
+        },
+        {
+          "id": "d",
+          "label": "Kubernetes starts it faster"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "'latest' can point to another image tomorrow, so 'the previous version' means nothing. A SHA belongs to one commit. Sources: lecture 11, page 4; lecture 12, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 1,
+      "id": "q-11"
     }
   ],
   "notes": []

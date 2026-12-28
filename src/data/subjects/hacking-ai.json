@@ -512,6 +512,38 @@
       ],
       "level": 1,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Your aunt shares a false story. She believes it is true. What is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Misinformation"
+        },
+        {
+          "id": "b",
+          "label": "Disinformation"
+        },
+        {
+          "id": "c",
+          "label": "FIMI"
+        },
+        {
+          "id": "d",
+          "label": "Satire"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The difference is the intention. Disinformation is made and shared on purpose. Misinformation is shared by somebody who does not know that it is false. Source: deck 4, the part 'What is disinformation'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 1,
+      "id": "q-13"
     }
   ],
   "notes": []

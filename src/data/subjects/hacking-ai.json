@@ -836,6 +836,40 @@
       ],
       "level": 2,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which two risks were new in the 2025 list compared with 2023-24? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Supply Chain"
+        },
+        {
+          "id": "b",
+          "label": "Vector and Embedding Weaknesses"
+        },
+        {
+          "id": "c",
+          "label": "Excessive Agency"
+        },
+        {
+          "id": "d",
+          "label": "System Prompt Leakage"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Many applications started to search in their own documents (RAG), so the search layer got its own risk. System Prompt Leakage is about secrets and rules in the prompt; in 2026 it is called Hidden Context Exposure. The other two were already in the 2023-24 list. Sources: deck 5, page 3, links to the lists; deck 3, pages 6 and 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-23"
     }
   ],
   "notes": []

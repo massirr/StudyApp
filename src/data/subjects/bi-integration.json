@@ -521,6 +521,39 @@
       ],
       "level": 2,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Reading a sales chart, you write: 'Sales rise every year, except in 2020.' Which step is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Chart"
+        },
+        {
+          "id": "b",
+          "label": "Trends and deviations"
+        },
+        {
+          "id": "c",
+          "label": "Questions"
+        },
+        {
+          "id": "d",
+          "label": "Story"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The rise is the trend, 2020 is the deviation. 'What happened in 2020?' would be the step questions. Source: slides Reading charts, slides 5 to 9, and the solved charts on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997140"
+      ],
+      "level": 2,
+      "id": "q-10"
     }
   ],
   "notes": []

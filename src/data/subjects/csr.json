@@ -954,6 +954,38 @@
       ],
       "level": 2,
       "id": "q-23"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does the doughnut model add to the circular economy?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A social minimum for people, next to the limits of the planet"
+        },
+        {
+          "id": "b",
+          "label": "A method to recycle materials faster"
+        },
+        {
+          "id": "c",
+          "label": "A tax on the use of raw materials"
+        },
+        {
+          "id": "d",
+          "label": "A certificate for sustainable companies"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The circular economy is mostly about materials. The doughnut looks at people and planet together. Amsterdam uses it to guide city policy. Source: session 6, slides 16 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-24"
     }
   ],
   "notes": []

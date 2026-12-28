@@ -274,6 +274,39 @@
       ],
       "level": 2,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What changed in the Business Roundtable statement of August 2019?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The CEOs committed to all stakeholders, and not mainly to shareholders"
+        },
+        {
+          "id": "b",
+          "label": "The CEOs promised to stop paying dividends to shareholders"
+        },
+        {
+          "id": "c",
+          "label": "The CEOs agreed that governments should set company goals"
+        },
+        {
+          "id": "d",
+          "label": "The CEOs adopted the 17 Sustainable Development Goals"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The statement names customers, employees, suppliers, communities and shareholders. This is a move from shareholder theory to stakeholder theory. Source: session 1, slides 29 and 30, and the statement on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852",
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910745"
+      ],
+      "level": 1,
+      "id": "q-3"
     }
   ],
   "notes": []

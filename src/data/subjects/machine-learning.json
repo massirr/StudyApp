@@ -135,6 +135,31 @@
       ],
       "studyOrder": 5,
       "id": "t-5"
+    },
+    {
+      "slug": "leakage",
+      "title": "Lesson 6: data leakage and pipelines",
+      "summary": "Find scores that are too good, and stop leaks with a pipeline.",
+      "subtopics": [
+        {
+          "id": "types",
+          "title": "Two types of leakage",
+          "summary": "Target leakage and train/test contamination."
+        },
+        {
+          "id": "pipeline",
+          "title": "Pipelines",
+          "summary": "Every step is fitted on training rows only."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 6, data leakage",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+        }
+      ],
+      "studyOrder": 6,
+      "id": "t-6"
     }
   ],
   "questions": [],

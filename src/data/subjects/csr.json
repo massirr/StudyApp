@@ -468,6 +468,38 @@
       ],
       "level": 2,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "\"Public transport should be free, because more people on the bus means fewer cars on the road.\" In Toulmin's model, what is the part after \"because\"?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The claim"
+        },
+        {
+          "id": "b",
+          "label": "The warrant"
+        },
+        {
+          "id": "c",
+          "label": "The qualifier"
+        },
+        {
+          "id": "d",
+          "label": "The rebuttal"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The course example uses this sentence as the warrant: the link that shows why the grounds (less traffic and pollution) support the claim. Source: session 3, slides 16 and 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 1,
+      "id": "q-9"
     }
   ],
   "notes": []

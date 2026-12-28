@@ -255,6 +255,39 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why do you fill the missing total_bedrooms with the median and not with the mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A few huge districts pull the mean up; the median stays at a typical district"
+        },
+        {
+          "id": "b",
+          "label": "The median removes the skew from the column"
+        },
+        {
+          "id": "c",
+          "label": "The mean cannot be calculated when values are missing"
+        },
+        {
+          "id": "d",
+          "label": "The median is always more accurate"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The column is right-skewed: the long tail points to the right. Filling about 1% of the rows does not change that shape. It only chooses a fair value for the gaps. Say it out loud: on which rows does the imputer learn the median, and why only there? Sources: lecture 1; exam recap.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

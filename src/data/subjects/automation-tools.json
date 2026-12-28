@@ -546,6 +546,38 @@
       },
       "level": 3,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What makes something an agent and not a workflow with an AI step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It uses a larger model"
+        },
+        {
+          "id": "b",
+          "label": "It runs every minute"
+        },
+        {
+          "id": "c",
+          "label": "It sends its answer to a customer"
+        },
+        {
+          "id": "d",
+          "label": "The model itself chooses the next step and the tool"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In a workflow the path is fixed in advance, also when one step uses AI. An agent directs its own steps. That helps with cases that all differ, but it costs more and mistakes can add up. So start with the simplest option. Source: public page (Anthropic).",
+      "sourceUrls": [
+        "https://www.anthropic.com/research/building-effective-agents"
+      ],
+      "level": 2,
+      "id": "q-12"
     }
   ],
   "notes": []

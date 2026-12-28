@@ -160,6 +160,31 @@
       ],
       "studyOrder": 6,
       "id": "t-6"
+    },
+    {
+      "slug": "forecasting",
+      "title": "Lesson 7: forecasting with Prophet",
+      "summary": "Predict the future from the past, and test it in time order.",
+      "subtopics": [
+        {
+          "id": "model",
+          "title": "The Prophet model",
+          "summary": "Trend, seasonality, holidays, error."
+        },
+        {
+          "id": "evaluate",
+          "title": "Evaluate a forecast",
+          "summary": "Time split, rolling cross-validation, metrics."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 7, forecasting",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+        }
+      ],
+      "studyOrder": 7,
+      "id": "t-7"
     }
   ],
   "questions": [],

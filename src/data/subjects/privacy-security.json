@@ -534,6 +534,38 @@
       ],
       "level": 1,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "For which plan is a DPIA most clearly needed?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A bookshop that keeps names and addresses to send parcels"
+        },
+        {
+          "id": "b",
+          "label": "A sports club with a list of members and phone numbers"
+        },
+        {
+          "id": "c",
+          "label": "An insurer that lets AI score all customers on their health data"
+        },
+        {
+          "id": "d",
+          "label": "A company website with a contact form"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Count the signals: scoring with AI, sensitive data and large scale. Two or more usually means yes. Source: session 3, slide 34.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 1,
+      "id": "q-11"
     }
   ],
   "notes": []

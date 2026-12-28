@@ -216,7 +216,7 @@
     },
     {
       "topicId": "t-1",
-      "prompt": "What does the highlighted idea in this line do: COPY --from=builder?",
+      "prompt": "What does COPY --from=builder do in this Dockerfile?",
       "type": "single",
       "options": [
         {

@@ -633,6 +633,38 @@
       },
       "level": 2,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The readiness probe of a Pod fails, the liveness probe succeeds. What does Kubernetes do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It restarts the container"
+        },
+        {
+          "id": "b",
+          "label": "It deletes the Deployment"
+        },
+        {
+          "id": "c",
+          "label": "It rolls back to the previous version"
+        },
+        {
+          "id": "d",
+          "label": "It sends no traffic to the Pod, but keeps it running"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Readiness decides about traffic, liveness decides about a restart. You see Running with 0/1 ready. Check the Events in 'kubectl describe pod'. Source: lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

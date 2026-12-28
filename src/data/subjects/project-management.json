@@ -378,6 +378,39 @@
       ],
       "level": 1,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Cut 10 min, then boil 14 min and at the same time make croutons 10 min. Garnish 2 min when both are ready. How much float do the croutons have, and how long does everything take?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "0 minutes float, 36 minutes in total"
+        },
+        {
+          "id": "b",
+          "label": "10 minutes float, 24 minutes in total"
+        },
+        {
+          "id": "c",
+          "label": "4 minutes float, 26 minutes in total"
+        },
+        {
+          "id": "d",
+          "label": "4 minutes float, 36 minutes in total"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Critical path: 10 + 14 + 2 = 26. The croutons take 10 of the 14 boiling minutes, so they can be 4 minutes late. The minutes are rounded from the soup example. Source: KICK chapter 3, Gantt picture; week 2, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-7"
     }
   ],
   "notes": []

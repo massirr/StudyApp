@@ -1069,6 +1069,38 @@
       ],
       "level": 1,
       "id": "q-26"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "In rolling cross-validation, what does horizon='365 days' mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Each round predicts and scores the 365 days after its cutoff"
+        },
+        {
+          "id": "b",
+          "label": "The first training period is 365 days"
+        },
+        {
+          "id": "c",
+          "label": "There are 365 days between two cutoffs"
+        },
+        {
+          "id": "d",
+          "label": "The model uses only the last 365 days"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "initial is the length of the first training period, period is the time between two cutoffs, horizon is how far ahead you predict. The training data always comes before the scored days. Say it out loud: why does the error usually grow further ahead? Source: lecture 7, rolling cross-validation.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-27"
     }
   ],
   "notes": []

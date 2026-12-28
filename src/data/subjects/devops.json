@@ -560,6 +560,42 @@
       ],
       "level": 1,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What happens if you remove the last line of this scan step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The scan no longer runs"
+        },
+        {
+          "id": "b",
+          "label": "Only critical problems are shown"
+        },
+        {
+          "id": "c",
+          "label": "Problems are listed, but the job stays green"
+        },
+        {
+          "id": "d",
+          "label": "The image is deleted"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A step fails when its exit code is not 0. Without exit-code 1, Trivy only reports, so it blocks nothing. Source: lecture 6, page 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "with:\n  image-ref: 'myapp:latest'\n  severity: 'CRITICAL,HIGH'\n  exit-code: '1'"
+      },
+      "level": 2,
+      "id": "q-12"
     }
   ],
   "notes": []

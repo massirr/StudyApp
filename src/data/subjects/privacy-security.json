@@ -470,6 +470,38 @@
       ],
       "level": 2,
       "id": "q-8"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A clinic's login page says 'wrong password' for patients and 'unknown e-mail address' for everybody else. Which LINDDUN threat is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Linking"
+        },
+        {
+          "id": "b",
+          "label": "Non-compliance"
+        },
+        {
+          "id": "c",
+          "label": "Non-repudiation"
+        },
+        {
+          "id": "d",
+          "label": "Detecting"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "You find out that somebody is a patient just by watching the answer, without reading any data. The measure is the same answer for every address. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-9"
     }
   ],
   "notes": []

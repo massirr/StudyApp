@@ -286,6 +286,39 @@
       },
       "level": 2,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which of these are bad ways to give a password to a container? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "ENV DB_PASSWORD=... in the Dockerfile"
+        },
+        {
+          "id": "b",
+          "label": "A value given when the container starts"
+        },
+        {
+          "id": "c",
+          "label": "ARG DB_PASSWORD during the build"
+        },
+        {
+          "id": "d",
+          "label": "A secret file mounted at runtime"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "ENV and ARG leave the value in the image or its history, so everybody with the image can read it. Give secrets at runtime. Source: lecture 6, page 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-4"
     }
   ],
   "notes": []

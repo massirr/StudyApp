@@ -213,6 +213,43 @@
       },
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does the highlighted idea in this line do: COPY --from=builder?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It takes files from an earlier stage of the same Dockerfile"
+        },
+        {
+          "id": "b",
+          "label": "It downloads files from Docker Hub"
+        },
+        {
+          "id": "c",
+          "label": "It copies files from your laptop"
+        },
+        {
+          "id": "d",
+          "label": "It copies files from a running container"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "This is a multi-stage build. The first stage has the build tools, the last stage takes only the result. The final image is smaller and has fewer parts to attack. Sources: TaskFlow task 13; lecture 6, pages 13 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066757",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "codeSnippet": {
+        "language": "dockerfile",
+        "code": "FROM node:22-alpine\nWORKDIR /app\nCOPY --from=builder --chown=taskflow:nodejs /app ./\nUSER taskflow\nCMD [\"node\", \"server.js\"]"
+      },
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

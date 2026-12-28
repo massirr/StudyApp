@@ -427,6 +427,38 @@
       },
       "level": 2,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which command also deletes the data of the database?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "docker compose stop"
+        },
+        {
+          "id": "b",
+          "label": "docker compose down"
+        },
+        {
+          "id": "c",
+          "label": "docker compose down -v"
+        },
+        {
+          "id": "d",
+          "label": "docker compose restart"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "-v removes the volumes, and the data lives there. A normal 'down' removes containers and networks but keeps named volumes. Source: lecture 7, page 54.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 1,
+      "id": "q-8"
     }
   ],
   "notes": []

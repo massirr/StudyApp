@@ -35,6 +35,31 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "trees",
+      "title": "Lesson 2: trees and random forests",
+      "summary": "How a tree chooses a split, why it overfits, and how a forest helps.",
+      "subtopics": [
+        {
+          "id": "tree",
+          "title": "One tree",
+          "summary": "Gini, greedy splits, depth."
+        },
+        {
+          "id": "forest",
+          "title": "Random forest",
+          "summary": "Random rows, random features, then a vote or an average."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 2, trees and forests",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

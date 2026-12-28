@@ -321,6 +321,39 @@
       ],
       "level": 1,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "On the California data, linear regression has an RMSE of $68,233 on training data and $68,322 in cross-validation. A tree without a limit has $0 and $68,363. What do you conclude?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Both models overfit"
+        },
+        {
+          "id": "b",
+          "label": "Linear regression underfits, the tree overfits"
+        },
+        {
+          "id": "c",
+          "label": "The tree is best, because its training error is $0"
+        },
+        {
+          "id": "d",
+          "label": "Both models are fine, because the CV scores are equal"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Bad on both sides means underfitting: the model is too simple. Perfect on training and bad on new data means overfitting: the model memorized. You only see the difference when you put the two scores side by side. Say it out loud: name one fix for each. Sources: lecture 1; exam recap, the balancing act (the labels on that slide look swapped).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 2,
+      "id": "q-4"
     }
   ],
   "notes": []

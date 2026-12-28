@@ -502,6 +502,38 @@
       ],
       "level": 2,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the difference between linking and identifying?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Linking is about systems, identifying is about people"
+        },
+        {
+          "id": "b",
+          "label": "Linking joins data about a person, even without a name. Identifying finds out who the person is"
+        },
+        {
+          "id": "c",
+          "label": "Linking is legal, identifying is not"
+        },
+        {
+          "id": "d",
+          "label": "There is no difference"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A profile of 'user 4711' is already linking. It becomes identifying when you know who user 4711 is. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 1,
+      "id": "q-10"
     }
   ],
   "notes": []

@@ -615,6 +615,38 @@
       },
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Two models have the same MAE. Model A has one huge miss, model B has many small ones. Which metric shows the difference?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "MAE"
+        },
+        {
+          "id": "b",
+          "label": "Accuracy"
+        },
+        {
+          "id": "c",
+          "label": "RMSE"
+        },
+        {
+          "id": "d",
+          "label": "Recall"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "RMSE squares the errors first, so a big miss counts much more. Example: errors 1, 0 and 2 give an MAE of 1.00 and an RMSE of 1.29. Both are in the unit of the target; MSE is in squared units. Say it out loud: when would you report MAE and when RMSE? Source: lecture 4, regression metrics.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 1,
+      "id": "q-13"
     }
   ],
   "notes": []

@@ -807,6 +807,40 @@
       ],
       "level": 2,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which statements about PCA are true? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "It builds new columns from all the original ones"
+        },
+        {
+          "id": "b",
+          "label": "It keeps the two best original features"
+        },
+        {
+          "id": "c",
+          "label": "It does not look at the target"
+        },
+        {
+          "id": "d",
+          "label": "Usually you scale the features first"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "PCA looks for the directions with the most spread. A column with large numbers would win only because of its unit, so you scale first. It never sees the target, so it is unsupervised. Say it out loud: what do you lose when you explain a PCA model to a client? Source: lecture 5, PCA.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 1,
+      "id": "q-19"
     }
   ],
   "notes": []

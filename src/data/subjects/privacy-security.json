@@ -277,6 +277,39 @@
       ],
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which of these are organisational measures? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Encrypting the database"
+        },
+        {
+          "id": "b",
+          "label": "A yearly training for recruiters"
+        },
+        {
+          "id": "c",
+          "label": "Automatic deletion after two years"
+        },
+        {
+          "id": "d",
+          "label": "A contract with a supplier about data use"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Training and contracts work through people and agreements. Encryption and automatic deletion are built into the system, so they are technical. Source: session 1, theory slides on measures.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-3"
     }
   ],
   "notes": []

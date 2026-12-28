@@ -6,7 +6,37 @@
   "tagline": "Oral exam, 13 January 2027, 15:30",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "owasp-risks",
+      "title": "The ten OWASP LLM risks",
+      "summary": "Recognise each risk, explain it in your own words, and give an attack.",
+      "subtopics": [
+        {
+          "id": "recognise",
+          "title": "Which risk is it?",
+          "summary": "Match a story to a risk."
+        },
+        {
+          "id": "versions",
+          "title": "Older lists",
+          "summary": "What changed between 2023-24, 2025 and 2026."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: deck 3, AI risks",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+        },
+        {
+          "label": "Canvas: deck 5, exam preparation",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

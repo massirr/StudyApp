@@ -380,6 +380,38 @@
       },
       "level": 1,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Every night, one folder on one server must be copied to a backup disk. Nothing else is connected. What is the simplest good choice?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An AI agent"
+        },
+        {
+          "id": "b",
+          "label": "An n8n workflow with a webhook"
+        },
+        {
+          "id": "c",
+          "label": "A shell script started by cron"
+        },
+        {
+          "id": "d",
+          "label": "A person with a checklist"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "One machine, one fixed time, fixed steps: a script and cron are enough. n8n is useful when several services must be connected. Trade-off: a script fails silently unless you add a message for failures, and you must test if the backup can be restored. Source: Canvas, course overview, question type 'Choose and justify'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-7"
     }
   ],
   "notes": []

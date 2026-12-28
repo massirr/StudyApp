@@ -412,7 +412,7 @@
       "correctOptionIds": [
         "d"
       ],
-      "explanation": "That makes a tree fast to build, but the total tree is not always the best one. It is also a reason why a tree overfits easily. Say it out loud: name two settings that keep a tree small. Source: lecture 2, decision trees.",
+      "explanation": "That makes a tree fast to build, but the total tree is not always the best one. Do not mix this up with overfitting: a tree overfits because it may keep growing until it remembers the training rows. Say it out loud: name two settings that keep a tree small. Source: lecture 2, decision trees.",
       "sourceUrls": [
         "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
       ],

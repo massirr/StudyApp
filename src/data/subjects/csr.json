@@ -242,6 +242,38 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which situation is a real moral dilemma?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You want a new phone and could steal one from a customer without being seen"
+        },
+        {
+          "id": "b",
+          "label": "You must choose between two suppliers with the same price and quality"
+        },
+        {
+          "id": "c",
+          "label": "You forgot a deadline and have to tell your manager"
+        },
+        {
+          "id": "d",
+          "label": "You can report wrongdoing at work, but you may lose the job your family lives on"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In a dilemma values really conflict, several options can be justified, and the consequences matter for people. Stealing is simply wrong, so there is no equal second option. Source: session 1, slides 43 and 44.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-2"
     }
   ],
   "notes": []

@@ -93,6 +93,48 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "kubernetes",
+      "title": "Kubernetes manifests",
+      "summary": "Say what you want in a file; Kubernetes keeps it that way.",
+      "subtopics": [
+        {
+          "id": "workloads",
+          "title": "Deployment and Service",
+          "summary": "Copies of a Pod, and one fixed name in front of them."
+        },
+        {
+          "id": "config-storage",
+          "title": "Settings, secrets and storage",
+          "summary": "ConfigMap, Secret and PersistentVolumeClaim."
+        },
+        {
+          "id": "health",
+          "title": "Probes, resources and rollback",
+          "summary": "Restart, stop traffic, limit, and go back."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 8, Kubernetes basics",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+        },
+        {
+          "label": "Canvas: lecture 9, Services and configuration",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+        },
+        {
+          "label": "Canvas: TaskFlow task 14, Kubernetes",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+        },
+        {
+          "label": "Canvas: lecture 12, deployment strategies",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

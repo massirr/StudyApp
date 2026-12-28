@@ -307,6 +307,39 @@
       ],
       "level": 1,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which statements describe morals, and not ethics, as the course uses the words? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "They come from a profession, field or organisation"
+        },
+        {
+          "id": "b",
+          "label": "They are one person's principles of right and wrong"
+        },
+        {
+          "id": "c",
+          "label": "They are fairly uniform and relate to work"
+        },
+        {
+          "id": "d",
+          "label": "They come from society, culture and religion"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "d"
+      ],
+      "explanation": "Morals are personal and differ between cultures. Ethics are guiding principles of a group or profession. Source: session 1, slides 7 to 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 1,
+      "id": "q-4"
     }
   ],
   "notes": []

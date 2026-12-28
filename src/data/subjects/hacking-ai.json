@@ -479,6 +479,39 @@
       ],
       "level": 1,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is MITRE ATLAS?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A tool that blocks attacks"
+        },
+        {
+          "id": "b",
+          "label": "A European law about AI"
+        },
+        {
+          "id": "c",
+          "label": "A map of attacker tactics and techniques against AI systems"
+        },
+        {
+          "id": "d",
+          "label": "A list of the ten biggest LLM risks"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "ATLAS is 'ATT&CK for AI'. OWASP says what can go wrong in an LLM application, ATLAS describes the steps and methods of the attacker. Sources: deck 2, pages 10 and 11; deck 3, page 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-12"
     }
   ],
   "notes": []

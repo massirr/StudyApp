@@ -60,6 +60,35 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "case-paper",
+      "title": "Your case paper",
+      "summary": "Terms and choices you need when you explain your own threat intelligence case.",
+      "subtopics": [
+        {
+          "id": "intelligence",
+          "title": "Threat intelligence",
+          "summary": "Levels, phases and priorities."
+        },
+        {
+          "id": "own-agent",
+          "title": "Your own agent",
+          "summary": "Risks, bias and reporting."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: deck 5, exam preparation",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+        },
+        {
+          "label": "Canvas: deck 2, resilience and threat intelligence",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

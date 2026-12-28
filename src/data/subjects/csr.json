@@ -5,7 +5,14 @@
   "shortLabel": "CSR",
   "tagline": "Written exam, 8 January 2027, 15:00",
   "sourcePolicy": "any",
-  "sources": [],
+  "sources": [
+    {
+      "label": "Canvas: introduction, exam format on slide 16",
+      "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4017883",
+      "usageNote": "Multiple choice, open and closed questions, no materials. Volunteer work is a topic.",
+      "id": "src-1"
+    }
+  ],
   "topics": [
     {
       "slug": "ethical-theories",

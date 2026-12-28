@@ -1112,6 +1112,40 @@
       ],
       "level": 1,
       "id": "q-28"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "TalentBridge: which flows cross the trust boundary? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Flow 1: the candidate app to the API gateway"
+        },
+        {
+          "id": "b",
+          "label": "Flow 2: the API gateway to the ATS core"
+        },
+        {
+          "id": "c",
+          "label": "Flow 3: the ATS core to the candidate database"
+        },
+        {
+          "id": "d",
+          "label": "Flow 7: the ATS core to the background check provider"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "d"
+      ],
+      "explanation": "The app and the background check provider are outside parties, so the level of trust changes there. Flows 2 and 3 stay inside. Most threats appear where a flow crosses the boundary. Source: TalentBridge case, and session 2, slides 22 to 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4049838",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-29"
     }
   ],
   "notes": []

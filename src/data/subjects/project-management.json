@@ -138,6 +138,39 @@
       ],
       "studyOrder": 4,
       "id": "t-4"
+    },
+    {
+      "slug": "own-cases",
+      "title": "Your two cases",
+      "summary": "Defend the choices in VoltStream (waterfall) and the Athens welcome package (agile).",
+      "subtopics": [
+        {
+          "id": "voltstream",
+          "title": "VoltStream, waterfall",
+          "summary": "51 weeks, critical path, risks and budget."
+        },
+        {
+          "id": "athens",
+          "title": "Athens, agile",
+          "summary": "Three sprints, and what you would do better."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: week 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+        },
+        {
+          "label": "Canvas: week 3 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+        },
+        {
+          "label": "Canvas: week 9 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-5"
     }
   ],
   "questions": [],

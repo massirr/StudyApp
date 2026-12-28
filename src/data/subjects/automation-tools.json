@@ -578,6 +578,41 @@
       ],
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which actions wait for Marieke in your final LoopCasts design? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Giving a refund"
+        },
+        {
+          "id": "b",
+          "label": "Sending a new case to the right department"
+        },
+        {
+          "id": "c",
+          "label": "Promising something to a customer"
+        },
+        {
+          "id": "d",
+          "label": "Giving a discount"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Money and promises wait for a person, because they are hard to undo. Sorting cases does not, or Marieke would become the bottleneck. This is human-in-the-loop as a design decision. Source: your own file, decision 0008.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0008-agents-act-marieke-approves-refunds-and-promises.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-13"
     }
   ],
   "notes": []

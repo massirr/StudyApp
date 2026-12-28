@@ -40,6 +40,40 @@
       ],
       "studyOrder": 1,
       "id": "t-1"
+    },
+    {
+      "slug": "stride",
+      "title": "Session 2: risk, DFD and STRIDE",
+      "summary": "Find security threats in a drawing of the system, and rate them.",
+      "subtopics": [
+        {
+          "id": "risk",
+          "title": "Threat, vulnerability, risk",
+          "summary": "Risk = likelihood × impact. What is left after the measures is the residual risk."
+        },
+        {
+          "id": "dfd",
+          "title": "Data flow diagrams",
+          "summary": "External entities, processes, data stores, numbered flows and trust boundaries."
+        },
+        {
+          "id": "stride",
+          "title": "STRIDE",
+          "summary": "Six security threats, each breaking one security property."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+        },
+        {
+          "label": "Canvas: TalentBridge case",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4049838"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-2"
     }
   ],
   "questions": [],

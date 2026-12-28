@@ -157,6 +157,40 @@
       ],
       "studyOrder": 5,
       "id": "t-4"
+    },
+    {
+      "slug": "book-decisions-questions",
+      "title": "The book: decisions and questions (intro, ch. 1-3)",
+      "summary": "Start from the decision, list options in your control, then ask precise questions.",
+      "subtopics": [
+        {
+          "id": "three-ways",
+          "title": "Data, preference or decision-driven",
+          "summary": "What you start from: the data, your favourite, or the decision."
+        },
+        {
+          "id": "options",
+          "title": "Good options",
+          "summary": "In your control, look wide first, then feasible and with impact."
+        },
+        {
+          "id": "question-types",
+          "title": "Factual, counterfactual, fuzzy",
+          "summary": "Prediction, effect of an action, or too vague."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: What to study",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3997120"
+        },
+        {
+          "label": "Canvas: Study material (the book)",
+          "url": "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-5"
     }
   ],
   "questions": [],

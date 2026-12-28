@@ -342,6 +342,38 @@
       ],
       "level": 2,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does the Cyber Resilience Act mainly regulate?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "How companies ask for consent to use cookies"
+        },
+        {
+          "id": "b",
+          "label": "The security of hardware and software products sold in the EU"
+        },
+        {
+          "id": "c",
+          "label": "Which AI systems are banned"
+        },
+        {
+          "id": "d",
+          "label": "How long personal data may be stored"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The CRA sets rules for digital products: a secure default configuration, security updates and no known exploitable vulnerabilities. Personal data is the GDPR, AI is the AI Act. Source: session 1, slides 66 to 85.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

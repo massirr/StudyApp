@@ -250,6 +250,42 @@
       },
       "level": 1,
       "id": "q-2"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The container runs and port 8000 is published, but the browser gets no answer. The app starts with this line. What is wrong?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "EXPOSE must come after CMD"
+        },
+        {
+          "id": "b",
+          "label": "Port 8000 is not allowed"
+        },
+        {
+          "id": "c",
+          "label": "CMD must be written without a list"
+        },
+        {
+          "id": "d",
+          "label": "The app listens only inside the container; it needs 0.0.0.0"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "127.0.0.1 accepts only traffic from inside the container. Port mappings, Services and probes come from outside, so the app must listen on 0.0.0.0. EXPOSE only documents the port. Source: lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "dockerfile",
+        "code": "EXPOSE 8000\nCMD [\"uvicorn\", \"main:app\", \"--host\", \"127.0.0.1\", \"--port\", \"8000\"]"
+      },
+      "level": 2,
+      "id": "q-3"
     }
   ],
   "notes": []

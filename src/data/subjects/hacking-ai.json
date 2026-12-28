@@ -608,6 +608,38 @@
       ],
       "level": 1,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "An agent must only read e-mails. Which change takes away 'excessive autonomy'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Use a mail tool that cannot send"
+        },
+        {
+          "id": "b",
+          "label": "Log in with read-only rights"
+        },
+        {
+          "id": "c",
+          "label": "A person must approve before anything is sent"
+        },
+        {
+          "id": "d",
+          "label": "Use a newer model"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A removes functionality, B removes permissions, C removes autonomy. In the oral, match each defence to its cause: that shows you understand it. A newer model can still make mistakes. Source: deck 3, page 8; OWASP 2026, LLM03.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

@@ -181,6 +181,40 @@
       "id": "t-4"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "You draw how LoopCasts handles an order today, including the waiting and the mistakes. What is this drawing called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "To-be model"
+        },
+        {
+          "id": "b",
+          "label": "Opportunity log"
+        },
+        {
+          "id": "c",
+          "label": "As-is model"
+        },
+        {
+          "id": "d",
+          "label": "Architecture diagram"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "As-is is the situation today, with its problems. To-be is the situation after the change. Do not repair anything while you draw the as-is, or you lose the proof of why the change is needed. Source: public page (SAP Signavio); Canvas names the term.",
+      "sourceUrls": [
+        "https://www.signavio.com/wiki/process-discovery/as-is-to-be-process-mapping/",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

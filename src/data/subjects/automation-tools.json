@@ -645,6 +645,38 @@
       ],
       "level": 2,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "An AI step must sort support mails by subject. Your workflow sends it the mail plus the customer's address, VAT number and all invoices. Which principle do you break?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Data minimisation"
+        },
+        {
+          "id": "b",
+          "label": "Idempotency"
+        },
+        {
+          "id": "c",
+          "label": "Version control"
+        },
+        {
+          "id": "d",
+          "label": "Event-based triggering"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Under the GDPR you may only process the personal data that you need for the purpose. Sorting needs the text of the mail, not the invoices. Source: public page (European Commission).",
+      "sourceUrls": [
+        "https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/principles-gdpr_en"
+      ],
+      "level": 2,
+      "id": "q-15"
     }
   ],
   "notes": []

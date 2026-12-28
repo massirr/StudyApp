@@ -278,6 +278,39 @@
       ],
       "level": 2,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Stripe sends a message to the LoopCasts site at the moment a customer has paid. What is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Polling"
+        },
+        {
+          "id": "b",
+          "label": "A cron job"
+        },
+        {
+          "id": "c",
+          "label": "A retry"
+        },
+        {
+          "id": "d",
+          "label": "A webhook"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "With a webhook the other system calls you when something happens. With polling you keep asking. Trade-off: a webhook is fast, but your address must be reachable and you must check who is calling. Source: public page (Hookdeck); Canvas uses this comparison as an example question.",
+      "sourceUrls": [
+        "https://hookdeck.com/webhooks/faq/webhook-vs-api-polling",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-4"
     }
   ],
   "notes": []

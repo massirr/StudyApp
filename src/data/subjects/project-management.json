@@ -113,6 +113,31 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "scrum",
+      "title": "Agile and Scrum",
+      "summary": "Three roles, four tools and four meetings.",
+      "subtopics": [
+        {
+          "id": "roles",
+          "title": "Roles and tools",
+          "summary": "Product Owner for the product, Scrum Master for the process."
+        },
+        {
+          "id": "meetings",
+          "title": "Four meetings",
+          "summary": "The review is about the product, the retrospective about the process."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: week 9 slides",
+          "url": "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

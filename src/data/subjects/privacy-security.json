@@ -310,6 +310,38 @@
       ],
       "level": 1,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A company keeps records and audit reports so it can prove to the authority that it follows its own privacy policy. Which strategy is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enforce"
+        },
+        {
+          "id": "b",
+          "label": "Inform"
+        },
+        {
+          "id": "c",
+          "label": "Control"
+        },
+        {
+          "id": "d",
+          "label": "Demonstrate"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Demonstrate is about proof: audit, record, report. Enforce is having the policy and making sure people follow it. Source: session 1, slides 18 to 63 (the 8 strategies).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 2,
+      "id": "q-4"
     }
   ],
   "notes": []

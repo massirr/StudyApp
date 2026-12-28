@@ -6,7 +6,37 @@
   "tagline": "Oral exam, 7 January 2027, 14:50",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "docker",
+      "title": "Dockerfiles",
+      "summary": "Build small and safe images, and know why each line is there.",
+      "subtopics": [
+        {
+          "id": "layers",
+          "title": "Layers and cache",
+          "summary": "Docker reuses a layer until something in it changes."
+        },
+        {
+          "id": "multistage",
+          "title": "Multi-stage and non-root",
+          "summary": "Only the last stage becomes the image; the app does not run as root."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 5, Docker intro",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+        },
+        {
+          "label": "Canvas: lecture 6, Docker deep dive",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

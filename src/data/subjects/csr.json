@@ -60,6 +60,35 @@
       ],
       "studyOrder": 3,
       "id": "t-2"
+    },
+    {
+      "slug": "integrity-leadership",
+      "title": "4. Integrity management and leadership",
+      "summary": "Manage the system and give the right example.",
+      "subtopics": [
+        {
+          "id": "kaptein",
+          "title": "Kaptein's seven factors",
+          "summary": "Clarity, role-modelling, achievability, commitment, transparency, openness, enforcement."
+        },
+        {
+          "id": "leadership",
+          "title": "Leadership",
+          "summary": "Tone at the top, servant leadership, seventh generation."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 4 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+        },
+        {
+          "label": "Canvas: Why good people sometimes do bad things",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-3"
     }
   ],
   "questions": [],

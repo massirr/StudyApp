@@ -391,6 +391,42 @@
       },
       "level": 1,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Why is this better than a plain 'depends_on: - database'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The backend waits until the database accepts connections"
+        },
+        {
+          "id": "b",
+          "label": "The database restarts when the backend stops"
+        },
+        {
+          "id": "c",
+          "label": "The backend gets more memory"
+        },
+        {
+          "id": "d",
+          "label": "The database no longer needs a health check"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Started is not the same as ready. Plain depends_on waits only for the start. With service_healthy, the database needs a health check, and the backend waits until it succeeds. Source: lecture 7, pages 29 to 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "backend:\n  depends_on:\n    database:\n      condition: service_healthy"
+      },
+      "level": 2,
+      "id": "q-7"
     }
   ],
   "notes": []

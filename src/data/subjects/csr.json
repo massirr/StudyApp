@@ -114,6 +114,31 @@
       ],
       "studyOrder": 6,
       "id": "t-4"
+    },
+    {
+      "slug": "trends",
+      "title": "7. Trends and the future of CSR",
+      "summary": "ESG, CSP, tech ethics and small companies.",
+      "subtopics": [
+        {
+          "id": "esg-csp",
+          "title": "ESG and CSP",
+          "summary": "From intention to measured results."
+        },
+        {
+          "id": "tech-sme",
+          "title": "Tech ethics and SMEs",
+          "summary": "Bias and privacy; CSR with few resources."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: final session slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+        }
+      ],
+      "studyOrder": 7,
+      "id": "t-5"
     }
   ],
   "questions": [],

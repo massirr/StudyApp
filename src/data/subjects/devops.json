@@ -804,6 +804,38 @@
       ],
       "level": 2,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Why should you not rebase a branch that teammates also use?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Rebase deletes the main branch"
+        },
+        {
+          "id": "b",
+          "label": "Rebase works only on GitHub"
+        },
+        {
+          "id": "c",
+          "label": "Rebase always causes a merge commit"
+        },
+        {
+          "id": "d",
+          "label": "Your commits get new hashes, so the histories no longer match"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Rebase replays commits and makes new ones. Teammates still have the old ones. Use merge on shared branches. Source: lecture 3, pages 16 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042168"
+      ],
+      "level": 2,
+      "id": "q-19"
     }
   ],
   "notes": []

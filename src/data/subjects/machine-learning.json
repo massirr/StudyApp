@@ -1133,6 +1133,39 @@
       ],
       "level": 2,
       "id": "q-28"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 1. You removed 877 districts with a value of exactly 500,001. What is the honest limit of your model after that?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It learned nothing about districts of $500,000 or more, so do not use it there"
+        },
+        {
+          "id": "b",
+          "label": "It has no limit, because those rows were mistakes"
+        },
+        {
+          "id": "c",
+          "label": "It can no longer predict cheap districts"
+        },
+        {
+          "id": "d",
+          "label": "It needs scaled features now"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "500,001 means '500,000 or more', so the real value is unknown. Keeping the rows teaches the model a wrong price; removing them makes the model blind for expensive districts. Both choices have a cost. Say it out loud: the test set has no capped districts either. What does that do to your 17.7%? Source: exam recap, outliers and data preparation.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 2,
+      "id": "q-29"
     }
   ],
   "notes": []

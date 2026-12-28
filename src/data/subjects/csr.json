@@ -791,6 +791,39 @@
       ],
       "level": 1,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Which of these are NOT service learning, according to the slides? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Collecting hours only because you need them to graduate"
+        },
+        {
+          "id": "b",
+          "label": "A project in a course where you reflect on what you did"
+        },
+        {
+          "id": "c",
+          "label": "A one-off volunteer day without any reflection"
+        },
+        {
+          "id": "d",
+          "label": "Investigating what a local organisation needs, as part of your studies"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "It is not a one-off programme, not just collecting hours, not an extra on top of a course and not a punishment. Option d is the research type. Source: session 5, slides 6 and 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 2,
+      "id": "q-19"
     }
   ],
   "notes": []

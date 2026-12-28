@@ -618,6 +618,38 @@
       ],
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A colleague drove home after drinking, arrived safely and says: 'See, it was a good decision.' Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Outcome bias"
+        },
+        {
+          "id": "b",
+          "label": "Confirmation bias"
+        },
+        {
+          "id": "c",
+          "label": "Illusory correlation"
+        },
+        {
+          "id": "d",
+          "label": "Endowment effect"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The decision is judged by how it ended, not by how it was made. A bad decision can end well, and a good one can end badly. Source: slides Biases, slide 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-13"
     }
   ],
   "notes": []

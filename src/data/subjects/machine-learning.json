@@ -515,6 +515,38 @@
       ],
       "level": 1,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You make alpha in Ridge much too large. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The model underfits: the weights become too small"
+        },
+        {
+          "id": "b",
+          "label": "The model overfits: the weights become too large"
+        },
+        {
+          "id": "c",
+          "label": "Only the training time changes"
+        },
+        {
+          "id": "d",
+          "label": "The model picks more features"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A larger alpha is a stronger penalty. A little bias buys much less variance, but too much makes the model too simple. In LogisticRegression the setting is C and it works the other way round: a small C is a strong penalty. Say it out loud: explain the bias-variance trade-off in two sentences. Source: lecture 3, regularization.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-10"
     }
   ],
   "notes": []

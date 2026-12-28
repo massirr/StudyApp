@@ -772,6 +772,38 @@
       },
       "level": 2,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You ran 'kubectl rollout undo' and the app works again. What must you still do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Delete the Deployment"
+        },
+        {
+          "id": "b",
+          "label": "Put the old version back in Git too"
+        },
+        {
+          "id": "c",
+          "label": "Restart the cluster"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, undo also changes Git"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Undo changes only the cluster. The manifest in Git still has the bad version, so the next apply brings it back. Source: lecture 12, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-18"
     }
   ],
   "notes": []

@@ -770,6 +770,40 @@
       ],
       "level": 2,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which two risks of the 2023-24 list became Unbounded Consumption in 2025? Choose two.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Model Theft"
+        },
+        {
+          "id": "b",
+          "label": "Insecure Plugin Design"
+        },
+        {
+          "id": "c",
+          "label": "Model Denial of Service"
+        },
+        {
+          "id": "d",
+          "label": "Overreliance"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "Both use the same weak point: no good limit on how much somebody can use the model. Deck 3 still has a separate slide on Model Theft (page 3) next to Unbounded Consumption (page 4). Stealing the model files by breaking in is not about usage limits. Sources: deck 5, page 3, with the links to the OWASP lists; deck 3, pages 3 and 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-21"
     }
   ],
   "notes": []

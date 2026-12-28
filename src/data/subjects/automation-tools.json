@@ -412,6 +412,38 @@
       ],
       "level": 2,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "In your LoopCasts project, why does the site make the invoice in code, while n8n only sends the invoice e-mail?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "n8n cannot connect to a mail server"
+        },
+        {
+          "id": "b",
+          "label": "Code is always cheaper than n8n"
+        },
+        {
+          "id": "c",
+          "label": "n8n cannot be started by an event"
+        },
+        {
+          "id": "d",
+          "label": "Money rules must be tested and keep working when n8n is down"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The invoice number and VAT are money rules, so they sit in tested code. If n8n is down, the mail is late but the invoice exists. Trade-off: changing code takes a developer, changing a workflow does not. Source: your own file, decision 0001.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0001-n8n-or-code.md"
+      ],
+      "level": 2,
+      "id": "q-8"
     }
   ],
   "notes": []

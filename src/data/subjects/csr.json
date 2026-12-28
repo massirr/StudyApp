@@ -6,7 +6,33 @@
   "tagline": "Written exam, 8 January 2027, 15:00",
   "sourcePolicy": "any",
   "sources": [],
-  "topics": [],
+  "topics": [
+    {
+      "slug": "ethical-theories",
+      "title": "2. Ethical theories",
+      "summary": "Five theories: one key question, one name and one weakness each.",
+      "subtopics": [
+        {
+          "id": "big-three",
+          "title": "Virtue, results, duty",
+          "summary": "Aristotle, Bentham and Mill, Kant."
+        },
+        {
+          "id": "others",
+          "title": "Golden rule and care",
+          "summary": "Reciprocity and relationships."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 2 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+        }
+      ],
+      "studyOrder": 2,
+      "id": "t-1"
+    }
+  ],
   "questions": [],
   "notes": []
 }

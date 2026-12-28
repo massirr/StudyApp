@@ -856,6 +856,38 @@
       ],
       "level": 2,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In the doughnut economy, what is the inner ring?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The ecological ceiling"
+        },
+        {
+          "id": "b",
+          "label": "The social foundation"
+        },
+        {
+          "id": "c",
+          "label": "The economic growth target"
+        },
+        {
+          "id": "d",
+          "label": "The recycling loop"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The inner ring says that nobody falls short of basics such as food, health and housing. The outer ring is the ecological ceiling. Between them is the safe and just space. Source: session 6, slides 16 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 1,
+      "id": "q-21"
     }
   ],
   "notes": []

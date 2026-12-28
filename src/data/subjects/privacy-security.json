@@ -108,6 +108,41 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "iam",
+      "title": "Session 4: IAM and data platforms",
+      "summary": "Who gets in, what they may do, what is logged, and how a data platform protects data.",
+      "subtopics": [
+        {
+          "id": "aaa",
+          "title": "AAA and roles",
+          "summary": "Authentication, authorisation, accounting; MFA, RBAC and ABAC."
+        },
+        {
+          "id": "lifecycle",
+          "title": "Joiner, mover, leaver",
+          "summary": "Rights follow the job, and disappear on time."
+        },
+        {
+          "id": "sso-pam",
+          "title": "SSO, federation and PAM",
+          "summary": "One strong door, and the strongest protection for admin accounts."
+        },
+        {
+          "id": "platform",
+          "title": "Data platforms and encryption",
+          "summary": "Every layer is a protection zone; keys are kept apart from the data."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 4 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

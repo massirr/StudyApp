@@ -495,6 +495,38 @@
       },
       "level": 2,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The first job makes a file. The second job cannot find it. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The second job runs as root"
+        },
+        {
+          "id": "b",
+          "label": "Files are deleted after each step"
+        },
+        {
+          "id": "c",
+          "label": "The file must first be committed to main"
+        },
+        {
+          "id": "d",
+          "label": "Each job runs on its own new machine"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Steps in one job share a disk, jobs do not. Save the file with upload-artifact and get it in the next job with download-artifact. Source: lecture 10, pages 23 and 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-10"
     }
   ],
   "notes": []

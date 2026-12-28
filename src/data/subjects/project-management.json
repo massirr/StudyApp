@@ -605,6 +605,38 @@
       ],
       "level": 2,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does a Definition of Done prevent?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "That the client gives feedback"
+        },
+        {
+          "id": "b",
+          "label": "That the backlog changes"
+        },
+        {
+          "id": "c",
+          "label": "That a sprint has an end date"
+        },
+        {
+          "id": "d",
+          "label": "That people disagree about whether an item is finished"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It says in advance when an item is really finished. Your team's example: checked by another member, in the right Miro frame, accepted by the Product Owner. Source: week 9, page 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

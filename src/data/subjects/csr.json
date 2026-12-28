@@ -888,6 +888,40 @@
       ],
       "level": 1,
       "id": "q-21"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which are principles of the circular economy? Choose three.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Remove waste and pollution in the design"
+        },
+        {
+          "id": "b",
+          "label": "Produce more and cheaper each year"
+        },
+        {
+          "id": "c",
+          "label": "Use materials as long as possible"
+        },
+        {
+          "id": "d",
+          "label": "Regenerate materials and nature"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Producing more and throwing it away belongs to the linear model: take, make, dispose. Source: session 6, slides 9 to 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 1,
+      "id": "q-22"
     }
   ],
   "notes": []

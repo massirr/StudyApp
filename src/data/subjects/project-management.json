@@ -541,6 +541,38 @@
       ],
       "level": 1,
       "id": "q-11"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between a sprint review and a retrospective?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "There is none, both are for the client"
+        },
+        {
+          "id": "b",
+          "label": "The review is about the process, the retrospective about the product"
+        },
+        {
+          "id": "c",
+          "label": "The review shows the product to the customer; in the retrospective the team looks at its own way of working"
+        },
+        {
+          "id": "d",
+          "label": "The review is daily, the retrospective comes once at the end of the project"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Both come at the end of every sprint. The Product Owner must be at the review. Source: week 9, pages 30 and 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 1,
+      "id": "q-12"
     }
   ],
   "notes": []

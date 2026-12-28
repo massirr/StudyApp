@@ -89,6 +89,39 @@
       ],
       "studyOrder": 3,
       "id": "t-3"
+    },
+    {
+      "slug": "background",
+      "title": "Attackers, resilience and disinformation",
+      "summary": "Background from decks 1, 2 and 4.",
+      "subtopics": [
+        {
+          "id": "attackers",
+          "title": "Attackers and frameworks",
+          "summary": "Kill chain, ATT&CK, ATLAS, pyramid of pain."
+        },
+        {
+          "id": "disinformation",
+          "title": "Misinformation and disinformation",
+          "summary": "Types, motives and how to check."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: deck 1, introduction",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+        },
+        {
+          "label": "Canvas: deck 2, resilience and threat intelligence",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+        },
+        {
+          "label": "Canvas: deck 4, misinformation and disinformation",
+          "url": "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+        }
+      ],
+      "studyOrder": 4,
+      "id": "t-4"
     }
   ],
   "questions": [],

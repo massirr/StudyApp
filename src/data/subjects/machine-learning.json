@@ -743,6 +743,38 @@
       ],
       "level": 2,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You train LASSO and keep only the features with a weight that is not 0. Which family of feature selection is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Filter"
+        },
+        {
+          "id": "b",
+          "label": "Embedded"
+        },
+        {
+          "id": "c",
+          "label": "Wrapper"
+        },
+        {
+          "id": "d",
+          "label": "Dimension reduction"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The selection happens inside the training itself. A filter uses a score before any model, such as correlation. A wrapper trains the model again and again on different sets of features. Say it out loud: give one example of each family. Source: lecture 5, four families.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 1,
+      "id": "q-17"
     }
   ],
   "notes": []

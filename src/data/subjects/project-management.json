@@ -669,6 +669,38 @@
       ],
       "level": 2,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Athens: what is the best answer to 'What would you improve in your Scrum process?'",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing, the client was happy"
+        },
+        {
+          "id": "b",
+          "label": "Use waterfall, because agile has no plan"
+        },
+        {
+          "id": "c",
+          "label": "Hold a retrospective after every sprint and short stand-ups between classes, because we noticed our problems too late"
+        },
+        {
+          "id": "d",
+          "label": "Give the Scrum Master the decision about the items"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Your team held one retrospective, at the end, and few stand-ups outside class. Name the gap, the effect, and the improvement. Source: your report; theory in week 9, pages 27 to 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

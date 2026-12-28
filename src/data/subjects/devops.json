@@ -5,7 +5,14 @@
   "shortLabel": "DO",
   "tagline": "Oral exam, 7 January 2027, 14:50",
   "sourcePolicy": "any",
-  "sources": [],
+  "sources": [
+    {
+      "label": "Canvas: lecture 13, exam preparation",
+      "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4090172",
+      "usageNote": "How the oral works and what a good answer says: what, why, and how you check it.",
+      "id": "src-1"
+    }
+  ],
   "topics": [
     {
       "slug": "docker",

@@ -679,6 +679,38 @@
       ],
       "level": 1,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "For a spam filter you prefer high precision. What is the reason?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You want to catch every spam mail"
+        },
+        {
+          "id": "b",
+          "label": "Spam is rare"
+        },
+        {
+          "id": "c",
+          "label": "Precision is always higher than recall"
+        },
+        {
+          "id": "d",
+          "label": "A real mail in the spam folder costs more than one spam mail in the inbox"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Always start from the cost of each mistake. A false positive here is a real mail that you never see. 'Catch everything' is the reason for recall, for example for cancer screening or churn. Say it out loud: do the same for churn. What does a false negative cost? Source: lecture 4, usage of the measures.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-15"
     }
   ],
   "notes": []

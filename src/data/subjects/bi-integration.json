@@ -880,6 +880,41 @@
       ],
       "level": 1,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What belongs in a good mind map in this course? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Key words"
+        },
+        {
+          "id": "b",
+          "label": "Full sentences copied from the book"
+        },
+        {
+          "id": "c",
+          "label": "Lines between related topics"
+        },
+        {
+          "id": "d",
+          "label": "Red for risks and green for positive things"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "The checklist also asks for a clear structure, the questions that come up, different sizes and colours, your name and signature, and writing by hand on paper. Source: slides Biases, slide 17, and slides Mind maps.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3999822"
+      ],
+      "level": 1,
+      "id": "q-21"
     }
   ],
   "notes": []

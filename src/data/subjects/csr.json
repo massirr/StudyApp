@@ -597,6 +597,38 @@
       ],
       "level": 2,
       "id": "q-12"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Sellers can only reach their target by lying about delivery dates. Which of Kaptein's factors fails first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clarity"
+        },
+        {
+          "id": "b",
+          "label": "Achievability"
+        },
+        {
+          "id": "c",
+          "label": "Transparency"
+        },
+        {
+          "id": "d",
+          "label": "Commitment"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Achievability means that targets are realistic. If they are not, people are pushed to break the rules. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 1,
+      "id": "q-13"
     }
   ],
   "notes": []

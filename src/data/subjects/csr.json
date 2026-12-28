@@ -404,6 +404,38 @@
       ],
       "level": 2,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "For Aristotle, what is a virtue?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The middle between too little and too much"
+        },
+        {
+          "id": "b",
+          "label": "A rule that counts for everyone, always"
+        },
+        {
+          "id": "c",
+          "label": "The greatest pleasure for the greatest number"
+        },
+        {
+          "id": "d",
+          "label": "A talent that you either have at birth or never get"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Brave lies between cowardly and rash. You learn a virtue by training. Source: session 2, slides 18, 25 and 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 1,
+      "id": "q-7"
     }
   ],
   "notes": []

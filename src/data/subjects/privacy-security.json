@@ -630,6 +630,38 @@
       ],
       "level": 1,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "An employee moves from finance to HR and keeps all the old finance rights. What is this called, and what helps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Privilege creep. Remove old rights at the move, and review access regularly"
+        },
+        {
+          "id": "b",
+          "label": "Federation. Use one identity provider"
+        },
+        {
+          "id": "c",
+          "label": "Spoofing. Add MFA"
+        },
+        {
+          "id": "d",
+          "label": "Separation of duties. Give the rights to two people"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The mover step is the one that is easily forgotten: people collect rights with every new job. Roles and access reviews repair it. Source: session 4, slides 16 to 18.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

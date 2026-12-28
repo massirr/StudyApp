@@ -547,6 +547,38 @@
       ],
       "level": 2,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You run 5-fold cross-validation on X_train. What happens with the test set?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is one of the five folds"
+        },
+        {
+          "id": "b",
+          "label": "It is used to choose the best fold"
+        },
+        {
+          "id": "c",
+          "label": "It is added to the training folds"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, it stays locked until the end"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Cross-validation splits only X_train into 5 parts. Each part is the validation fold once, while the model trains on the other 4. You average the 5 scores. The test set is used once, at the end. Say it out loud: why is this better than one validation split? Source: lecture 3, cross-validation and hold-out set.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 1,
+      "id": "q-11"
     }
   ],
   "notes": []

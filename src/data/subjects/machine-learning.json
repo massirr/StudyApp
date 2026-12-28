@@ -775,6 +775,38 @@
       ],
       "level": 1,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Boruta compares each real feature with the best shadow feature. Why with the best one and not with the average?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The average takes longer to calculate"
+        },
+        {
+          "id": "b",
+          "label": "The average of the shadows is always 0"
+        },
+        {
+          "id": "c",
+          "label": "Some noise scores high by luck, and a useful feature must beat even that"
+        },
+        {
+          "id": "d",
+          "label": "The best shadow is a copy of the target"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A shadow is a shuffled copy of a real column, so it has no link with the target. A real feature gets a hit when it beats the best shadow. After many rounds a test on the hits decides: confirmed, rejected or tentative. Say it out loud: why shuffle real values and not make random numbers? Source: lecture 5, Boruta.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-18"
     }
   ],
   "notes": []

@@ -350,6 +350,38 @@
       ],
       "level": 1,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Your report explains to the board why criminals target your sector and what to invest in. Which level of threat intelligence is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Operational"
+        },
+        {
+          "id": "b",
+          "label": "Strategic"
+        },
+        {
+          "id": "c",
+          "label": "Tactical"
+        },
+        {
+          "id": "d",
+          "label": "Technical"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "On the slide, strategic answers why and who, for decision makers. Tactical answers when and where. Operational answers how and what, for defenders. Source: deck 2, page 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 1,
+      "id": "q-8"
     }
   ],
   "notes": []

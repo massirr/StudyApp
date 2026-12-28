@@ -418,6 +418,39 @@
       ],
       "level": 1,
       "id": "q-6"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What makes the trees in a random forest different from each other? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Each tree gets a random sample of rows, drawn with replacement"
+        },
+        {
+          "id": "b",
+          "label": "Each tree predicts a different target"
+        },
+        {
+          "id": "c",
+          "label": "Each split looks at a random part of the features"
+        },
+        {
+          "id": "d",
+          "label": "Each tree gets a different test set"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c"
+      ],
+      "explanation": "Trees that make different mistakes cancel each other out when you combine them. Classification takes a vote, regression takes the average. That lowers the variance. Say it out loud: why would 100 identical trees not help? Source: lecture 2, random forest.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 1,
+      "id": "q-7"
     }
   ],
   "notes": []

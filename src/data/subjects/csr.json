@@ -629,6 +629,38 @@
       ],
       "level": 1,
       "id": "q-13"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What comes first for a servant leader, according to Greenleaf?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Results for the shareholders"
+        },
+        {
+          "id": "b",
+          "label": "A strict check on how people work"
+        },
+        {
+          "id": "c",
+          "label": "The wish to serve"
+        },
+        {
+          "id": "d",
+          "label": "Personal charisma"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The leader wants to serve first and leads from there. The growth of people is central. Source: session 4, slides 26 to 34.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 1,
+      "id": "q-14"
     }
   ],
   "notes": []

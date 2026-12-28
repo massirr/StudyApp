@@ -554,6 +554,38 @@
       ],
       "level": 2,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "It is 15 March 2027. The dashboard shows 'Revenue YTD, YoY +8%'. What does that mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "1 January to 15 March 2027 is 8% higher than the same period in 2026"
+        },
+        {
+          "id": "b",
+          "label": "The last 12 months are 8% higher than the 12 months before"
+        },
+        {
+          "id": "c",
+          "label": "March is 8% higher than February"
+        },
+        {
+          "id": "d",
+          "label": "2027 will end 8% higher than 2026"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "YTD = year to date, YoY = year over year. B is a rolling 12 months comparison and C is month over month. D is a forecast, and the number does not say that. Source: slides Navigating dashboards, slides 14 and 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+      ],
+      "level": 2,
+      "id": "q-11"
     }
   ],
   "notes": []

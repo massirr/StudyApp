@@ -143,6 +143,44 @@
       ],
       "studyOrder": 4,
       "id": "t-4"
+    },
+    {
+      "slug": "roadmap",
+      "title": "Session 5: roadmap and ISO",
+      "summary": "Rate threats, choose measures, plan them within a budget, and accept what is left.",
+      "subtopics": [
+        {
+          "id": "rating",
+          "title": "Rating",
+          "summary": "Low 1, Medium 2, High 3. Multiply; the higher impact counts."
+        },
+        {
+          "id": "iso",
+          "title": "ISO 27001 and 27701",
+          "summary": "Security management and privacy management, with lists of controls."
+        },
+        {
+          "id": "plan",
+          "title": "Building the roadmap",
+          "summary": "Five rules, points, phases, dependencies and accepted risks."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 5 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+        },
+        {
+          "label": "Canvas: ISO 27001 controls",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4081105"
+        },
+        {
+          "label": "Canvas: ISO 27701 controls",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4081173"
+        }
+      ],
+      "studyOrder": 5,
+      "id": "t-5"
     }
   ],
   "questions": [],

@@ -311,6 +311,38 @@
       ],
       "level": 1,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "When is polling the better choice?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The other system cannot send webhooks"
+        },
+        {
+          "id": "b",
+          "label": "You must react within one second"
+        },
+        {
+          "id": "c",
+          "label": "You want as few requests as possible"
+        },
+        {
+          "id": "d",
+          "label": "Something changes only once a year and must be seen at once"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Polling works with any system that you can ask, also when it offers no webhooks. The price is many useless questions and a delay of up to one interval. Source: public page (Hookdeck).",
+      "sourceUrls": [
+        "https://hookdeck.com/webhooks/faq/webhook-vs-api-polling"
+      ],
+      "level": 2,
+      "id": "q-5"
     }
   ],
   "notes": []

@@ -740,6 +740,14 @@
         "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
       ],
       "id": "note-4"
+    },
+    {
+      "topicId": "t-4",
+      "text": "SAY IT ALOUD (open questions, about 1 minute each)\n\n1. Who does what in Scrum?\nKey points: Product Owner = product and priorities; Scrum Master = process and obstacles, not the boss; team organises itself. (Week 9, pages 18 to 22)\n\n2. Walk me through one sprint with its four meetings.\nKey points: planning, stand-up of max 15 minutes, review on the product, retrospective on the process. (Week 9, pages 27 to 31)\n\n3. Product backlog, sprint backlog, Definition of Done: what is the difference?\nKey points: all wishes in order; items for this sprint; when an item is really finished. (Week 9, pages 23 to 26)",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "id": "note-5"
     }
   ]
 }

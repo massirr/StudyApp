@@ -532,6 +532,39 @@
       ],
       "level": 2,
       "id": "q-10"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "In the 7-step procedure, a colleague says: \"If we keep quiet, nobody will ever know.\" How do you label this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "E, an excuse"
+        },
+        {
+          "id": "b",
+          "label": "R, a right or principle"
+        },
+        {
+          "id": "c",
+          "label": "C, a consequence"
+        },
+        {
+          "id": "d",
+          "label": "F, a fact"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "It gives no moral reason, it only makes the wrong choice feel easier. R weighs most, then C. F and E are not real arguments. Source: session 3, slides 37 to 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853",
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910748"
+      ],
+      "level": 2,
+      "id": "q-11"
     }
   ],
   "notes": []

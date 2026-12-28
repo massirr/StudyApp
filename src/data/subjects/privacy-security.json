@@ -438,6 +438,38 @@
       ],
       "level": 2,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which STRIDE letters do you check for an external entity, such as a candidate or a recruiter?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "T, I and D"
+        },
+        {
+          "id": "b",
+          "label": "All six"
+        },
+        {
+          "id": "c",
+          "label": "S and R"
+        },
+        {
+          "id": "d",
+          "label": "Only E"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Somebody can pretend to be the external entity (S), and the external entity can deny an action (R). All six are for a process. T, I and D are for a data flow. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-8"
     }
   ],
   "notes": []

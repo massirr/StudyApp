@@ -475,6 +475,38 @@
       ],
       "level": 1,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You estimate a hall as 8,500 m² times a price per m². Which method is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Parametric"
+        },
+        {
+          "id": "b",
+          "label": "Three-point"
+        },
+        {
+          "id": "c",
+          "label": "Historical"
+        },
+        {
+          "id": "d",
+          "label": "Bottom-up"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Parametric means a price per unit. Three-point uses optimistic, most likely and pessimistic. Bottom-up adds up all the details. Source: week 3, page 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 1,
+      "id": "q-10"
     }
   ],
   "notes": []

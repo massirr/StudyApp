@@ -973,6 +973,38 @@
       },
       "level": 2,
       "id": "q-23"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "There are 10,000 X-ray images of 3,000 patients. How do you split them?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "At random, by image"
+        },
+        {
+          "id": "b",
+          "label": "By patient, for example with GroupKFold"
+        },
+        {
+          "id": "c",
+          "label": "By file size"
+        },
+        {
+          "id": "d",
+          "label": "With TimeSeriesSplit, because there are many images"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "If one patient is in both train and test, the model can recognize the patient and not the disease. The score looks too good. Use StratifiedKFold for class proportions, TimeSeriesSplit for time and GroupKFold for groups. Say it out loud: which one fits your cycling data? Source: lecture 6, train/test contamination.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 2,
+      "id": "q-24"
     }
   ],
   "notes": []

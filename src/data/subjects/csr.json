@@ -986,6 +986,38 @@
       ],
       "level": 2,
       "id": "q-24"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which sentence describes Corporate Social Performance (CSP), and not CSR as an intention?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "\"We care about our people.\""
+        },
+        {
+          "id": "b",
+          "label": "\"We want to be a responsible company.\""
+        },
+        {
+          "id": "c",
+          "label": "\"Accidents fell by 20%, checked by an auditor.\""
+        },
+        {
+          "id": "d",
+          "label": "\"Our values are respect and honesty.\""
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "CSR is the intention, CSP is the result that you can check. Source: final session, slide 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 1,
+      "id": "q-25"
     }
   ],
   "notes": []

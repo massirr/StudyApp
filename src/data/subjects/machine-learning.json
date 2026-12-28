@@ -354,6 +354,38 @@
       ],
       "level": 2,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A node has gini 0.50. Split A gives a weighted gini of 0.32, split B gives 0.48. Which split does the tree take?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "B, because it is closest to the parent"
+        },
+        {
+          "id": "b",
+          "label": "A, because the gini drops the most"
+        },
+        {
+          "id": "c",
+          "label": "Neither, because no child is pure"
+        },
+        {
+          "id": "d",
+          "label": "Both, one after the other"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Gini says how mixed a group is: 0 is pure, 0.5 is a 50/50 mix of two classes. A drops 0.18, B only 0.02. The tree takes the largest drop. Say it out loud: why is the gini of the children weighted by the number of rows? Source: lecture 2, Gini impurity.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

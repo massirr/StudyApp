@@ -457,6 +457,38 @@
       ],
       "level": 2,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does the book advise about questions and answers?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fuzzy questions, fussy answers"
+        },
+        {
+          "id": "b",
+          "label": "Fussy questions, fussy answers"
+        },
+        {
+          "id": "c",
+          "label": "Fuzzy questions, fuzzy answers"
+        },
+        {
+          "id": "d",
+          "label": "Fussy questions, fuzzy answers"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Fussy = very precise, fuzzy = honest about uncertainty. Ask a precise question and accept a range. Most managers do the opposite (option A). Source: book, chapter 5, p. 73-75.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 1,
+      "id": "q-8"
     }
   ],
   "notes": []

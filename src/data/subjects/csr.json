@@ -727,6 +727,38 @@
       ],
       "level": 2,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What makes service learning different from ordinary volunteering?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You always work with children"
+        },
+        {
+          "id": "b",
+          "label": "You need a minimum of 225 hours"
+        },
+        {
+          "id": "c",
+          "label": "You are paid by the organisation"
+        },
+        {
+          "id": "d",
+          "label": "It is tied to learning goals and reflection, and both sides gain"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Service learning combines useful service with teaching and reflection, and it is reciprocal. The 225 hours are only the example of Strathmore University. Source: session 5, slide 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 1,
+      "id": "q-17"
     }
   ],
   "notes": []

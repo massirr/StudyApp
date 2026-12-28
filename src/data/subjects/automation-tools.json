@@ -709,6 +709,40 @@
       ],
       "level": 3,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "You must justify your number one automation candidate. Which arguments count? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "It happens 35 times a week and takes 8 minutes"
+        },
+        {
+          "id": "b",
+          "label": "It is smarter to automate it"
+        },
+        {
+          "id": "c",
+          "label": "The rules are clear and the same every time"
+        },
+        {
+          "id": "d",
+          "label": "A mistake gives two invoices the same number"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "Frequency and time, clear rules, and the cost of a mistake are reasons. The course overview says that 'faster, easier, smarter' without a why earns nothing. Source: Canvas, course overview, 'How to answer'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-17"
     }
   ],
   "notes": []

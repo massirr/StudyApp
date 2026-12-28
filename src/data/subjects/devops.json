@@ -836,6 +836,38 @@
       ],
       "level": 2,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "The backend Pod is in CrashLoopBackOff. Which command shows why the last container stopped?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubectl logs POD --previous"
+        },
+        {
+          "id": "b",
+          "label": "kubectl scale deployment backend --replicas=5"
+        },
+        {
+          "id": "c",
+          "label": "kubectl get nodes"
+        },
+        {
+          "id": "d",
+          "label": "kubectl delete pod POD"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The container restarts all the time, so the current log can be empty. --previous shows the log of the crashed one. Then read the Events in 'kubectl describe pod'. Source: lecture 13, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "level": 1,
+      "id": "q-20"
     }
   ],
   "notes": []

@@ -263,6 +263,38 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What is the order in decision-driven analytics?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Data, question, answer, decision"
+        },
+        {
+          "id": "b",
+          "label": "Question, data, decision, answer"
+        },
+        {
+          "id": "c",
+          "label": "Answer, data, question, decision"
+        },
+        {
+          "id": "d",
+          "label": "Decision, question, data, answer"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "First the options you can choose between, then the questions that rank them, then the data for those questions, then an answer with its uncertainty. Source: book, introduction, figure 0.1, p. 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

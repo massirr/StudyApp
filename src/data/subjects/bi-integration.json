@@ -329,6 +329,38 @@
       ],
       "level": 2,
       "id": "q-3"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which question is counterfactual?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Does a reminder mail make customers pay sooner than without it?"
+        },
+        {
+          "id": "b",
+          "label": "How many customers paid late last year?"
+        },
+        {
+          "id": "c",
+          "label": "Which customers will probably pay late?"
+        },
+        {
+          "id": "d",
+          "label": "How can we improve our cash flow?"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "It compares what happens with and without an action, so it needs cause and effect. B and C are factual. D is fuzzy: too broad to answer with data. Source: book, chapter 3, p. 40-45.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-4"
     }
   ],
   "notes": []

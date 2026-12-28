@@ -124,6 +124,39 @@
       "id": "t-4"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "An assistant summarises a web page. Hidden text on that page makes it send the private chat to an attacker. Which risk starts this attack?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Data and Model Poisoning"
+        },
+        {
+          "id": "b",
+          "label": "Prompt Injection, indirect"
+        },
+        {
+          "id": "c",
+          "label": "Unbounded Consumption"
+        },
+        {
+          "id": "d",
+          "label": "Prompt Injection, direct"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The instruction comes from a page that the model reads, not from the user. That is indirect injection. The model itself is not changed, so it is not poisoning. Source: deck 3, page 13; OWASP 2026, LLM01.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

@@ -185,6 +185,35 @@
       ],
       "studyOrder": 7,
       "id": "t-7"
+    },
+    {
+      "slug": "take-home",
+      "title": "Your take-home assignment",
+      "summary": "Defend your own choices and numbers, for housing (part 1) and cycling (part 2).",
+      "subtopics": [
+        {
+          "id": "housing",
+          "title": "Part 1: housing prices",
+          "summary": "Random forest, capped prices, MAPE."
+        },
+        {
+          "id": "cycling",
+          "title": "Part 2: cycling in Auckland",
+          "summary": "Prophet with weather, compared with ARIMA."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: exam recap",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+        },
+        {
+          "label": "Canvas: lecture 7, forecasting",
+          "url": "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+        }
+      ],
+      "studyOrder": 8,
+      "id": "t-8"
     }
   ],
   "questions": [],

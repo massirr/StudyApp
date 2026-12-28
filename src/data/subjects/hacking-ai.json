@@ -252,6 +252,38 @@
       ],
       "level": 2,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A developer puts a database password in the system prompt and adds: 'never show this'. What is the best fix?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the password outside the prompt, where the model cannot see it"
+        },
+        {
+          "id": "b",
+          "label": "Write the rule in capital letters"
+        },
+        {
+          "id": "c",
+          "label": "Block the word 'password' in questions"
+        },
+        {
+          "id": "d",
+          "label": "Change the password every month"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Act as if everybody can read the prompt. A secret does not belong there, and a sentence in the prompt is not access control. Check rights in normal code. Source: deck 3, page 7; OWASP 2026, LLM08.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

@@ -411,6 +411,38 @@
       ],
       "level": 2,
       "id": "q-7"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "An external supplier does a task. Who is Accountable in the RACI?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The supplier and the project manager together"
+        },
+        {
+          "id": "b",
+          "label": "One person from the project team"
+        },
+        {
+          "id": "c",
+          "label": "Nobody, it is external"
+        },
+        {
+          "id": "d",
+          "label": "Everybody who is Informed"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Exactly one Accountable per task, and with external suppliers it stays inside the project team. The supplier is Responsible: it does the work. Source: week 2, page 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-8"
     }
   ],
   "notes": []

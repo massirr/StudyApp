@@ -156,6 +156,38 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A script sends long questions to a chatbot all night. The service stays online, but the monthly budget is gone. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Model extraction"
+        },
+        {
+          "id": "b",
+          "label": "Denial of Service"
+        },
+        {
+          "id": "c",
+          "label": "Excessive Agency"
+        },
+        {
+          "id": "d",
+          "label": "Denial of Wallet"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Denial of Wallet attacks the bill, Denial of Service attacks the availability. Both belong to Unbounded Consumption, together with copying a model through its API. Source: deck 3, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

@@ -319,6 +319,42 @@
       ],
       "level": 2,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "The backend cannot connect to the database. What do you change?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Publish the database port to your laptop"
+        },
+        {
+          "id": "b",
+          "label": "Set DB_HOST to database"
+        },
+        {
+          "id": "c",
+          "label": "Put both programs in one container"
+        },
+        {
+          "id": "d",
+          "label": "Set DB_HOST to the IP address of your laptop"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Inside a container, localhost is that container itself. Compose makes the service name the address, so the backend calls 'database'. Source: lecture 7, pages 20 and 60.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "services:\n  backend:\n    build: ./backend\n    environment:\n      - DB_HOST=localhost\n  database:\n    image: mongo:8.0.15"
+      },
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

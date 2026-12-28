@@ -873,6 +873,38 @@
       ],
       "level": 2,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "In the StreamBox data, retention_offer_sent alone gives an AUC of 0.956. The offer is sent after a customer decides to leave. What is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A strong and honest feature"
+        },
+        {
+          "id": "b",
+          "label": "Overfitting"
+        },
+        {
+          "id": "c",
+          "label": "Train/test contamination"
+        },
+        {
+          "id": "d",
+          "label": "Target leakage"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The value exists only after the outcome. When you must predict, it is always 0, so in the simulation the model found no leaving customer at all: recall 0.00. Ask for every feature: do I know this value at the moment I must predict? Say it out loud: which score would make you suspicious? Source: lecture 6, target leakage.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 1,
+      "id": "q-21"
     }
   ],
   "notes": []

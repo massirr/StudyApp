@@ -706,6 +706,38 @@
       ],
       "level": 2,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does 'overreliance' mean, and in which risk of today's list do you find it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "People trust a wrong answer too much; Misinformation"
+        },
+        {
+          "id": "b",
+          "label": "The model gets too many rights; Excessive Agency"
+        },
+        {
+          "id": "c",
+          "label": "The company depends on one supplier; Supply Chain"
+        },
+        {
+          "id": "d",
+          "label": "The model uses too many tokens; Unbounded Consumption"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A hallucination only does harm when somebody believes it and acts on it. Overreliance was a separate risk in 2023-24. Now it is part of Misinformation. Source: deck 3, page 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 1,
+      "id": "q-19"
     }
   ],
   "notes": []

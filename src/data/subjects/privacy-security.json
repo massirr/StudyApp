@@ -245,6 +245,38 @@
       ],
       "level": 1,
       "id": "q-1"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which situation is the best example of data protection by default?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A new profile is private until the user opens it up"
+        },
+        {
+          "id": "b",
+          "label": "The privacy policy explains how to make a profile private"
+        },
+        {
+          "id": "c",
+          "label": "The team repairs a leak within 72 hours"
+        },
+        {
+          "id": "d",
+          "label": "Users can buy extra privacy options"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "By default means the user does nothing and is already protected. In option b the user still has to switch it on. Source: session 1, slide 12 (article 25 GDPR).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-2"
     }
   ],
   "notes": []

@@ -701,6 +701,39 @@
       },
       "level": 1,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In TaskFlow task 14, the MongoDB Deployment has no volume. You delete the MongoDB Pod. What happens to the tasks?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They stay, because a Deployment saves data"
+        },
+        {
+          "id": "b",
+          "label": "They stay, because the Service keeps them"
+        },
+        {
+          "id": "c",
+          "label": "They are lost, because the data lived inside the Pod"
+        },
+        {
+          "id": "d",
+          "label": "The Pod cannot be deleted"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The Deployment makes a new, empty Pod. To keep the data you need a PersistentVolumeClaim, connected to /data/db. That was bonus 3 of the task. Sources: TaskFlow task 14; lecture 9, pages 30 to 33.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

@@ -313,6 +313,38 @@
       ],
       "level": 1,
       "id": "q-4"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which objective is SMART?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "We want to be the best in Asia"
+        },
+        {
+          "id": "b",
+          "label": "Ship the first batch to one Thai distributor by 17 December 2027, within EUR 16.2 million"
+        },
+        {
+          "id": "c",
+          "label": "Deliver the chargers as soon as possible"
+        },
+        {
+          "id": "d",
+          "label": "Make customers happier next year"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It is specific, you can measure it, and it has a date and a budget. Say the five letters aloud: Specific, Measurable, Acceptable, Realistic, Time-based. Source: week 2, page 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-5"
     }
   ],
   "notes": []

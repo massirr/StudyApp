@@ -682,6 +682,40 @@
       ],
       "level": 2,
       "id": "q-14"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Your manager asks for an analysis and already tells you the result they expect. What do the slides advise? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask what is driving the request"
+        },
+        {
+          "id": "b",
+          "label": "Ask what they will do if the result is different"
+        },
+        {
+          "id": "c",
+          "label": "Search only for data that fits the expected result"
+        },
+        {
+          "id": "d",
+          "label": "Look for evidence against the expected result"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "An expected result is a sign of confirmation bias. C is exactly that bias, and the book calls it preference-driven. Source: slides Biases, slide 9 (contradicting evidence) and slide 15 (audience biases).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-15"
     }
   ],
   "notes": []

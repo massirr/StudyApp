@@ -146,6 +146,39 @@
       ],
       "studyOrder": 7,
       "id": "t-5"
+    },
+    {
+      "slug": "ethics-integrity",
+      "title": "1. Ethics, integrity and moral dilemmas",
+      "summary": "What is right, who decides, and what a company owes to whom.",
+      "subtopics": [
+        {
+          "id": "right",
+          "title": "Correct or right",
+          "summary": "Fitting a norm is not the same as doing justice to the other."
+        },
+        {
+          "id": "stakeholders",
+          "title": "Shareholders and stakeholders",
+          "summary": "From profit for owners to value for everyone involved."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 1 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+        },
+        {
+          "label": "Canvas: Cynicism Quotient",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/3910747"
+        },
+        {
+          "label": "Canvas: Business Roundtable statement",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/3910745"
+        }
+      ],
+      "studyOrder": 1,
+      "id": "t-6"
     }
   ],
   "questions": [],

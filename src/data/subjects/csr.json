@@ -89,6 +89,31 @@
       ],
       "studyOrder": 4,
       "id": "t-3"
+    },
+    {
+      "slug": "economic-models",
+      "title": "6. Economic models and sustainability",
+      "summary": "SDGs, and the linear, circular and doughnut economy.",
+      "subtopics": [
+        {
+          "id": "sdg",
+          "title": "Sustainable development",
+          "summary": "17 goals in 5 Ps."
+        },
+        {
+          "id": "models",
+          "title": "Three models",
+          "summary": "Line, circle, doughnut."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 6 slides",
+          "url": "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+        }
+      ],
+      "studyOrder": 6,
+      "id": "t-4"
     }
   ],
   "questions": [],

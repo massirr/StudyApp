@@ -74,6 +74,40 @@
       ],
       "studyOrder": 2,
       "id": "t-2"
+    },
+    {
+      "slug": "linddun",
+      "title": "Session 3: LINDDUN and DPIA",
+      "summary": "Find threats to people, link them to a strategy, and see when a DPIA is needed.",
+      "subtopics": [
+        {
+          "id": "types",
+          "title": "The seven threat types",
+          "summary": "Linking, identifying, non-repudiation, detecting, data disclosure, unawareness and unintervenability, non-compliance."
+        },
+        {
+          "id": "measures",
+          "title": "From threat to measure",
+          "summary": "Threat, strategy, measure, then built in by design and by default."
+        },
+        {
+          "id": "dpia",
+          "title": "DPIA signals",
+          "summary": "Two or more signals of high risk usually mean that a DPIA is needed."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: session 3 slides",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+        },
+        {
+          "label": "Canvas: LINDDUN GO cards",
+          "url": "https://thomasmore.instructure.com/courses/53466/modules/items/4048841"
+        }
+      ],
+      "studyOrder": 3,
+      "id": "t-3"
     }
   ],
   "questions": [],

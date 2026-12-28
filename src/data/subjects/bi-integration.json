@@ -716,6 +716,38 @@
       ],
       "level": 2,
       "id": "q-15"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In a Data Table the prices are on the top row and the quantities are in the left column. What do you fill in?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Row input = quantity cell, column input = price cell"
+        },
+        {
+          "id": "b",
+          "label": "Row input = price cell, column input = quantity cell"
+        },
+        {
+          "id": "c",
+          "label": "Row input = result cell, column input = price cell"
+        },
+        {
+          "id": "d",
+          "label": "Both = the top-left corner of the table"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "What is on top is the row input, what is on the side is the column input. Canvas warns that these are often mixed up. The result cell is linked in the top-left corner. Source: Canvas, Scenarios in data tables.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047054"
+      ],
+      "level": 2,
+      "id": "q-16"
     }
   ],
   "notes": []

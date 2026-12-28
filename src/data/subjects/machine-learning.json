@@ -1231,6 +1231,39 @@
       ],
       "level": 2,
       "id": "q-31"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Part 2. Your Prophet model for 2018 uses the recorded sun, wind, rain and temperature of 2018. What is the weak point?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Weather has no link with cycling"
+        },
+        {
+          "id": "b",
+          "label": "Prophet cannot use extra columns"
+        },
+        {
+          "id": "c",
+          "label": "The weather has missing values"
+        },
+        {
+          "id": "d",
+          "label": "In real life you do not know that weather in advance, so the real error would probably be larger"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "This is the question from lesson 6: do I know this value at the moment I must predict? For tomorrow you could use a weather forecast, for five months ahead you cannot. Say clearly that your score assumes known weather. Say it out loud: how could you test it more fairly? Sources: lecture 6, time and causality; lecture 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-32"
     }
   ],
   "notes": []

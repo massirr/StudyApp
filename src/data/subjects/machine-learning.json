@@ -1005,6 +1005,38 @@
       ],
       "level": 2,
       "id": "q-24"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Prophet uses y(t) = g(t) + s(t) + h(t) + error. What are g, s and h?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Growth rate, sample size, horizon"
+        },
+        {
+          "id": "b",
+          "label": "Gini, scaling, holidays"
+        },
+        {
+          "id": "c",
+          "label": "Group, season, history"
+        },
+        {
+          "id": "d",
+          "label": "Trend, seasonality, holidays and events"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "g is the slow direction, s the patterns that repeat (week, year), and h the known events. The error is what is left. The parts are added up, so you can look at each one alone. Say it out loud: why do you give holidays to Prophet when it already has a yearly pattern? Source: lecture 7, one equation, four blocks.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 1,
+      "id": "q-25"
     }
   ],
   "notes": []

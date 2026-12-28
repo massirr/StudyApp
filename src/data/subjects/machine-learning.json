@@ -223,6 +223,39 @@
       "id": "t-8"
     }
   ],
-  "questions": [],
+  "questions": [
+    {
+      "topicId": "t-1",
+      "prompt": "A shop has 2,000 customers and a column that says who left. It wants to predict who leaves next. What kind of problem is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clustering, because customers form groups"
+        },
+        {
+          "id": "b",
+          "label": "Regression, because the answer is a number"
+        },
+        {
+          "id": "c",
+          "label": "Classification, because the target is a class: left or stayed"
+        },
+        {
+          "id": "d",
+          "label": "Dimension reduction, because there are many customers"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "There is a target column, so it is supervised. The target is a class, so it is classification. A number as target would be regression. No target at all would be unsupervised. Say it out loud: give one example from class for each. Source: exam recap, choosing a modeling approach.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 1,
+      "id": "q-1"
+    }
+  ],
   "notes": []
 }

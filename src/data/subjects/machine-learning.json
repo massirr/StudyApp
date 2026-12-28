@@ -386,6 +386,38 @@
       ],
       "level": 1,
       "id": "q-5"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A decision tree is called 'greedy'. What does that mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It uses all features in every split"
+        },
+        {
+          "id": "b",
+          "label": "It needs a lot of memory"
+        },
+        {
+          "id": "c",
+          "label": "It always grows until every leaf is pure"
+        },
+        {
+          "id": "d",
+          "label": "It takes the best split for this node only, and never looks ahead or goes back"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "That makes a tree fast to build, but the total tree is not always the best one. It is also a reason why a tree overfits easily. Say it out loud: name two settings that keep a tree small. Source: lecture 2, decision trees.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 1,
+      "id": "q-6"
     }
   ],
   "notes": []

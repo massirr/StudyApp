@@ -738,6 +738,38 @@
       ],
       "level": 1,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Your agent collects news every day and sends far too much. What do you define first to separate signal from noise?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A larger model"
+        },
+        {
+          "id": "b",
+          "label": "More sources"
+        },
+        {
+          "id": "c",
+          "label": "Priority intelligence requirements (PIR)"
+        },
+        {
+          "id": "d",
+          "label": "A longer report"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "PIRs are the few high-level questions your readers really need answered. They decide what you search, what you drop and who gets the report. Source: deck 2, page 28.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 2,
+      "id": "q-20"
     }
   ],
   "notes": []

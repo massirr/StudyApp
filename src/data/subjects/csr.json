@@ -500,6 +500,38 @@
       ],
       "level": 1,
       "id": "q-9"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does backing support in Toulmin's model?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The claim"
+        },
+        {
+          "id": "b",
+          "label": "The rebuttal"
+        },
+        {
+          "id": "c",
+          "label": "The qualifier"
+        },
+        {
+          "id": "d",
+          "label": "The warrant"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Grounds support the claim. Backing gives extra support to the warrant, for example with studies. Source: session 3, slides 17 and 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-10"
     }
   ],
   "notes": []

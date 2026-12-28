@@ -734,6 +734,44 @@
       ],
       "level": 2,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A container uses more than its limits. Which statements are true? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Above the CPU limit it is slowed down"
+        },
+        {
+          "id": "b",
+          "label": "Above the CPU limit it is killed"
+        },
+        {
+          "id": "c",
+          "label": "Above the memory limit it is killed and restarted"
+        },
+        {
+          "id": "d",
+          "label": "500m means half a core"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "c",
+        "d"
+      ],
+      "explanation": "CPU can be shared out more slowly, memory cannot. 1000m is one core, so 500m is half. A container killed for memory shows OOMKilled. Source: lecture 9, page 36.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "limits:\n  cpu: 500m\n  memory: 256Mi"
+      },
+      "level": 2,
+      "id": "q-17"
     }
   ],
   "notes": []

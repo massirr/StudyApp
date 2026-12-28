@@ -822,6 +822,38 @@
       ],
       "level": 1,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "In the case, an L measure costs 8 points and you can spend at most 6 points per quarter. What do you do with an L measure?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leave it out of the roadmap"
+        },
+        {
+          "id": "b",
+          "label": "Split it over two quarters"
+        },
+        {
+          "id": "c",
+          "label": "Count it as an M"
+        },
+        {
+          "id": "d",
+          "label": "Ignore the limit for legal measures"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "An L takes 3 to 6 months or more anyway, so it runs over two quarters. The total stays at most 20 points a year. Source: session 5, slides 26 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 1,
+      "id": "q-20"
     }
   ],
   "notes": []

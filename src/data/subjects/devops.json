@@ -1280,6 +1280,43 @@
       },
       "level": 3,
       "id": "q-31"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A database runs with 1 replica and one volume. Why can 'Recreate' be better than 'RollingUpdate' here?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The old Pod stops first, so two databases never use the same data together"
+        },
+        {
+          "id": "b",
+          "label": "There is no downtime"
+        },
+        {
+          "id": "c",
+          "label": "The data is deleted and made again"
+        },
+        {
+          "id": "d",
+          "label": "It starts more replicas"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "RollingUpdate can start the new Pod before the old one stops. Two databases on the same files can damage the data. The price of Recreate is a short downtime. Recreate replaces the Pod, not the volume, so the data stays. Sources: lecture 12, page 24; lecture 9, page 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "spec:\n  replicas: 1\n  strategy:\n    type: Recreate"
+      },
+      "level": 2,
+      "id": "q-32"
     }
   ],
   "notes": []

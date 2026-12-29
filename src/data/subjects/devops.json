@@ -1386,6 +1386,38 @@
       ],
       "level": 2,
       "id": "q-34"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A container stopped with exit code 137. What do you check first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The spelling of the start command"
+        },
+        {
+          "id": "b",
+          "label": "The Git branch"
+        },
+        {
+          "id": "c",
+          "label": "The Service selector"
+        },
+        {
+          "id": "d",
+          "label": "The memory: it was killed, often because it used too much"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "137 means killed, often out of memory. In Kubernetes, look for OOMKilled in 'kubectl describe pod' and compare it with the memory limit. 127 means command not found, and 1 is an error in the app. Source: lecture 13, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "level": 1,
+      "id": "q-35"
     }
   ],
   "notes": []

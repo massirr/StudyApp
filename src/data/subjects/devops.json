@@ -1138,6 +1138,43 @@
       },
       "level": 2,
       "id": "q-27"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "This is the Service of the backend. By mistake, the selector has the label of the frontend Pods. The frontend listens on port 80. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubectl apply refuses the file"
+        },
+        {
+          "id": "b",
+          "label": "The Service still finds the backend by its name"
+        },
+        {
+          "id": "c",
+          "label": "Traffic goes to frontend Pods on port 3000, where nothing listens"
+        },
+        {
+          "id": "d",
+          "label": "The backend Pods stop"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The file is valid, so there is no error when you apply it. The endpoints are not empty, but they are the addresses of the wrong Pods. Compare 'kubectl get endpoints' with 'kubectl get pods -o wide'. Sources: lecture 8, page 22; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "kind: Service\nmetadata:\n  name: backend-service\nspec:\n  selector:\n    app: frontend\n  ports:\n    - port: 3000\n      targetPort: 3000"
+      },
+      "level": 3,
+      "id": "q-28"
     }
   ],
   "notes": []

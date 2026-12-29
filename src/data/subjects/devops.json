@@ -1069,6 +1069,38 @@
       ],
       "level": 2,
       "id": "q-25"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You build an image on your laptop. Your kind cluster says it cannot find the image. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kind works only with Python images"
+        },
+        {
+          "id": "b",
+          "label": "The image must be called 'latest'"
+        },
+        {
+          "id": "c",
+          "label": "kind needs a LoadBalancer first"
+        },
+        {
+          "id": "d",
+          "label": "A kind node is a container with its own image storage"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "kind means Kubernetes IN Docker: each node is a Docker container and does not see the images of your laptop. Load the image with 'kind load docker-image NAME', or push it to a registry such as GHCR. Source for kind: lecture 11, page 6. The load command is not in the slide text.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-26"
     }
   ],
   "notes": []

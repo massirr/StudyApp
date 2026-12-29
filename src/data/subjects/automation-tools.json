@@ -775,6 +775,39 @@
       ],
       "level": 1,
       "id": "q-18"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In a BPMN drawing of an order process, what does a lane show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "How long a step takes"
+        },
+        {
+          "id": "b",
+          "label": "The question that splits the path"
+        },
+        {
+          "id": "c",
+          "label": "Where the process starts"
+        },
+        {
+          "id": "d",
+          "label": "Who does the steps in it, for example support or finance"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Each lane belongs to one person, department or system. When an arrow crosses to another lane, work is handed over, and that is often where it waits or gets lost. So lanes help you find problems. Source: public page (Lucid); Canvas, course overview, page 30, names the drawing tools.",
+      "sourceUrls": [
+        "https://lucid.co/diagram/bpmn/tutorial",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-19"
     }
   ],
   "notes": []

@@ -213,6 +213,40 @@
       ],
       "studyOrder": 0,
       "id": "t-6"
+    },
+    {
+      "slug": "iac-observability-releases",
+      "title": "IaC, observability and release strategies",
+      "summary": "Describe infrastructure in files, see what a running system does, and bring out a new version safely.",
+      "subtopics": [
+        {
+          "id": "iac",
+          "title": "Infrastructure as Code",
+          "summary": "Files in Git describe the infrastructure. A plan shows the change before it happens."
+        },
+        {
+          "id": "observability",
+          "title": "Logs, metrics and traces",
+          "summary": "What happened, how much, and where the time went."
+        },
+        {
+          "id": "releases",
+          "title": "Release strategies",
+          "summary": "Rolling update, blue-green, canary and feature flags."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 12, IaC, observability and deployment strategies",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+        },
+        {
+          "label": "Canvas: lecture 1, introduction to DevOps",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4025760"
+        }
+      ],
+      "studyOrder": 7,
+      "id": "t-7"
     }
   ],
   "questions": [
@@ -1418,6 +1452,3099 @@
       ],
       "level": 1,
       "id": "q-35"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between an image and a container?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An image is a running program, a container is the recipe to build that program"
+        },
+        {
+          "id": "b",
+          "label": "An image is a read-only template, a container is a running copy of it"
+        },
+        {
+          "id": "c",
+          "label": "There is no difference"
+        },
+        {
+          "id": "d",
+          "label": "An image is for Linux, a container is for Windows"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The slides compare it with a recipe and a baked cake. You can start many containers from one image. Source: lecture 5, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+      ],
+      "level": 1,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why is a container smaller and faster to start than a virtual machine?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It has a smaller kernel of its own, which always uses less than 10 MB"
+        },
+        {
+          "id": "b",
+          "label": "It runs without a processor"
+        },
+        {
+          "id": "c",
+          "label": "It shares the kernel of the host, so it needs no full operating system"
+        },
+        {
+          "id": "d",
+          "label": "It has no file system"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A virtual machine brings its own complete operating system. A container packs only the app and its libraries. Trade-off: a virtual machine is better isolated, because it has its own kernel. Source: lecture 5, pages 5 to 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+      ],
+      "level": 1,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "When does RUN work, and when does CMD work?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "CMD during the build, RUN when the container starts"
+        },
+        {
+          "id": "b",
+          "label": "RUN during the build, CMD when the container starts"
+        },
+        {
+          "id": "c",
+          "label": "Both during the build"
+        },
+        {
+          "id": "d",
+          "label": "Both each time the container starts"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "RUN npm ci puts the packages in the image. CMD is the command that starts the app. A container has one main start command, so only the last CMD counts. Source: lecture 5, page 22.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Your Dockerfile has EXPOSE 3000. You start the container with 'docker run myapp'. Can you open the app on your laptop?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, EXPOSE opens the port on your laptop"
+        },
+        {
+          "id": "b",
+          "label": "Yes, but only on port 80"
+        },
+        {
+          "id": "c",
+          "label": "No, EXPOSE closes the port until you add it to the firewall"
+        },
+        {
+          "id": "d",
+          "label": "No, EXPOSE only documents the port; you need -p 3000:3000"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "EXPOSE is information for people and tools. The -p option publishes the port: left is your laptop, right is the container. Source: lecture 5, pages 10 and 22; lecture 6, page 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why do you build in two stages?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The final image holds only what the app needs to run, not the build tools"
+        },
+        {
+          "id": "b",
+          "label": "The app then runs in two containers, so one can stop without any downtime"
+        },
+        {
+          "id": "c",
+          "label": "Docker allows only one RUN in each stage"
+        },
+        {
+          "id": "d",
+          "label": "The build then needs no internet"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The first stage has compilers, dev packages and tests. The second stage copies only the result. In the slides the image goes from 1.5 GB to 180 MB. Fewer programs also means fewer weak spots. Source: lecture 6, pages 13 and 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A Dockerfile has no USER line. What is the risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The app runs as root, so an attacker who breaks in has more power"
+        },
+        {
+          "id": "b",
+          "label": "The image cannot be built"
+        },
+        {
+          "id": "c",
+          "label": "The app has no user, so it cannot read or write any file"
+        },
+        {
+          "id": "d",
+          "label": "The container has no name"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Root inside the container is the default. With a normal user, a break-in does less damage. This is least privilege. Source: lecture 6, pages 34, 35 and 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why write CMD [\"node\", \"server.js\"] and not CMD node server.js?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "With the list form Node.js starts without a shell, so the app needs half of the memory"
+        },
+        {
+          "id": "b",
+          "label": "With the list form the app receives the stop signal directly and can close properly"
+        },
+        {
+          "id": "c",
+          "label": "The list form starts the app twice"
+        },
+        {
+          "id": "d",
+          "label": "The second form is a syntax error"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "This is the exec form. The other form starts a shell first, and the shell may not pass on the stop signal. Then Docker waits and kills the app. Source: lecture 6, page 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is wrong with FROM node:latest?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "latest is always older than a number"
+        },
+        {
+          "id": "b",
+          "label": "latest is only for testing, so a registry refuses it in production"
+        },
+        {
+          "id": "c",
+          "label": "It makes the build slower each day"
+        },
+        {
+          "id": "d",
+          "label": "The image can be different tomorrow, so your build is not repeatable"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "latest points to the newest version, which can bring changes that break your app. A version such as node:22-alpine tells everybody what is used. Source: lecture 6, pages 36 and 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does .dockerignore do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It stops containers that are not used"
+        },
+        {
+          "id": "b",
+          "label": "It keeps files such as node_modules and .env out of Git"
+        },
+        {
+          "id": "c",
+          "label": "It keeps files such as node_modules and .env out of the build"
+        },
+        {
+          "id": "d",
+          "label": "It hides errors during the build"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The build is faster, the image is smaller, and secrets do not end up inside. .gitignore does the same job for Git, so .env usually belongs in both. Source: lecture 5, page 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+      ],
+      "level": 1,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why do the slides prefer COPY over ADD?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "ADD works only on Windows"
+        },
+        {
+          "id": "b",
+          "label": "ADD copies only one file at a time, so you need it many times for a folder"
+        },
+        {
+          "id": "c",
+          "label": "ADD also unpacks archives and can download from a URL, so COPY is clearer"
+        },
+        {
+          "id": "d",
+          "label": "COPY makes no layer"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "COPY does one thing: it copies. Use ADD only when you need its extra features. Source: lecture 6, pages 46 and 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "You build with this file and then change only server.js. Which lines run again?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "COPY . . and everything after it"
+        },
+        {
+          "id": "b",
+          "label": "All lines"
+        },
+        {
+          "id": "c",
+          "label": "Only CMD"
+        },
+        {
+          "id": "d",
+          "label": "RUN npm ci and everything after it"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Docker reuses each layer until something changed. package.json did not change, so npm ci comes from the cache. From the first changed line, all later lines run again. Source: lecture 6, pages 6 to 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "codeSnippet": {
+        "language": "dockerfile",
+        "code": "FROM node:22-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\nCMD [\"node\", \"dist/server.js\"]"
+      },
+      "level": 3,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which storage type do you use for database files in production?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A bind mount to your source code folder"
+        },
+        {
+          "id": "b",
+          "label": "A named volume"
+        },
+        {
+          "id": "c",
+          "label": "The file system of the container"
+        },
+        {
+          "id": "d",
+          "label": "A tmpfs mount"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Docker manages a named volume and it stays when the container is removed. A bind mount is handy for live code during development. tmpfs is in memory, so it is gone after a stop. Source: lecture 6, pages 18 to 22.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A container is stopped, not removed. Is the data inside it lost?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "No, a container never loses data, also not when you remove it"
+        },
+        {
+          "id": "b",
+          "label": "Yes, unless you paused it first"
+        },
+        {
+          "id": "c",
+          "label": "Yes, stopping deletes the files"
+        },
+        {
+          "id": "d",
+          "label": "No, the data is lost only when the container is removed"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A stopped container still uses disk space, and docker start brings it back. After docker rm its own files are gone, unless they were in a volume. Source: lecture 5, page 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060408"
+      ],
+      "level": 2,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Does Kubernetes use the HEALTHCHECK line in your Dockerfile?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only when the image has the tag latest"
+        },
+        {
+          "id": "b",
+          "label": "Yes, but only for databases"
+        },
+        {
+          "id": "c",
+          "label": "No, it uses the probes in the manifest"
+        },
+        {
+          "id": "d",
+          "label": "Yes, it replaces the readiness probe"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Docker and Compose use HEALTHCHECK. Kubernetes ignores it and has liveness and readiness probes. So you often need both. Source: lecture 6, page 52; lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud, like the oral: explain this Dockerfile line by line. For each line: what does it do, and what breaks without it?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "FROM starts from a small Node image with a fixed version. WORKDIR sets the folder for the next lines. COPY package*.json and RUN npm ci install the packages before the code, so a code change does not install everything again. COPY . . adds the code. USER node makes the app run without root rights. EXPOSE documents the port. CMD starts the app in list form, so it receives the stop signal. Without the order of the two COPY lines the app still works, but every build is slow. Without USER the app runs as root.",
+      "explanation": "A strong answer always has what, why and how you check it. Check here: build twice and look for CACHED, and run 'docker run --rm IMAGE whoami' to see the user. Source: lecture 6, pages 6 to 11 and 52; lecture 13 for the shape of the answer.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "codeSnippet": {
+        "language": "dockerfile",
+        "code": "FROM node:22-alpine\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci --omit=dev\nCOPY . .\nUSER node\nEXPOSE 3000\nCMD [\"node\", \"server.js\"]"
+      },
+      "level": 3,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does \"8080:80\" mean under ports?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The container uses both ports"
+        },
+        {
+          "id": "b",
+          "label": "Port 80 on your laptop goes to port 8080 in the container"
+        },
+        {
+          "id": "c",
+          "label": "Port 8080 on your laptop goes to port 80 in the container"
+        },
+        {
+          "id": "d",
+          "label": "Port 8080 and port 80 are closed"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The format is host:container. When a port is in use, change only the left number. Source: lecture 7, pages 21 and 62.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 1,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Two containers are on the same Compose network. The database has no ports line. Can the backend reach it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, containers on one network reach each other without ports"
+        },
+        {
+          "id": "b",
+          "label": "No, every container needs a ports line"
+        },
+        {
+          "id": "c",
+          "label": "Only when both use the same image"
+        },
+        {
+          "id": "d",
+          "label": "Only through localhost, because both containers run on the same laptop"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A ports line is for access from outside, such as your browser. Leaving it out keeps the database closed for the outside. Source: lecture 7, pages 21 and 22; lecture 6, page 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does ${VERSION:-latest} mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Subtract latest from VERSION"
+        },
+        {
+          "id": "b",
+          "label": "Use the value of VERSION, and use 'latest' when it is not set"
+        },
+        {
+          "id": "c",
+          "label": "Always use 'latest', and ignore the value of VERSION"
+        },
+        {
+          "id": "d",
+          "label": "Stop with an error when VERSION is not set"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The part after :- is the default. Compose fills in values from .env or from your terminal. docker compose config shows the result. Source: lecture 7, pages 26 and 57.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 1,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which file with settings do you commit to Git?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": ".env with the real values"
+        },
+        {
+          "id": "b",
+          "label": "None, and you mail the passwords to the team"
+        },
+        {
+          "id": "c",
+          "label": "Both, because the repository is private"
+        },
+        {
+          "id": "d",
+          "label": ".env.example with fake values"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": ".env stays on your machine and stands in .gitignore. The example shows a teammate which values are needed. A private repository is no safe place for secrets either. Source: lecture 7, pages 25 and 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You committed .env by accident. You delete the file and commit again. Is the password safe?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "No, but only if the repository is public"
+        },
+        {
+          "id": "b",
+          "label": "Yes, but only after you add .env to .gitignore as well"
+        },
+        {
+          "id": "c",
+          "label": "No, it is still in the Git history, so change the password"
+        },
+        {
+          "id": "d",
+          "label": "Yes, the file is gone"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Everybody who has the repository can look at the old commit. So change the password first, then clean up. Source: lecture 7, pages 25 and 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A Compose service keeps restarting. What is your first step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Read the logs of that service"
+        },
+        {
+          "id": "b",
+          "label": "Change the ports of that service"
+        },
+        {
+          "id": "c",
+          "label": "Reinstall Docker"
+        },
+        {
+          "id": "d",
+          "label": "Delete all volumes"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "docker compose ps shows the state and the logs show why. The slides say that most problems are solved by checking the logs. Deleting volumes would also delete your data. Source: lecture 7, pages 59 and 63.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which command shows your Compose file with all variables filled in, and finds mistakes before you start?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "docker compose ps"
+        },
+        {
+          "id": "b",
+          "label": "docker compose config"
+        },
+        {
+          "id": "c",
+          "label": "docker compose exec"
+        },
+        {
+          "id": "d",
+          "label": "docker compose up --build"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It checks the file and prints the result. This is useful when a variable is empty or a line has the wrong indentation. Careful: it also prints secrets, so don't share the output. Source: lecture 7, pages 57 and 63.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does start_period do in a health check?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It starts the container later"
+        },
+        {
+          "id": "b",
+          "label": "It sets how long the container may run before Docker checks it and starts it again"
+        },
+        {
+          "id": "c",
+          "label": "It sets the time between two checks"
+        },
+        {
+          "id": "d",
+          "label": "Failed checks in this first period do not count, so a slow app gets time to start"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "interval is the time between checks, timeout is how long one check may take, and retries is how many failures make it unhealthy. Source: lecture 7, page 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 3,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You want a database viewer during development, but not every time. Which Compose feature fits?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A network with no containers"
+        },
+        {
+          "id": "b",
+          "label": "A bind mount"
+        },
+        {
+          "id": "c",
+          "label": "A profile"
+        },
+        {
+          "id": "d",
+          "label": "A second volume"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A service with a profile starts only when you ask for it: docker compose --profile debug up. The other services always start. Source: lecture 7, pages 34 and 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You start with: docker compose -f docker-compose.yml -f docker-compose.dev.yml up. Both files set NODE_ENV for the same service. Which value wins?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Neither, Compose stops with an error"
+        },
+        {
+          "id": "b",
+          "label": "The one in docker-compose.yml"
+        },
+        {
+          "id": "c",
+          "label": "The one that comes first in the alphabet"
+        },
+        {
+          "id": "d",
+          "label": "The one in docker-compose.dev.yml"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The files are merged in order, and the later file wins. So you keep the shared settings in the base file and put only the differences in the other file. Source: lecture 7, pages 44 and 48.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 3,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You change your code, but the running container still shows the old version. There is no mount and no watch mode. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The code was copied into the image during the build, so you must build again"
+        },
+        {
+          "id": "b",
+          "label": "The volume is full"
+        },
+        {
+          "id": "c",
+          "label": "The browser keeps the old version, so you must delete the volume and the network"
+        },
+        {
+          "id": "d",
+          "label": "The port is wrong"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "docker compose up -d --build makes a new image. During development, a bind mount or watch mode saves you this step. Source: lecture 7, pages 28, 36, 37 and 61.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What are good reasons to split an app into services? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "You can scale one part alone"
+        },
+        {
+          "id": "b",
+          "label": "A failure in one part does not have to stop the others"
+        },
+        {
+          "id": "c",
+          "label": "You can deploy one part alone"
+        },
+        {
+          "id": "d",
+          "label": "There is less to configure"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "The slides also name freedom in technology. The price is more configuration: networks, addresses, health checks and more places to look when something fails. Source: lecture 7, page 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 2,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Say it aloud: a user opens the site and sees a list of tasks. Follow the request in Compose from the browser to the database and back. Only the frontend has a ports line.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "The browser asks localhost on the published port. Docker sends it to the frontend container, where nginx gives the page. The page asks for /api/tasks on the same address. nginx passes that on to the backend, using the service name as the address. The backend asks the database, also by its service name. The answer goes back the same way. The database has no ports line, so the browser can never reach it directly.",
+      "explanation": "The key words are published port, reverse proxy and service name. If you say 'localhost' between containers, correct yourself: inside a container that is the container itself. Source: TaskFlow task 13; lecture 7, pages 20 to 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066757",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786"
+      ],
+      "level": 3,
+      "id": "q-63"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Put these from large to small: step, workflow, job.",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Workflow, job, step"
+        },
+        {
+          "id": "b",
+          "label": "Job, workflow, step"
+        },
+        {
+          "id": "c",
+          "label": "Step, job, workflow"
+        },
+        {
+          "id": "d",
+          "label": "Workflow, step, job"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "An event starts a workflow. A workflow contains jobs, and a job contains steps. Source: lecture 10, page 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 1,
+      "id": "q-64"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the difference between uses and run in a step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "uses is for steps on Linux, run is for steps on Windows"
+        },
+        {
+          "id": "b",
+          "label": "uses runs first, run always runs last"
+        },
+        {
+          "id": "c",
+          "label": "There is no difference"
+        },
+        {
+          "id": "d",
+          "label": "uses takes a ready-made action, run starts a shell command"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "For example: uses: actions/checkout, and run: npm test. With the word with you give settings to an action. Source: lecture 10, page 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 1,
+      "id": "q-65"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Your first step is 'npm test'. It fails because there are no files. What did you forget?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The needs line"
+        },
+        {
+          "id": "b",
+          "label": "The matrix"
+        },
+        {
+          "id": "c",
+          "label": "A secret"
+        },
+        {
+          "id": "d",
+          "label": "The checkout step"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The runner is a new, empty machine. actions/checkout brings in the code of your repository. Source: lecture 10, pages 23 and 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-66"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Two jobs have no needs line. How do they run?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "At the same time, each on its own machine"
+        },
+        {
+          "id": "b",
+          "label": "At the same time on one machine"
+        },
+        {
+          "id": "c",
+          "label": "Only the first one runs"
+        },
+        {
+          "id": "d",
+          "label": "One after another, in the order of the file"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Jobs run in parallel by default. Steps inside one job run one after another. Write needs: ci when a job must wait. Source: lecture 10, page 22; lecture 11, page 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-67"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What do you check first when the job cannot push an image to GHCR and says 'denied'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The size of the image"
+        },
+        {
+          "id": "b",
+          "label": "The permission packages: write"
+        },
+        {
+          "id": "c",
+          "label": "The .dockerignore file"
+        },
+        {
+          "id": "d",
+          "label": "The number of replicas"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The token of the workflow needs the right to write packages. Then check the login step and the image name: the right owner, and all lowercase. Source: lecture 11, pages 4 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-68"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Where does secrets.GITHUB_TOKEN come from?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is your GitHub password"
+        },
+        {
+          "id": "b",
+          "label": "Docker Hub sends it"
+        },
+        {
+          "id": "c",
+          "label": "GitHub makes it for each workflow run"
+        },
+        {
+          "id": "d",
+          "label": "You make it and paste it in the YAML file"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "So you store no password yourself. You decide with permissions what it may do. Other secrets go in Settings, Secrets and variables, Actions. Source: lecture 11, pages 4 and 8; lecture 10, page 34.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-69"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why do you pin a third-party action to a full commit SHA?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A tag works for one month, a commit SHA works forever"
+        },
+        {
+          "id": "b",
+          "label": "A SHA updates itself"
+        },
+        {
+          "id": "c",
+          "label": "GitHub does not allow tags"
+        },
+        {
+          "id": "d",
+          "label": "A tag can be moved to other code, a commit SHA cannot"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "If somebody takes over the action, they can move the tag v1 to bad code, and your pipeline runs it with your secrets. Trade-off: you must update the SHA yourself. Source: lecture 10, page 30; lecture 11, page 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-70"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You must test on Node 22 and 24, on Linux and Windows. What do you use?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Four copies of the workflow"
+        },
+        {
+          "id": "b",
+          "label": "A matrix"
+        },
+        {
+          "id": "c",
+          "label": "An artifact"
+        },
+        {
+          "id": "d",
+          "label": "A concurrency group"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A matrix makes one job for each combination, so 2 x 2 = 4 jobs. You write the steps only once. Source: lecture 10, page 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-71"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the difference between continuous delivery and continuous deployment?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Delivery is faster than deployment"
+        },
+        {
+          "id": "b",
+          "label": "With delivery a person writes and tests the code; with deployment the pipeline writes the tests by itself"
+        },
+        {
+          "id": "c",
+          "label": "With delivery the version is ready and somebody releases it; with deployment it goes to production by itself"
+        },
+        {
+          "id": "d",
+          "label": "Delivery is for images, deployment is for tests"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Continuous integration comes first: merge often, then build and test automatically. Delivery gives a release that is always ready. Deployment removes the last manual step. Source: lecture 10, pages 13 and 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-72"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the difference between a cache and an artifact?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A cache makes the next run faster, an artifact keeps a result of this run"
+        },
+        {
+          "id": "b",
+          "label": "A cache is public, an artifact is private"
+        },
+        {
+          "id": "c",
+          "label": "A cache keeps secrets for the next job, an artifact keeps the source code"
+        },
+        {
+          "id": "d",
+          "label": "They are two names for the same thing"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You cache packages, because you can always download them again. You save a test report or a built file as an artifact, also to give it to another job. Source: lecture 10, pages 39 and 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-73"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The build job must run only on main, not on a pull request. Which line do you add?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "if: github.ref == 'refs/heads/main'"
+        },
+        {
+          "id": "b",
+          "label": "needs: github.ref == 'refs/heads/main'"
+        },
+        {
+          "id": "c",
+          "label": "on: main"
+        },
+        {
+          "id": "d",
+          "label": "needs: main"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "if decides whether the job runs. needs is for the order of jobs, and runs-on chooses the machine. On a pull request the job is shown as skipped. Source: lecture 11, page 8; lecture 10, page 38.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-74"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The security scan was green yesterday. Today it is red, and nobody changed the code. How is that possible?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The scanner tests another random part of your image each day"
+        },
+        {
+          "id": "b",
+          "label": "GitHub changed your image"
+        },
+        {
+          "id": "c",
+          "label": "The token has expired"
+        },
+        {
+          "id": "d",
+          "label": "New weaknesses were published, and your image contains one of them"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The image is the same, but the list of known problems grows every day. Update the package or the base image and build again. Source: lecture 6, pages 37 and 43; lecture 11, page 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 3,
+      "id": "q-75"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: explain your pipeline idea in one minute. What happens on a pull request, and what happens after the merge to main? Why the difference?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "On a pull request the pipeline checks the code: install, lint and test. If a check is red, the branch rule stops the merge. After the merge to main, the tests run again on the merged result. Then the image is built, scanned and pushed, with the commit SHA as its tag. A pull request does not publish, because that code is not approved yet. The SHA tells exactly which code is inside the image.",
+      "explanation": "Name the order (needs), the condition (if) and the tag. Then say how you check it: the graph in the Actions tab and the tag in the registry. Source: lecture 11, pages 7 and 8; lecture 10, page 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 3,
+      "id": "q-76"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which four parts does almost every manifest have at the top level?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "name, image, replicas and ports"
+        },
+        {
+          "id": "b",
+          "label": "name, image, port and tag"
+        },
+        {
+          "id": "c",
+          "label": "apiVersion, kind, metadata and spec"
+        },
+        {
+          "id": "d",
+          "label": "from, run, copy and cmd"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "kind says what it is, metadata gives the name and labels, and spec says what you want. A ConfigMap or Secret has data in place of spec. Source: lecture 8, pages 17 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 1,
+      "id": "q-77"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "This Deployment has the word spec two times. What does the second one describe?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Service: its name, type and port"
+        },
+        {
+          "id": "b",
+          "label": "The old version of the Deployment"
+        },
+        {
+          "id": "c",
+          "label": "The node"
+        },
+        {
+          "id": "d",
+          "label": "The Pod: its containers, ports and volumes"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The first spec is about the Deployment: how many replicas and which labels. Everything under template is the recipe for one Pod, and that recipe has its own spec. Source: lecture 8, pages 17 and 18; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "apiVersion: apps/v1\nkind: Deployment\nmetadata:\n  name: shop\nspec:\n  replicas: 3\n  selector:\n    matchLabels:\n      app: shop\n  template:\n    metadata:\n      labels:\n        app: shop\n    spec:\n      containers:\n        - name: shop\n          image: ghcr.io/acme/shop:3f9a1c2"
+      },
+      "level": 2,
+      "id": "q-78"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Only other Pods must reach your database. Which Service type do you choose?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "LoadBalancer"
+        },
+        {
+          "id": "b",
+          "label": "No type can do this"
+        },
+        {
+          "id": "c",
+          "label": "NodePort"
+        },
+        {
+          "id": "d",
+          "label": "ClusterIP"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "ClusterIP is the default and works only inside the cluster. NodePort opens a port on the node, handy for testing. LoadBalancer gives an outside address and costs money in the cloud. Source: lecture 9, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 1,
+      "id": "q-79"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You have three services that must be public over HTTP. Why use one Ingress and not three LoadBalancers?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A LoadBalancer cannot serve HTTP"
+        },
+        {
+          "id": "b",
+          "label": "One entry can send each path to the right service, so you pay for one load balancer"
+        },
+        {
+          "id": "c",
+          "label": "An Ingress makes the Pods faster"
+        },
+        {
+          "id": "d",
+          "label": "Kubernetes allows only one LoadBalancer in each cluster, so the other two would stay Pending"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "In the slides: three load balancers cost $54 a month, one Ingress $18. You do need an Ingress controller, because the YAML alone does nothing. Source: lecture 9, pages 5 and 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-80"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does the Gateway API do better than Ingress?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It splits the roles: the platform team owns the Gateway, developers own the routes"
+        },
+        {
+          "id": "b",
+          "label": "It replaces Deployments"
+        },
+        {
+          "id": "c",
+          "label": "It works only for HTTP and only for one team, so the rules are easier to read"
+        },
+        {
+          "id": "d",
+          "label": "It needs no controller"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "There are three resources: GatewayClass, Gateway and HTTPRoute. It also supports more than HTTP. The slides advise it for new projects. Source: lecture 9, pages 10 to 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-81"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between env with configMapKeyRef and envFrom?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first works only in development"
+        },
+        {
+          "id": "b",
+          "label": "The first is for Secrets only, envFrom is for ConfigMaps only"
+        },
+        {
+          "id": "c",
+          "label": "The first takes one key, envFrom takes all keys at once"
+        },
+        {
+          "id": "d",
+          "label": "envFrom makes a file"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "With one key you can also give the variable another name. With envFrom each key becomes a variable with the same name. Source: lecture 9, page 18.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-82"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Where does this value belong: a JWT secret, and where: LOG_LEVEL=debug?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Both in the image"
+        },
+        {
+          "id": "b",
+          "label": "LOG_LEVEL in a Secret, the JWT secret in a ConfigMap"
+        },
+        {
+          "id": "c",
+          "label": "The JWT secret in a Secret, LOG_LEVEL in a ConfigMap"
+        },
+        {
+          "id": "d",
+          "label": "Both in a ConfigMap"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The rule in the slides: if it would be bad on X (Twitter), use a Secret. A ConfigMap may go in Git, a Secret with real values may not. Source: lecture 9, page 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-83"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A Pod needs storage that stays. What does the PersistentVolumeClaim do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It makes a backup of the PersistentVolume every night"
+        },
+        {
+          "id": "b",
+          "label": "It asks for storage; a PersistentVolume gives the real storage"
+        },
+        {
+          "id": "c",
+          "label": "It copies the data to Git"
+        },
+        {
+          "id": "d",
+          "label": "It is the disk itself"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The claim says how much and how it is used. A StorageClass can make the volume automatically. The Pod only names the claim. Source: lecture 9, pages 30 to 33.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-84"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In this Pod template, which two names must be the same?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The claim name and the image name"
+        },
+        {
+          "id": "b",
+          "label": "The mountPath and the claim name"
+        },
+        {
+          "id": "c",
+          "label": "The name of the container and the name of the claim"
+        },
+        {
+          "id": "d",
+          "label": "The name under volumeMounts and the name under volumes"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The volume name 'storage' connects the two lists inside the Pod. claimName must match the name of the PersistentVolumeClaim object, which is another pair. Source: lecture 9, pages 29 and 33.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "spec:\n  containers:\n    - name: mongodb\n      image: mongo:8.0.15\n      volumeMounts:\n        - name: storage\n          mountPath: /data/db\n  volumes:\n    - name: storage\n      persistentVolumeClaim:\n        claimName: mongodb-pvc"
+      },
+      "level": 3,
+      "id": "q-85"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does accessModes: ReadWriteOnce mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "One node may read and write the volume"
+        },
+        {
+          "id": "b",
+          "label": "All nodes may read, nobody may write"
+        },
+        {
+          "id": "c",
+          "label": "Only one user may log in"
+        },
+        {
+          "id": "d",
+          "label": "The data may be written one time"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "ReadOnlyMany is many nodes reading, and ReadWriteMany is many nodes reading and writing. Several Pods on that same node can still use it. Source: lecture 9, page 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-86"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "When does the data in an emptyDir volume disappear?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "When you run kubectl get pods"
+        },
+        {
+          "id": "b",
+          "label": "Never"
+        },
+        {
+          "id": "c",
+          "label": "When the Pod is deleted"
+        },
+        {
+          "id": "d",
+          "label": "When the container crashes"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It survives a crash of the container, but not the end of the Pod. Use it for a cache or scratch files, not for a database. Source: lecture 9, page 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-87"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between requests and limits?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "requests is what the container is guaranteed, limits is the most it may use"
+        },
+        {
+          "id": "b",
+          "label": "requests is how many HTTP calls may come in, limits is when Kubernetes stops them"
+        },
+        {
+          "id": "c",
+          "label": "requests is the most, limits is the least"
+        },
+        {
+          "id": "d",
+          "label": "requests is for memory, limits is for CPU"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The scheduler uses requests to choose a node with enough room. Limits stop one container from taking everything. 250m CPU is a quarter of a core. Source: lecture 9, page 36.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-88"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What happens when a liveness probe fails, and what happens when a readiness probe fails?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Liveness: the Pod gets no traffic. Readiness: the container is restarted"
+        },
+        {
+          "id": "b",
+          "label": "Liveness: the container is restarted. Readiness: the Pod gets no traffic"
+        },
+        {
+          "id": "c",
+          "label": "Both delete the Deployment"
+        },
+        {
+          "id": "d",
+          "label": "Both restart the container"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "So put the question 'can I reach the database?' in readiness. In liveness it would restart healthy Pods again and again while the database is down. Source: lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 3,
+      "id": "q-89"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You change replicas from 2 to 4 in the file. What must you do so that the cluster follows?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing, the cluster reads your laptop"
+        },
+        {
+          "id": "b",
+          "label": "kubectl logs"
+        },
+        {
+          "id": "c",
+          "label": "docker compose up -d"
+        },
+        {
+          "id": "d",
+          "label": "kubectl apply -f with that file"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The file is only your wish until you send it. You could also use kubectl scale, but then Git and the cluster differ, and the next apply brings back the old number. Source: lecture 8, pages 25 and 26; lecture 12, pages 5 and 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 3,
+      "id": "q-90"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What do maxSurge: 1 and maxUnavailable: 0 mean with 4 replicas?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All 4 old Pods stop first, and then 4 new ones start at the same moment"
+        },
+        {
+          "id": "b",
+          "label": "Only one Pod may run"
+        },
+        {
+          "id": "c",
+          "label": "One extra new Pod may start, and there are never fewer than 4 available"
+        },
+        {
+          "id": "d",
+          "label": "One Pod may be broken forever"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "An old Pod leaves only when a new one is Ready. So users see no downtime, but for a short time two versions run side by side. Source: lecture 12, page 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-91"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Your image in GHCR is private. The Pod shows ImagePullBackOff, and the tag is right. What is missing?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A pull Secret, named under imagePullSecrets"
+        },
+        {
+          "id": "b",
+          "label": "A ConfigMap, named under configMapKeyRef"
+        },
+        {
+          "id": "c",
+          "label": "A liveness probe"
+        },
+        {
+          "id": "d",
+          "label": "A NodePort"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The login on your laptop does not exist in the cluster. The Secret must be in the same namespace, and its token needs only read:packages. Source: lecture 11, page 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-92"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why give an image the commit SHA as tag in the manifest, and not latest?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The SHA makes the image smaller"
+        },
+        {
+          "id": "b",
+          "label": "latest works only on Docker Hub"
+        },
+        {
+          "id": "c",
+          "label": "Kubernetes refuses the tag latest, and a SHA is the only other tag it knows"
+        },
+        {
+          "id": "d",
+          "label": "You see exactly which code runs, and you can go back to the one before"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "With latest, 'the previous version' means nothing, because the same name points to new code. Source: lecture 12, page 25; lecture 11, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616"
+      ],
+      "level": 2,
+      "id": "q-93"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: read this Service like in the oral. What does each line do, what must it match, and how do you check it?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "kind: Service gives a fixed name and address to a group of Pods. The name 'api' is what other Pods use as the address. The selector looks for Pods with the label app: api, so it must match the labels in the Pod template of the Deployment. port: 80 is the port other Pods call. targetPort: 3000 is the port where the app listens in the container. There is no type, so it is ClusterIP: only reachable inside the cluster. I check it with kubectl get endpoints api. An empty list means that the labels do not match or that no Pod is Ready.",
+      "explanation": "Many students mix up port and targetPort. Say: port is the front door of the Service, targetPort is the door of the container. Source: lecture 9, page 4; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "apiVersion: v1\nkind: Service\nmetadata:\n  name: api\nspec:\n  selector:\n    app: api\n  ports:\n    - port: 80\n      targetPort: 3000"
+      },
+      "level": 3,
+      "id": "q-94"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: a live change. The examiner asks you to change a value in a ConfigMap that the app reads as an environment variable. What do you do, step by step, and how do you prove it?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "First I check the cluster with kubectl config current-context. I change the value in the YAML file and run kubectl apply -f on it. The running Pods still have the old value, because variables are read when a container starts. So I run kubectl rollout restart on the Deployment and wait with kubectl rollout status. To prove it, I run kubectl exec on the Deployment with the command env, or I show the change in the app. Then I commit the file, so that Git and the cluster are the same.",
+      "explanation": "The step many people forget is the restart. The second is the commit. Source: lecture 9, pages 17 and 18; lecture 13 for the live change.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "level": 3,
+      "id": "q-95"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What does git add do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It saves the changes in the history with a message"
+        },
+        {
+          "id": "b",
+          "label": "It sends the changes to GitHub"
+        },
+        {
+          "id": "c",
+          "label": "It puts changes in the staging area, ready for the next commit"
+        },
+        {
+          "id": "d",
+          "label": "It makes a new branch"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The way is: working directory, staging area, local repository, remote repository. git commit saves in your local history, and git push sends it to GitHub. Source: lecture 2, pages 14 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4025762"
+      ],
+      "level": 1,
+      "id": "q-96"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You see this in a file after a merge. What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Delete the file"
+        },
+        {
+          "id": "b",
+          "label": "Choose or combine the text, delete the three marker lines, then add and commit"
+        },
+        {
+          "id": "c",
+          "label": "Commit the file as it is"
+        },
+        {
+          "id": "d",
+          "label": "Run git merge again until Git chooses the right text and removes the three lines"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Above ======= is your current branch, below it is the other branch. Test the result after you solve it. git merge --abort brings you back to before the merge. Source: lecture 3, pages 26 to 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042168"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "<<<<<<< HEAD\nconsole.log(\"Hello from main\");\n=======\nconsole.log(\"Hello from feature\");\n>>>>>>> feature-branch"
+      },
+      "level": 2,
+      "id": "q-97"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A bad commit is already on main and your teammates have pulled it. How do you undo it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "git reset, and then a force push so that the commit is gone"
+        },
+        {
+          "id": "b",
+          "label": "git revert, which adds a new commit that does the opposite"
+        },
+        {
+          "id": "c",
+          "label": "Delete the repository"
+        },
+        {
+          "id": "d",
+          "label": "git merge --abort"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Never rewrite shared history. With a revert, everybody just pulls one more commit, and you can still see what happened. Source: lecture 4, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+      ],
+      "level": 2,
+      "id": "q-98"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What does 'squash and merge' do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It turns all commits of the branch into one commit on main"
+        },
+        {
+          "id": "b",
+          "label": "It deletes main"
+        },
+        {
+          "id": "c",
+          "label": "It makes the files smaller"
+        },
+        {
+          "id": "d",
+          "label": "It keeps every commit of the branch and adds a merge commit"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The history of main is short and clean. The price: you lose the separate small commits, and you can lose the names of other authors. Source: lecture 3, pages 22 to 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042168"
+      ],
+      "level": 2,
+      "id": "q-99"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Your app goes from version 1.4.2 to 2.0.0. What does that tell the user?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only a bug was fixed"
+        },
+        {
+          "id": "b",
+          "label": "The app is twice as fast"
+        },
+        {
+          "id": "c",
+          "label": "Something changed that does not work with the old version"
+        },
+        {
+          "id": "d",
+          "label": "A new feature was added, and everything old still works"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "MAJOR is a breaking change, MINOR is a new feature that breaks nothing (1.5.0), and PATCH is a bug fix (1.4.3). Source: lecture 4, page 19.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+      ],
+      "level": 1,
+      "id": "q-100"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "When does Git Flow fit better than GitHub Flow?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A team that has never used Git"
+        },
+        {
+          "id": "b",
+          "label": "A large team with planned releases and several live versions"
+        },
+        {
+          "id": "c",
+          "label": "A small team that deploys every day from one main branch"
+        },
+        {
+          "id": "d",
+          "label": "One person with a small website"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Git Flow has extra branches: develop, release and hotfix. That helps with planned releases but is more work. TaskFlow uses GitHub Flow: one main and short branches. Source: lecture 4, pages 3 to 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+      ],
+      "level": 2,
+      "id": "q-101"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which rules can protect the main branch? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "A review before the merge"
+        },
+        {
+          "id": "b",
+          "label": "No direct pushes to main"
+        },
+        {
+          "id": "c",
+          "label": "Green checks before the merge"
+        },
+        {
+          "id": "d",
+          "label": "Every commit must be in English"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "So nobody can put untested code on main, not even by accident. The pipeline gives the green check. Source: lecture 4, page 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+      ],
+      "level": 2,
+      "id": "q-102"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which commit message follows the Conventional Commits format?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fixed: some stuff in the title (finally works)"
+        },
+        {
+          "id": "b",
+          "label": "UPDATE FILES"
+        },
+        {
+          "id": "c",
+          "label": "fix: show error when the title is empty"
+        },
+        {
+          "id": "d",
+          "label": "version 2 final"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The format is type, optional part in brackets, and a short description. Types are feat, fix, docs, style, refactor, test and chore. Source: lecture 4, page 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4042985"
+      ],
+      "level": 1,
+      "id": "q-103"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A Pod is Pending. Why does kubectl logs not help?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pending means that the app has crashed and its log is deleted"
+        },
+        {
+          "id": "b",
+          "label": "Logs are deleted every minute"
+        },
+        {
+          "id": "c",
+          "label": "You need docker logs for Kubernetes"
+        },
+        {
+          "id": "d",
+          "label": "No container has started, so there is no log yet"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Use kubectl describe pod and read Events at the bottom. Common causes: no node with enough room, or a volume that is not ready. Source: lecture 13, page 9; lecture 9, pages 31 and 36.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-104"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A Pod is Running, but READY shows 0/1. Users get no answer. Where do you look?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The readiness probe: path, port, and what the endpoint checks"
+        },
+        {
+          "id": "b",
+          "label": "The number of nodes"
+        },
+        {
+          "id": "c",
+          "label": "The Git history"
+        },
+        {
+          "id": "d",
+          "label": "The image tag, because the cluster could not find or download the image"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The container runs, so the image is fine. The Pod gets no traffic because the readiness check fails. kubectl describe pod shows the failed probe in Events. Source: lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-105"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A container stops with exit code 127. What does that mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The app closed normally"
+        },
+        {
+          "id": "b",
+          "label": "The port is in use"
+        },
+        {
+          "id": "c",
+          "label": "The start command was not found"
+        },
+        {
+          "id": "d",
+          "label": "The memory limit was passed"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Check CMD, the command in the manifest, and if the program is in the image. Code 137 is killed, often for memory. Code 1 is an error in the app itself. Source: lecture 13, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "level": 2,
+      "id": "q-106"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Your pipeline is red and the log is long. Where do you start reading?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "At the first error in the failed step"
+        },
+        {
+          "id": "b",
+          "label": "At the top of the first job"
+        },
+        {
+          "id": "c",
+          "label": "At the last line of the whole run"
+        },
+        {
+          "id": "d",
+          "label": "You start the run again until it is green"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Later errors are often caused by the first one. Then run the same command on your laptop. Source: lecture 13, page 9; lecture 10, page 42.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "level": 2,
+      "id": "q-107"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Say it aloud: the site opens, but every request for data gives an error. The app runs in Kubernetes. How do you find the problem, step by step?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "I go from outside to inside. First kubectl get pods: do all Pods run, and are they Ready? If a backend Pod restarts, I read kubectl logs with --previous. If the Pods are fine, I check kubectl get endpoints for the backend Service. An empty list means that the labels do not match or no Pod is Ready. Then I check that the frontend uses the right Service name and port. Then I read the backend logs: can it reach the database? Last I look at the database Pod and its Secret. I change one thing at a time and test again.",
+      "explanation": "The examiner wants an order, not a lucky guess. Say for each command what you expect to see. Source: lecture 13, page 9; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "level": 3,
+      "id": "q-108"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is the difference between a Pod, a ReplicaSet and a Deployment?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are three names for a container"
+        },
+        {
+          "id": "b",
+          "label": "A ReplicaSet is a copy of the whole cluster"
+        },
+        {
+          "id": "c",
+          "label": "A Deployment manages ReplicaSets, a ReplicaSet keeps the number of Pods right, a Pod runs the container"
+        },
+        {
+          "id": "d",
+          "label": "A Pod manages Deployments, a Deployment runs the container, a ReplicaSet is a backup of the Pod"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You write the Deployment, and Kubernetes makes the rest. For a new version, the Deployment makes a new ReplicaSet, and that is why you can roll back. Source: lecture 8, the core objects; lecture 12, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 1,
+      "id": "q-109"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What happens first when you run kubectl apply?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubectl sends the manifest to the API server, which stores it in etcd"
+        },
+        {
+          "id": "b",
+          "label": "The kubelet reads the file on your laptop"
+        },
+        {
+          "id": "c",
+          "label": "The scheduler starts the container on a node and tells etcd that it is ready"
+        },
+        {
+          "id": "d",
+          "label": "Docker builds the image"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "After that, controllers make the Pods, the scheduler chooses a node, and the kubelet on that node starts the containers. All parts talk through the API server. Source: lecture 8, the architecture slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 2,
+      "id": "q-110"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is stored in etcd?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The files of your database: all tables and all backups"
+        },
+        {
+          "id": "b",
+          "label": "The container images"
+        },
+        {
+          "id": "c",
+          "label": "The logs of the app"
+        },
+        {
+          "id": "d",
+          "label": "The state of the cluster: all objects you applied"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "If etcd is lost, the cluster no longer knows what should run. Images are in a registry, and app data is in volumes. Source: lecture 8, the architecture slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 2,
+      "id": "q-111"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "How does one Pod find another Pod's app if Pod addresses change all the time?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You write the Pod IP in the image"
+        },
+        {
+          "id": "b",
+          "label": "It calls the name of the Service, and the cluster DNS gives the address"
+        },
+        {
+          "id": "c",
+          "label": "It asks etcd for the newest IP address before each request"
+        },
+        {
+          "id": "d",
+          "label": "It uses localhost"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The Service keeps the same name and address, and sends the call to a Pod that is Ready. In another namespace you add the namespace to the name, such as api.shop. Source: lecture 9, pages 4 and 9; TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "level": 2,
+      "id": "q-112"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is a namespace for?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "To keep groups of objects apart in one cluster, such as dev and prod"
+        },
+        {
+          "id": "b",
+          "label": "To make Pods faster"
+        },
+        {
+          "id": "c",
+          "label": "To encrypt Secrets, so that dev cannot read the passwords of prod"
+        },
+        {
+          "id": "d",
+          "label": "To give each container a port"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The same name can exist in two namespaces. So dev and prod can both have a ConfigMap app-config with other values. A Secret works only in its own namespace. Source: lecture 9, pages 22 and 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-113"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What does 'declarative' mean in Kubernetes?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You start every Pod by hand"
+        },
+        {
+          "id": "b",
+          "label": "You type each step as a command, in the right order"
+        },
+        {
+          "id": "c",
+          "label": "You describe the result you want, and Kubernetes makes it so"
+        },
+        {
+          "id": "d",
+          "label": "You describe the problem to an AI"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Apply the same file twice and nothing changes. With commands (imperative), doing it twice can give an error or a double object. Source: lecture 12, page 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-114"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You make a new cluster and want to try your app without opening a public address. Which command helps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubectl expose deployment web --type=LoadBalancer"
+        },
+        {
+          "id": "b",
+          "label": "kubectl port-forward service/web 8080:80"
+        },
+        {
+          "id": "c",
+          "label": "kubectl delete service web"
+        },
+        {
+          "id": "d",
+          "label": "kubectl rollout undo"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It makes a tunnel from port 8080 on your laptop to port 80 of the Service. It stops when you close the command, so it is for testing only. Source: lecture 8, pages 25 and 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 2,
+      "id": "q-115"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A rollout with a broken image does not finish. What do your users see with the default strategy?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The site is down until you fix it"
+        },
+        {
+          "id": "b",
+          "label": "Kubernetes goes back to the old version by itself"
+        },
+        {
+          "id": "c",
+          "label": "The old Pods keep serving, so the site still works"
+        },
+        {
+          "id": "d",
+          "label": "A page from Kubernetes with the error"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "New Pods never become Ready, so enough old ones stay. Kubernetes reports the problem but does not roll back by itself. You run kubectl rollout undo and repair Git too. Source: lecture 12, pages 24 and 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 3,
+      "id": "q-116"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "In Docker Compose you use depends_on. What takes its place in Kubernetes?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing directly: Pods start in any order, and the app must try again"
+        },
+        {
+          "id": "b",
+          "label": "The order of the files in the folder"
+        },
+        {
+          "id": "c",
+          "label": "The same word in the Deployment"
+        },
+        {
+          "id": "d",
+          "label": "The scheduler: it starts the database Pod first and waits until it is ready"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A readiness probe keeps traffic away until a Pod is ready. The app itself must try the database connection again. Source: lecture 7, pages 29 to 31; lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066786",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-117"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Say it aloud: you delete a Pod of a Deployment with 3 replicas. What happens inside the cluster, part by part?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "The API server marks the Pod as deleted. The controller sees that only 2 Pods are left and 3 are wanted, so it makes a new Pod object. The scheduler chooses a node with enough room for the requests. The kubelet on that node pulls the image if needed and starts the container. When the readiness probe succeeds, the Service sends traffic to the new Pod. The new Pod has another name and another IP address. This is self-healing: the cluster compares what I want with what runs.",
+      "explanation": "Show it live with kubectl get pods -w in one window and the delete in another. Source: lecture 8, the architecture slides; lecture 9, page 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 3,
+      "id": "q-118"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Say it aloud: your Compose app must go to Kubernetes. Name what each part becomes: service, ports, environment, .env secrets, named volume, health check, depends_on.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "A Compose service becomes a Deployment and a Service: one runs the Pods, the other gives the fixed name. ports becomes the Service type or an Ingress. environment becomes a ConfigMap, and secret values become a Secret. A named volume becomes a PersistentVolumeClaim. healthcheck becomes a liveness and a readiness probe. depends_on has no direct replacement: readiness and trying again in the app do that job. The image must be in a registry, or be loaded into a local cluster.",
+      "explanation": "This table is worth knowing by heart, because it connects what you know well (Docker) to what is new (Kubernetes). Source: TaskFlow tasks 13 and 14; lecture 9, pages 17 to 35.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066757",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 3,
+      "id": "q-119"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What is Infrastructure as Code?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Writing an app in a cloud"
+        },
+        {
+          "id": "b",
+          "label": "A drawing of the servers"
+        },
+        {
+          "id": "c",
+          "label": "Infrastructure described in files, stored in Git"
+        },
+        {
+          "id": "d",
+          "label": "Clicking in a cloud console and taking notes in a file"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Every change goes through review, you can go back, and the same files give the same result. The rule in the slides: if it is not in Git, it does not exist. Source: lecture 12, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 1,
+      "id": "q-120"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Which files do you already write that are Infrastructure as Code? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Kubernetes manifest"
+        },
+        {
+          "id": "b",
+          "label": "A Dockerfile"
+        },
+        {
+          "id": "c",
+          "label": "A CSV file with test data"
+        },
+        {
+          "id": "d",
+          "label": "A GitHub Actions workflow"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "Compose files count too. They all describe an environment in text that you can review and repeat. Source: lecture 12, page 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-121"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What is drift?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A branch that is behind main"
+        },
+        {
+          "id": "b",
+          "label": "A log file that grows"
+        },
+        {
+          "id": "c",
+          "label": "A Pod that moves to another node without a new deployment"
+        },
+        {
+          "id": "d",
+          "label": "The real environment is no longer the same as the files"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It happens when somebody changes a setting by hand. The next plan shows the difference. Fix it in the code, not in the console. Source: lecture 12, page 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-122"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What does 'terraform plan' do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It changes the servers and shows the result"
+        },
+        {
+          "id": "b",
+          "label": "It shows what would change, without changing it"
+        },
+        {
+          "id": "c",
+          "label": "It draws a diagram"
+        },
+        {
+          "id": "d",
+          "label": "It deletes everything"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The reviewer reads the plan in the pull request. terraform apply does the real change. Keep the state file out of Git, because it can hold secrets. Source: lecture 12, pages 7 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-123"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What is the main idea of GitOps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A tool in the cluster follows Git and applies the difference"
+        },
+        {
+          "id": "b",
+          "label": "Git runs the containers"
+        },
+        {
+          "id": "c",
+          "label": "The pipeline logs in to the cluster and pushes each change"
+        },
+        {
+          "id": "d",
+          "label": "Developers type kubectl on production"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Argo CD and Flux work this way. The pipeline needs no cluster password, and a manual change is put back. A rollback is a git revert. Source: lecture 12, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-124"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "A payment failed at 10:15. You want to know what happened with that one order. Which pillar do you use first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Logs"
+        },
+        {
+          "id": "b",
+          "label": "A feature flag"
+        },
+        {
+          "id": "c",
+          "label": "A dashboard with averages"
+        },
+        {
+          "id": "d",
+          "label": "Metrics"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Logs tell what happened in one event. Metrics tell how much and how often. Traces show where the time went in one request. Source: lecture 12, page 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 1,
+      "id": "q-125"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "One checkout takes 420 ms and passes through three services. How do you find which service is slow?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "With the total number of requests"
+        },
+        {
+          "id": "b",
+          "label": "With a trace"
+        },
+        {
+          "id": "c",
+          "label": "With the Git log"
+        },
+        {
+          "id": "d",
+          "label": "With the number of Pods"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A trace follows one request through all services. Each step is a span with its own time. In the slide, the payment step takes 250 of the 420 ms. Source: lecture 12, page 22.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-126"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What do the letters in the RED method mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Read, Edit, Delete"
+        },
+        {
+          "id": "b",
+          "label": "Restart, Evict, Deploy"
+        },
+        {
+          "id": "c",
+          "label": "Rate, Errors, Duration"
+        },
+        {
+          "id": "d",
+          "label": "Requests, Endpoints, DNS"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Rate is requests per second, Errors is how many fail, Duration is how long they take. Look at the 95th percentile and not the average, because an average hides the slow ones. Source: lecture 12, page 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-127"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "How does Prometheus get its numbers?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It reads the source code"
+        },
+        {
+          "id": "b",
+          "label": "Each app pushes its numbers to Prometheus once a day"
+        },
+        {
+          "id": "c",
+          "label": "The user types them in"
+        },
+        {
+          "id": "d",
+          "label": "It asks each target for /metrics at a fixed interval"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "This is the pull model. A target that does not answer gets up = 0, so you notice at once that it is down. Source: lecture 12, page 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-128"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Where should an app in a container write its logs?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "To standard output, so that the platform collects them"
+        },
+        {
+          "id": "b",
+          "label": "To the database password file"
+        },
+        {
+          "id": "c",
+          "label": "Nowhere, logs cost too much"
+        },
+        {
+          "id": "d",
+          "label": "To a log file inside the container, so that it stays with the app"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Then docker compose logs and kubectl logs can show them. A file inside the container is lost with the container. Never log passwords or personal data. Source: lecture 12, page 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-129"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "You have two identical environments. You put the new version on the empty one, test it, and then switch all traffic. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Canary release"
+        },
+        {
+          "id": "b",
+          "label": "Blue-green deployment"
+        },
+        {
+          "id": "c",
+          "label": "Rolling update"
+        },
+        {
+          "id": "d",
+          "label": "A/B testing"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Going back is fast: switch the traffic back. The price is that you need two environments. Source: lecture 12, page 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-130"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "You give the new version to 5% of the users first and watch the errors. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Recreate"
+        },
+        {
+          "id": "b",
+          "label": "GitOps"
+        },
+        {
+          "id": "c",
+          "label": "Canary release"
+        },
+        {
+          "id": "d",
+          "label": "Blue-green deployment"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Problems show up while only a few users are affected. If it goes well, you give it to more users step by step. Source: lecture 12, page 28.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-131"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What does a feature flag let you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Show the flag of each country"
+        },
+        {
+          "id": "b",
+          "label": "Run two databases"
+        },
+        {
+          "id": "c",
+          "label": "Deploy a new version without running the tests"
+        },
+        {
+          "id": "d",
+          "label": "Turn a feature on or off without a new deployment"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The code is already in production but hidden. You can show it to beta users first, and turn it off at once when it goes wrong. Source: lecture 12, page 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 2,
+      "id": "q-132"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "When is the strategy Recreate better than RollingUpdate?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "When two versions may never run at the same time"
+        },
+        {
+          "id": "b",
+          "label": "When you have more than 10 replicas"
+        },
+        {
+          "id": "c",
+          "label": "When users may not notice any downtime at all"
+        },
+        {
+          "id": "d",
+          "label": "When the image is private"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Recreate stops all old Pods first, so there is downtime. That fits a database with one writer, or a data format the old version cannot read. Source: lecture 12, page 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 3,
+      "id": "q-133"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What do the slides call the most important part of DevOps?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The number of tools"
+        },
+        {
+          "id": "b",
+          "label": "A separate operations team that does all the deployments"
+        },
+        {
+          "id": "c",
+          "label": "Kubernetes"
+        },
+        {
+          "id": "d",
+          "label": "Culture: working together and sharing responsibility"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Tools support the culture, not the other way around. DevOps breaks the wall between the people who build and the people who run the app. Source: lecture 1, pages 11 to 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4025760"
+      ],
+      "level": 1,
+      "id": "q-134"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Say it aloud: you bring out a bad version. Users see errors. What do you do in the first minutes, and what do you do after that?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "First I stop the damage: kubectl rollout undo on the Deployment, and I wait with kubectl rollout status. I check the errors: do they go down? Undo changes only the cluster, so I also revert the change in Git. If I forget that, the next deploy brings the bad version back. Then I look for the cause in the logs of the bad version. Last I add a test or an alert, so that I see it earlier next time.",
+      "explanation": "The point to remember is 'cluster and Git'. Source: lecture 12, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090141"
+      ],
+      "level": 3,
+      "id": "q-135"
     }
   ],
   "notes": []

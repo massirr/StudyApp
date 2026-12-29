@@ -1115,6 +1115,1996 @@
       ],
       "level": 2,
       "id": "q-28"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What does the course call the cornerstone of CSR?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Profit"
+        },
+        {
+          "id": "b",
+          "label": "Professional integrity"
+        },
+        {
+          "id": "c",
+          "label": "A good marketing plan"
+        },
+        {
+          "id": "d",
+          "label": "The law"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A company can only be responsible if the people in it are. A promise of the company is worth something only when each employee keeps it. Source: session 1 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 1,
+      "id": "q-29"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is integrity?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Doing what is morally right, also when nobody checks"
+        },
+        {
+          "id": "b",
+          "label": "Knowing all the laws"
+        },
+        {
+          "id": "c",
+          "label": "Never making a mistake"
+        },
+        {
+          "id": "d",
+          "label": "Always following the orders of your manager"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Example: you find a mistake in an invoice in your own favour, and you tell the customer before they notice. Integrity gives trust, and business needs trust. Source: session 1 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 1,
+      "id": "q-30"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A lawyer finds the crime of a client terrible, but still defends the client. What does this show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The law forbids lawyers to have a moral opinion"
+        },
+        {
+          "id": "b",
+          "label": "Morals and professional ethics can point in different directions"
+        },
+        {
+          "id": "c",
+          "label": "Ethics and morals are the same word"
+        },
+        {
+          "id": "d",
+          "label": "The lawyer has no morals"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The personal judgement is morals. The duty to defend everybody comes from the profession, so that is ethics. Source: session 1, slides 7 to 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What can an ethical professional do, according to the course? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Recognise the moral side of a situation"
+        },
+        {
+          "id": "b",
+          "label": "Weigh information and justify a decision"
+        },
+        {
+          "id": "c",
+          "label": "Avoid every conflict"
+        },
+        {
+          "id": "d",
+          "label": "Carry out the decision"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "There are four abilities: recognise, weigh, justify and carry out. Avoiding a conflict often means that you do not act at all. Source: session 1 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is the difference between shareholder theory and stakeholder theory?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Shareholder theory is for small companies only"
+        },
+        {
+          "id": "b",
+          "label": "Shareholder theory looks at the customers, stakeholder theory at the owners of the company"
+        },
+        {
+          "id": "c",
+          "label": "Stakeholder theory looks only at employees"
+        },
+        {
+          "id": "d",
+          "label": "Shareholder theory looks at the owners, stakeholder theory at everybody with a stake"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Stakeholders are customers, employees, suppliers, communities and investors. The moral argument: you must count the wellbeing of everybody who is affected. Source: session 1, slides 29 and 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Why is 'Is Shell a bad company?' a poor moral question in this course?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Companies can never be judged, only the state can"
+        },
+        {
+          "id": "b",
+          "label": "Only a judge may answer it"
+        },
+        {
+          "id": "c",
+          "label": "A moral judgment is about one clearly defined action"
+        },
+        {
+          "id": "d",
+          "label": "Shell is not in Belgium"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Better: was it right to pay out this profit in this year? A judgment is also provisional: new information can change it. Source: session 1 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What did Yvon Chouinard, the founder of Patagonia, do in 2022?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "He sold the company to Shell"
+        },
+        {
+          "id": "b",
+          "label": "He put the company on the stock market to earn money for his family"
+        },
+        {
+          "id": "c",
+          "label": "He gave the company away, so that its profits protect nature"
+        },
+        {
+          "id": "d",
+          "label": "He closed all the shops"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "He called it 'going purpose' instead of 'going public'. In the slides, Patagonia stands next to Shell as the opposite example. Source: session 1 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 2,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Somebody scores 45 out of 50 on the Cynicism Quotient. What does that mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are very cynical about ethics in business"
+        },
+        {
+          "id": "b",
+          "label": "They trust most companies"
+        },
+        {
+          "id": "c",
+          "label": "They are very ethical and trust other people"
+        },
+        {
+          "id": "d",
+          "label": "They passed an exam on ethics"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The test has ten statements with 1 to 5 points. An example is: 'Financial gain is all that counts in business'. A higher score is more cynical. Source: the cynicism test on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910747"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Open question: Lisa is on maternity leave, and her job is being advertised. You know it, she does not. Is this a moral dilemma? Do you tell her?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "It is a dilemma, because real values conflict. Lisa has a right to honest information about her own job. I also owe loyalty to my company and must keep things confidential. Both can be defended, and the result matters for Lisa. First I check the facts: is it really her job? Then I talk to my manager and ask that the company tells her soon. If the company refuses, her right to know weighs more for me than keeping the peace.",
+      "explanation": "A good answer names the values that conflict, checks the facts first, and ends with a clear decision and a reason. Another decision can be fine too, if you justify it. Source: session 1, slide 33.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025852"
+      ],
+      "level": 3,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which question fits consequentialism?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Who depends on me, and what do they need?"
+        },
+        {
+          "id": "b",
+          "label": "Which option gives the most wellbeing for the most people?"
+        },
+        {
+          "id": "c",
+          "label": "What would a good person do?"
+        },
+        {
+          "id": "d",
+          "label": "Which duty must I respect, whatever the result is?"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Consequentialism looks at the result. The other questions belong to deontology, virtue ethics and the ethics of care. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 1,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which theory asks: 'Would I want to be treated like this?'",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Virtue ethics"
+        },
+        {
+          "id": "b",
+          "label": "Deontology"
+        },
+        {
+          "id": "c",
+          "label": "The golden rule"
+        },
+        {
+          "id": "d",
+          "label": "Utilitarianism"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You find the golden rule in all world religions. The slides call it common sense ethics. Its weak point: it is subjective, because other people may want something else. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 1,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In the trolley case, many people pull the switch, but would not push a man off the bridge. Both save five and kill one. Which idea explains the difference?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pushing feels like using a person as a tool"
+        },
+        {
+          "id": "b",
+          "label": "The bridge case is against the traffic rules"
+        },
+        {
+          "id": "c",
+          "label": "The switch kills nobody"
+        },
+        {
+          "id": "d",
+          "label": "Pushing saves fewer people"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "By counting results, the two cases are the same: five against one. A deontologist says that you may never use a person only as a means. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A killer asks you where your friend is hiding. What does Kant say?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lie, because it saves a life"
+        },
+        {
+          "id": "b",
+          "label": "Ask how many people are in danger first"
+        },
+        {
+          "id": "c",
+          "label": "Lie, because your friend would want it"
+        },
+        {
+          "id": "d",
+          "label": "Do not lie, because lying is wrong in itself"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "For Kant a rule is universal, and the result does not change it. This example also shows the weak side of deontology: it leaves little room for context. Source: session 2, slides 33 to 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does Kant mean by an autonomous person?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Somebody who follows the group"
+        },
+        {
+          "id": "b",
+          "label": "Somebody who follows the law of their own reason"
+        },
+        {
+          "id": "c",
+          "label": "Somebody who does what they feel like, without any rule"
+        },
+        {
+          "id": "d",
+          "label": "Somebody who works alone"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The opposite is heteronomous: led by emotions, wishes and desires. So for Kant, freedom is not 'doing what you want'. Source: session 2, slides 33 to 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is eudaimonia?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The duty never to lie"
+        },
+        {
+          "id": "b",
+          "label": "Happiness through comfort and pleasure"
+        },
+        {
+          "id": "c",
+          "label": "The greatest good for the greatest number"
+        },
+        {
+          "id": "d",
+          "label": "Happiness through meaning and growth"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Pleasure and comfort is hedonia. Aristotle finds that far too little. Eudaimonia is developing your best qualities. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Nozick asks: would you plug into a machine that gives perfect but unreal happiness? What does it show if you refuse?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You care about more than pleasure"
+        },
+        {
+          "id": "b",
+          "label": "You do not understand happiness"
+        },
+        {
+          "id": "c",
+          "label": "You are a utilitarian"
+        },
+        {
+          "id": "d",
+          "label": "You are afraid of machines"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "If pleasure were everything, everybody would plug in. The slides compare it with the red and the blue pill in The Matrix. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is a weak point of utilitarianism?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It forbids every compromise and ignores the results"
+        },
+        {
+          "id": "b",
+          "label": "It ignores the results"
+        },
+        {
+          "id": "c",
+          "label": "People can become a tool to reach a good result"
+        },
+        {
+          "id": "d",
+          "label": "It only looks at your own family"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It is also hard to measure and predict everything. The Ford Pinto case shows the danger: a life got a price. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Where do you find deontology in today's world?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "In opinion polls and elections"
+        },
+        {
+          "id": "b",
+          "label": "In human rights and professional codes"
+        },
+        {
+          "id": "c",
+          "label": "In the stock market"
+        },
+        {
+          "id": "d",
+          "label": "In advertising"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The rights of others become your duties. Everybody has a right to privacy, so an IT administrator has a duty not to read private mail. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 2,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Who wrote 'In a Different Voice', and which theory belongs to it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Immanuel Kant, deontology"
+        },
+        {
+          "id": "b",
+          "label": "Aristotle, virtue ethics"
+        },
+        {
+          "id": "c",
+          "label": "Carol Gilligan, ethics of care"
+        },
+        {
+          "id": "d",
+          "label": "Jeremy Bentham, utilitarianism"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "In the ethics of care, morality is about relationships and what people need, not only about abstract rules. Source: session 2, slides 48 to 52.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 1,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Open question: a company wants to read the work e-mail of all staff to find a data leak. Give one typical argument from three ethical theories, and then your own conclusion.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Consequentialism: count the gains and the losses. Finding the leak protects many customers, but all staff lose privacy and trust. Deontology: people have a right to privacy, so reading everything is wrong, even if it works. Virtue ethics: an honest and moderate manager looks for the least hard way and is open about it. My conclusion: do not read all mail. Check only the logs of the systems that leaked, and tell the staff.",
+      "explanation": "For each theory, name its key question and then apply it to the case. Finish with your own choice. The case is invented for practice. Source: session 2 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025877"
+      ],
+      "level": 3,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is the 'claim' in Toulmin's model?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "How sure you are about your proof"
+        },
+        {
+          "id": "b",
+          "label": "What you want the other person to accept"
+        },
+        {
+          "id": "c",
+          "label": "The exception"
+        },
+        {
+          "id": "d",
+          "label": "The proof"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Grounds are the proof, the qualifier says how sure you are, and the rebuttal is the exception with your answer to it. Source: session 3 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 1,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which word is a qualifier: 'In most cities, free buses usually reduce traffic, because more people take the bus'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "'free buses'"
+        },
+        {
+          "id": "b",
+          "label": "'free buses' and 'reduce traffic'"
+        },
+        {
+          "id": "c",
+          "label": "'usually' and 'in most cities'"
+        },
+        {
+          "id": "d",
+          "label": "'because'"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A qualifier shows how sure you are. Without it you make an absolute claim, and one counterexample breaks it. Source: session 3 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You argue for free public transport. Then you say: 'It costs tax money, but fewer traffic jams save money too.' Which part of the model is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The rebuttal"
+        },
+        {
+          "id": "b",
+          "label": "The claim"
+        },
+        {
+          "id": "c",
+          "label": "The warrant"
+        },
+        {
+          "id": "d",
+          "label": "The backing"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You name the strongest objection and answer it. That makes your argument stronger, because you show that you thought about the other side. Source: session 3 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "'My doctor says this is safe.' On what does this argument rest?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pathos: fear and other feelings"
+        },
+        {
+          "id": "b",
+          "label": "Logos: logic"
+        },
+        {
+          "id": "c",
+          "label": "A qualifier"
+        },
+        {
+          "id": "d",
+          "label": "Ethos: authority and trust"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Ethos uses authority or shared values, logos uses logic, and pathos uses feelings and experience. Source: session 3 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Label this argument in the 7-step procedure: 'A recall costs a lot of money.'",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "F, a fact that is no argument"
+        },
+        {
+          "id": "b",
+          "label": "R, a right or principle"
+        },
+        {
+          "id": "c",
+          "label": "C, a consequence"
+        },
+        {
+          "id": "d",
+          "label": "E, an excuse"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It talks about what will happen. A right does not mention the future, for example 'customers have a right to know what they drink'. Source: session 3, slides 37 to 39.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "In the 7-step procedure there is a strong right (R) on one side and only consequences (C) on the other. What wins?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The right, because rights weigh more than interests or wishes"
+        },
+        {
+          "id": "b",
+          "label": "The consequence, because money can be counted"
+        },
+        {
+          "id": "c",
+          "label": "The first judgment you had"
+        },
+        {
+          "id": "d",
+          "label": "The side with the most arguments, because each argument counts the same"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "If there is no R at all, you choose the greatest good for the greatest number. After your conclusion you add damage control. Source: session 3, slides 37 to 39; the 7 steps on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853",
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910748"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is the last step of the 7-step procedure?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Tell the newspapers"
+        },
+        {
+          "id": "b",
+          "label": "Ask who decides"
+        },
+        {
+          "id": "c",
+          "label": "Count the costs and the benefits of each option"
+        },
+        {
+          "id": "d",
+          "label": "Ask yourself how you feel about the decision"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "If the decision feels wrong, look at your arguments again. 'Who decides?' is step 3. Source: the 7 steps on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910748"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Spring water case: a chemical is in 120,000 bottles, and your campaign says the water is pure. The chance of harm is very small. What does the example on Canvas decide?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Say nothing, because the chance is small"
+        },
+        {
+          "id": "b",
+          "label": "Go public, recall the bottles and explain what happened"
+        },
+        {
+          "id": "c",
+          "label": "Change the campaign, and sell the bottles that are left at a lower price"
+        },
+        {
+          "id": "d",
+          "label": "Fire the worker and tell nobody"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Customers have a right to know what they buy. That is an R, and it weighs more than the cost of the recall, a C. As damage control, do not name the worker. Source: the 7-step example on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910748"
+      ],
+      "level": 3,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What did Ford know about the Pinto before it sold the car?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The fuel tank broke in rear crashes, and better protection existed"
+        },
+        {
+          "id": "b",
+          "label": "The brakes did not work"
+        },
+        {
+          "id": "c",
+          "label": "Nothing, because the first crash tests were done after the sale"
+        },
+        {
+          "id": "d",
+          "label": "The car was too expensive to repair"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In 40 tests, 37 tanks broke. A repair of 11 dollars per car was not done. This is why the case is about a choice, not about an accident. Source: session 3 slides, Ford Pinto case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 2,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Open question: build a complete Toulmin argument for the claim 'Companies should publish the pay gap between men and women'.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Claim: companies should publish the pay gap. Grounds: studies show that women often earn less for the same work, and staff cannot see it. Warrant: when a problem is visible, the company feels pressure to solve it. Backing: experience in countries with such a rule can support that link. Qualifier: at least for large companies. Rebuttal: publishing can hurt privacy, but average numbers per group show no single person.",
+      "explanation": "Check that your warrant is a link between proof and claim, and not a second proof. That is the part most people miss. Say which study you would look for if you have no number. Source: session 3 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025853"
+      ],
+      "level": 3,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The code of conduct only says 'Be ethical'. Which of Kaptein's factors is weak?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Transparency"
+        },
+        {
+          "id": "b",
+          "label": "Enforcement"
+        },
+        {
+          "id": "c",
+          "label": "Achievability"
+        },
+        {
+          "id": "d",
+          "label": "Clarity"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "People must know what is allowed and what is not. A clear rule is: gifts above 50 euros are reported to your manager. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The manager books private dinners as company costs. Which of Kaptein's factors fails?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clarity"
+        },
+        {
+          "id": "b",
+          "label": "Role-modelling"
+        },
+        {
+          "id": "c",
+          "label": "Achievability"
+        },
+        {
+          "id": "d",
+          "label": "Commitment"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Staff copy what leaders do, not what the poster on the wall says. This is close to 'tone at the top'. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Staff hear: 'Don't bring me problems.' Which of Kaptein's factors fails?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Openness"
+        },
+        {
+          "id": "b",
+          "label": "Enforcement"
+        },
+        {
+          "id": "c",
+          "label": "Clarity"
+        },
+        {
+          "id": "d",
+          "label": "Role-modelling"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Openness means that you can talk about grey areas and mistakes. Without it, small problems grow in silence. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The best seller breaks the rules, and nothing happens because the sales are so good. Which factor fails?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Clarity"
+        },
+        {
+          "id": "b",
+          "label": "Commitment"
+        },
+        {
+          "id": "c",
+          "label": "Achievability"
+        },
+        {
+          "id": "d",
+          "label": "Enforcement"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Good behaviour should be rewarded and bad behaviour punished, for everybody. Now all staff learn that results count more than rules. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the main idea of Kaptein's integrity management?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Integrity is private, so the company stays out of it"
+        },
+        {
+          "id": "b",
+          "label": "One training a year is enough"
+        },
+        {
+          "id": "c",
+          "label": "Good people can do wrong in a bad system, so you manage the system"
+        },
+        {
+          "id": "d",
+          "label": "Bad people cause all the problems, so you must find and fire them"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "After a fraud, ask which target, rule or silence made it easy. Do not stop when one person has left. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-63"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "People judge a leader on two things. Which two, and which should come first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Warmth and competence, warmth first"
+        },
+        {
+          "id": "b",
+          "label": "Speed and strength, strength first"
+        },
+        {
+          "id": "c",
+          "label": "Money and power, money first"
+        },
+        {
+          "id": "d",
+          "label": "Age and experience, age first"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Warmth answers: can I trust you? Competence answers: can I respect you? Strength without warmth can cause fear. The slides say: connect, then lead. Source: session 4 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 2,
+      "id": "q-64"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What does the seventh generation principle ask?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask seven people before you decide"
+        },
+        {
+          "id": "b",
+          "label": "Plan seven years ahead"
+        },
+        {
+          "id": "c",
+          "label": "Keep a company in the family for seven generations"
+        },
+        {
+          "id": "d",
+          "label": "Think about the effect on the next seven generations"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Example: do not store waste cheaply today if people must clean it up in 150 years. Source: session 4 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 1,
+      "id": "q-65"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In UN New York, diplomats did not have to pay parking fines. Those from countries with much corruption had many more fines. Which idea does this story support?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fines always work"
+        },
+        {
+          "id": "b",
+          "label": "Nobody follows rules in New York"
+        },
+        {
+          "id": "c",
+          "label": "The person and the culture matter, not only the rule"
+        },
+        {
+          "id": "d",
+          "label": "Only the fine matters: without a fine, everybody does the same"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Kaptein speaks of the apple (person), the barrel (situation) and the orchard (whole system). All diplomats had the same situation, but they behaved differently. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 2,
+      "id": "q-66"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Teachers hear that some pupils have great potential. The pupils were chosen at random, but they improve more. What is this effect?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The broken window theory"
+        },
+        {
+          "id": "b",
+          "label": "The Pygmalion effect"
+        },
+        {
+          "id": "c",
+          "label": "The Golem effect"
+        },
+        {
+          "id": "d",
+          "label": "The bystander effect"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "High expectations lift people. The Golem effect is the opposite: low expectations pull people down. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 2,
+      "id": "q-67"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Ten people see that a colleague is bullied. Nobody says anything. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The bystander effect"
+        },
+        {
+          "id": "b",
+          "label": "Cognitive dissonance"
+        },
+        {
+          "id": "c",
+          "label": "The Pygmalion effect"
+        },
+        {
+          "id": "d",
+          "label": "Tunnel vision"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The more people see a problem, the smaller the chance that somebody acts. Everybody waits for another person. In the study, 85% helped when alone, and 31% in a group of five. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 2,
+      "id": "q-68"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "'Everybody copies software, so it is fine that I do it.' Which idea explains this sentence?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Golem effect: nobody expects much"
+        },
+        {
+          "id": "b",
+          "label": "The broken window theory: the window must be repaired"
+        },
+        {
+          "id": "c",
+          "label": "Cognitive dissonance: an excuse takes away the bad feeling"
+        },
+        {
+          "id": "d",
+          "label": "Obedience: a boss gave the order"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You feel tension when belief and behaviour do not match. You can change the behaviour, but an excuse is easier. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 2,
+      "id": "q-69"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What did Milgram's experiment show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "People do harmful things only when they get a reward for it"
+        },
+        {
+          "id": "b",
+          "label": "Only bad people hurt others"
+        },
+        {
+          "id": "c",
+          "label": "People never follow orders"
+        },
+        {
+          "id": "d",
+          "label": "Many people do harmful things when an authority tells them to"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "People thought that they gave real electric shocks, and went on because the researcher asked it. In a company: 'my manager told me' is not enough. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 2,
+      "id": "q-70"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Heinz steals a medicine to save his wife. Three people judge him. Who reasons at Kohlberg's highest level?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "'His neighbours will think he is a thief'"
+        },
+        {
+          "id": "b",
+          "label": "'A life is worth more than property'"
+        },
+        {
+          "id": "c",
+          "label": "'The law forbids stealing'"
+        },
+        {
+          "id": "d",
+          "label": "'He will go to jail'"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Not the choice shows the level, but the reason. Level one: reward and punishment. Level two: what the law or others expect. Level three: principles you chose yourself. Source: extra reading, Why good people sometimes do bad things.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910742"
+      ],
+      "level": 3,
+      "id": "q-71"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Open question: a bank pays a high bonus for each new account. Staff open accounts that customers did not ask for. Use three of Kaptein's factors to explain what went wrong, and give one action for each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Achievability: the targets were too high to reach in an honest way, so lower them and measure satisfied customers. Enforcement: the bonus rewarded the wrong behaviour, so stop the bonus per account and act when rules are broken. Openness: staff did not dare to say that the target was impossible, so give them a safe place to report it. The bank must also tell the customers and close the accounts.",
+      "explanation": "Name the factor, link it to a fact in the case, and give an action. Firing one employee does not repair the system. The case is invented for practice. Source: session 4, slides 7 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4064254"
+      ],
+      "level": 3,
+      "id": "q-72"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Which three parts does service learning have at Thomas More?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Engage, reflect, learn"
+        },
+        {
+          "id": "b",
+          "label": "Pay, work, leave"
+        },
+        {
+          "id": "c",
+          "label": "Plan, sell, report"
+        },
+        {
+          "id": "d",
+          "label": "Read, write, present"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You work with an organisation, you think about what happened, and you learn from both. Without reflection it is only volunteering. Source: session 5 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 1,
+      "id": "q-73"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "You help run a campaign for safer cycling in your town. Which type of service learning is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Direct"
+        },
+        {
+          "id": "b",
+          "label": "Advocacy"
+        },
+        {
+          "id": "c",
+          "label": "Indirect"
+        },
+        {
+          "id": "d",
+          "label": "Research"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "With advocacy you use your voice for a cause. Direct is contact with the people you help. Research is investigating something to help society. Source: session 5, slide 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 2,
+      "id": "q-74"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What do head, heart and hands stand for?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Plan, budget, result"
+        },
+        {
+          "id": "b",
+          "label": "Past, present, future"
+        },
+        {
+          "id": "c",
+          "label": "Leaders, teams and customers, together"
+        },
+        {
+          "id": "d",
+          "label": "Knowledge, values and emotions, doing"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "You read about poverty (head), you meet a family (heart), and you repair their laptop (hands). Good service learning uses all three. Source: session 5 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 2,
+      "id": "q-75"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What does 'reciprocal' mean in service learning?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Both sides gain from it"
+        },
+        {
+          "id": "b",
+          "label": "The organisation checks the student"
+        },
+        {
+          "id": "c",
+          "label": "The student gets paid"
+        },
+        {
+          "id": "d",
+          "label": "You do it again next year"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The community gets useful help, and the student learns. If only one side gains, it is not service learning. Source: session 5, slides 3 and 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 2,
+      "id": "q-76"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What is civic virtue?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Obeying every rule, because you are afraid of a fine"
+        },
+        {
+          "id": "b",
+          "label": "Paying as little tax as possible"
+        },
+        {
+          "id": "c",
+          "label": "Caring about the common good, even when it costs you something"
+        },
+        {
+          "id": "d",
+          "label": "Being polite to customers"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Examples are voting, volunteering and organising a book group. Source: session 5 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861"
+      ],
+      "level": 1,
+      "id": "q-77"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Open question: describe your own volunteer work with head, heart and hands. What did you learn about yourself, your profession and society?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Your own story counts here. A good shape: Hands: what I did, for whom, and how often. Head: what I learned about the target group or about my field. Heart: a moment that touched or surprised me. Myself: a strength or a limit I found. Profession: how I will use this in IT. Society: a problem that I now see better.",
+      "explanation": "Write down one real moment before the exam, so that your answer is not general. The intro slides say that volunteer work comes back in the exam. Never use the name of a person you helped. Source: session 5 slides; the service learning text on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025861",
+        "https://thomasmore.instructure.com/courses/52945/modules/items/3910761"
+      ],
+      "level": 3,
+      "id": "q-78"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is sustainable development?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Growing as fast as possible today, so that later generations have enough money to repair the damage"
+        },
+        {
+          "id": "b",
+          "label": "Using only solar energy"
+        },
+        {
+          "id": "c",
+          "label": "Meeting today's needs without making it impossible for later generations to meet theirs"
+        },
+        {
+          "id": "d",
+          "label": "Stopping all production"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It balances economy, society and environment. Example: cut trees only as fast as the forest grows back. Source: session 6 slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 1,
+      "id": "q-79"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which chain describes the linear economy?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Reduce, reuse, repair"
+        },
+        {
+          "id": "b",
+          "label": "People, planet, profit"
+        },
+        {
+          "id": "c",
+          "label": "Take, make, throw away"
+        },
+        {
+          "id": "d",
+          "label": "Plan, do, check"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Raw materials become a product, and the product becomes waste. In a circular economy the materials stay in use. Source: session 6, slides 9 to 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 1,
+      "id": "q-80"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the outer ring of the doughnut?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The economic growth"
+        },
+        {
+          "id": "b",
+          "label": "The national border"
+        },
+        {
+          "id": "c",
+          "label": "The social foundation"
+        },
+        {
+          "id": "d",
+          "label": "The ecological ceiling"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Outside it we damage the climate and nature. Inside the inner ring people fall short of basics such as food and care. The safe space lies between the two. Source: session 6, slides 16 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-81"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between the MDGs and the SDGs?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "There were 8 MDGs first, followed by 17 SDGs that count for all countries"
+        },
+        {
+          "id": "b",
+          "label": "There is no difference"
+        },
+        {
+          "id": "c",
+          "label": "The MDGs are for companies, the SDGs for people"
+        },
+        {
+          "id": "d",
+          "label": "There were 17 SDGs first, and they were replaced by 8 MDGs that count for poor countries"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Both come from the United Nations. Useful examples: SDG 4 quality education, SDG 12 responsible consumption and production, SDG 13 climate action. Source: session 6, slides 7 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-82"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A free coding club for children fits best with which goal?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "SDG 13, climate action"
+        },
+        {
+          "id": "b",
+          "label": "SDG 4, quality education"
+        },
+        {
+          "id": "c",
+          "label": "SDG 16, peace and justice"
+        },
+        {
+          "id": "d",
+          "label": "SDG 14, life below water"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "In the 5 Ps, goals 1 to 5 belong to People. If the club reaches children from poor families, you can also name SDG 10, less inequality. Source: session 6, slides 7 and 8.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-83"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What are two goals of the Amsterdam City Doughnut?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Leave the EU, and use only local money"
+        },
+        {
+          "id": "b",
+          "label": "No cars at all by 2025, and free houses"
+        },
+        {
+          "id": "c",
+          "label": "No cars in the city by 2025, and free houses for all citizens by 2030"
+        },
+        {
+          "id": "d",
+          "label": "Climate neutral by 2050, and 50% less new raw materials by 2030"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "According to the slides, Amsterdam was the first city to officially adopt the model. It also works on affordable housing and sharing. Source: session 6, slides 16 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 2,
+      "id": "q-84"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A company makes a phone with a battery you can replace, and takes the phone back at the end. Which model does it follow?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The shareholder model"
+        },
+        {
+          "id": "b",
+          "label": "The circular economy"
+        },
+        {
+          "id": "c",
+          "label": "The MDGs"
+        },
+        {
+          "id": "d",
+          "label": "The linear economy"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The phone is designed so that it lasts, and the materials come back. For the doughnut you would also ask about the people: safe work and fair pay. Source: session 6, slides 9 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 3,
+      "id": "q-85"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Open question: compare the linear, the circular and the doughnut economy with one product, for example a T-shirt.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Linear: cotton becomes a cheap shirt, you wear it five times, and it goes in the bin. Circular: the shirt is made to last, you repair it or sell it, and the fibres become new cloth. Doughnut: the shirt must also be made in a fair way, with a living wage and safe work, and without too much water or CO2. So circular is mostly about materials, and the doughnut is about people and planet together.",
+      "explanation": "Use one product for all three, because then the difference is clear. Name both rings of the doughnut. Source: session 6, slides 9 to 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025862"
+      ],
+      "level": 3,
+      "id": "q-86"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What do the letters ESG stand for?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Energy, Safety, Green"
+        },
+        {
+          "id": "b",
+          "label": "Economy, Society, Government"
+        },
+        {
+          "id": "c",
+          "label": "Ethics, Sustainability, Growth"
+        },
+        {
+          "id": "d",
+          "label": "Environmental, Social, Governance"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "E is energy and waste, S is wellbeing and human rights, G is honest accounts and a good board. Investors use ESG. Source: final session, slide 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 1,
+      "id": "q-87"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What is the CSRD?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A Belgian tax on waste"
+        },
+        {
+          "id": "b",
+          "label": "A certificate that good companies can buy to show it"
+        },
+        {
+          "id": "c",
+          "label": "An EU law that makes companies report on sustainability"
+        },
+        {
+          "id": "d",
+          "label": "A group of investors"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The ESRS are the standards that say what must be in the report. The EU Taxonomy says which activities count as green. Source: final session slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-88"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A pension fund does not invest in tobacco or weapons. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Socially responsible investing (SRI)"
+        },
+        {
+          "id": "b",
+          "label": "Service learning"
+        },
+        {
+          "id": "c",
+          "label": "Double materiality"
+        },
+        {
+          "id": "d",
+          "label": "Servant leadership"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The fund looks at values and sustainability too, not only at return. Source: final session slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-89"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which tool shows the social value made for each euro invested?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "GRI"
+        },
+        {
+          "id": "b",
+          "label": "ESRS"
+        },
+        {
+          "id": "c",
+          "label": "B Corp"
+        },
+        {
+          "id": "d",
+          "label": "SROI"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "GRI gives worldwide reporting standards. B Corp is a certificate for checked performance. Brussels Beer Project is a B Corp. Source: final session slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-90"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which are the three parts of Wood's model of Corporate Social Performance?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Input, output, waste"
+        },
+        {
+          "id": "b",
+          "label": "Principles, processes, outcomes"
+        },
+        {
+          "id": "c",
+          "label": "Claim, grounds, warrant"
+        },
+        {
+          "id": "d",
+          "label": "People, planet, profit"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Principles are why you do it, processes are how you handle it, and outcomes are what really changed. Source: final session, slide 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 3,
+      "id": "q-91"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A hiring algorithm learned from old data and prefers men. Which risk from the slides is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Loss of jobs"
+        },
+        {
+          "id": "b",
+          "label": "Greenwashing"
+        },
+        {
+          "id": "c",
+          "label": "Algorithmic bias"
+        },
+        {
+          "id": "d",
+          "label": "Double materiality"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The computer repeats the unfair choices of the past, and it looks neutral. The slides also name privacy, loss of jobs and no accountability as risks. Source: final session slides.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-92"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A bakery buys local flour and pays its staff well, but never uses the word CSR. What do the slides say about this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "CSR in small companies is often informal"
+        },
+        {
+          "id": "b",
+          "label": "It does not count as CSR"
+        },
+        {
+          "id": "c",
+          "label": "Small companies have no responsibility"
+        },
+        {
+          "id": "d",
+          "label": "It must get a certificate first"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The values of the owner and the local bond are strong points of small companies. The barriers are less money, less staff and rules made for large companies. Source: final session, slide 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 2,
+      "id": "q-93"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Open question: explain the difference between CSR, ESG and CSP. Use one company as an example.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "CSR is the responsibility that a company takes: the intention. ESG are the criteria that investors use to judge risk and sustainability. CSP is the result that you can measure and check. Example, a transport company: CSR is 'we want clean and safe transport'. ESG is the CO2, the accidents and the way the board works, in numbers for investors. CSP is '20% fewer accidents in two years, checked by an auditor'.",
+      "explanation": "Remember three words: intention, investors, result. The example is invented. Source: final session, slides 6 and 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/52945/modules/items/4025863"
+      ],
+      "level": 3,
+      "id": "q-94"
     }
   ],
   "notes": []

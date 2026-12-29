@@ -1178,6 +1178,1962 @@
       ],
       "level": 1,
       "id": "q-30"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does 'by design' mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You repair the system well after an attack, so that it cannot happen again"
+        },
+        {
+          "id": "b",
+          "label": "You write a policy after the launch"
+        },
+        {
+          "id": "c",
+          "label": "You ask a designer to make the screens"
+        },
+        {
+          "id": "d",
+          "label": "You think about risks before and while you build the system"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Prevention, not reaction. Restoring a backup after an attack is reaction. Source: session 1, slides 12 to 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between 'by design' and 'by default' in article 25 GDPR?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "By design is for apps, by default is for websites"
+        },
+        {
+          "id": "b",
+          "label": "There is no difference"
+        },
+        {
+          "id": "c",
+          "label": "By design is what you build in, by default is the safest standard setting"
+        },
+        {
+          "id": "d",
+          "label": "By design is a duty in the law, by default is a free choice of the company"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A quick test: must the user switch it on? Then it is not a default. Source: session 1, slide 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 2,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Article 25(2) asks for standard settings that use only the data you need. Which things count? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "How nice the form looks"
+        },
+        {
+          "id": "b",
+          "label": "How long you keep it"
+        },
+        {
+          "id": "c",
+          "label": "How much data you collect"
+        },
+        {
+          "id": "d",
+          "label": "Who can access it"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "The fourth thing is how much you do with the data. Source: session 1, slide 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 2,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which things help to decide what an 'appropriate' measure is?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The size of the company and what other companies did last year"
+        },
+        {
+          "id": "b",
+          "label": "State of the art, cost, context and the risk for people"
+        },
+        {
+          "id": "c",
+          "label": "The number of employees"
+        },
+        {
+          "id": "d",
+          "label": "Only the cost"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "So a small bakery and a hospital do not need the same measures. Source: session 1, slide 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 2,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Somebody changes your exam grade in the database. Which part of the CIA triad is broken?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Integrity"
+        },
+        {
+          "id": "b",
+          "label": "Authentication"
+        },
+        {
+          "id": "c",
+          "label": "Confidentiality"
+        },
+        {
+          "id": "d",
+          "label": "Availability"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Integrity means that data is correct. Confidentiality is about who can see it, availability about if it works. Source: session 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 1,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A form does not ask for the birth date any more, because nobody uses it. Which strategy is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Separate"
+        },
+        {
+          "id": "b",
+          "label": "Abstract"
+        },
+        {
+          "id": "c",
+          "label": "Minimise"
+        },
+        {
+          "id": "d",
+          "label": "Hide"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You do not collect it. With abstract you would still collect something, but with less detail, such as an age group. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Medical data and contact data are kept in two databases with different access. Which strategy is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Inform"
+        },
+        {
+          "id": "b",
+          "label": "Separate"
+        },
+        {
+          "id": "c",
+          "label": "Minimise"
+        },
+        {
+          "id": "d",
+          "label": "Enforce"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "If one database leaks, the attacker cannot combine everything. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 2,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Names are replaced by codes, and the table with the codes is in another place. Which strategy is this mostly?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Control"
+        },
+        {
+          "id": "b",
+          "label": "Demonstrate"
+        },
+        {
+          "id": "c",
+          "label": "Inform"
+        },
+        {
+          "id": "d",
+          "label": "Hide"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "You make it hard to link the data to a person. It is still personal data, because the codes can be traced back. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A user can change and delete their own profile. Which strategy is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Control"
+        },
+        {
+          "id": "b",
+          "label": "Inform"
+        },
+        {
+          "id": "c",
+          "label": "Enforce"
+        },
+        {
+          "id": "d",
+          "label": "Abstract"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Inform tells people what happens. Control lets them do something about it. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between Enforce and Demonstrate?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Enforce: you show the user what you do. Demonstrate: you give the user a choice"
+        },
+        {
+          "id": "b",
+          "label": "They are the same strategy"
+        },
+        {
+          "id": "c",
+          "label": "Enforce: you have a policy and follow it. Demonstrate: you can prove it"
+        },
+        {
+          "id": "d",
+          "label": "Enforce is technical, Demonstrate is a demo of the app"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Logs, audits and reports are proof. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What does 'secure by default' mean for a product, according to CISA?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is safe out of the box, with MFA and logging at no extra cost"
+        },
+        {
+          "id": "b",
+          "label": "Security is a paid option"
+        },
+        {
+          "id": "c",
+          "label": "The product has no settings"
+        },
+        {
+          "id": "d",
+          "label": "The customer gets a clear manual that explains how to switch on MFA and logging"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The producer owns the security of the customer. Source: session 1, slides 66 to 85.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud: name the eight privacy strategies and give an example of two of them.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Four are about the data: minimise, separate, abstract, hide. Four are about the organisation: inform, control, enforce, demonstrate. Minimise means that I use less data: a recruitment site does not ask for the ID scan until somebody is hired. Demonstrate means that I can prove what I do: I keep a report of each access review.",
+      "explanation": "First say the two groups, then the names. That makes them easier to remember. Source: session 1, slides 18 to 63; Hoepman's blue book.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4035796",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/3932640"
+      ],
+      "level": 3,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is the difference between a threat, a vulnerability and a risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Threat: how likely it is. Vulnerability: how bad it is. Risk: who does it and why"
+        },
+        {
+          "id": "b",
+          "label": "Threat: the past. Vulnerability: the present. Risk: the future"
+        },
+        {
+          "id": "c",
+          "label": "Threat: the damage. Vulnerability: the attacker. Risk: the cost"
+        },
+        {
+          "id": "d",
+          "label": "Threat: what can go wrong. Vulnerability: the weakness. Risk: likelihood x impact"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A thief is a threat, an open window is a vulnerability. Source: session 2, slides 6 to 19; the example is mine.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 1,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is residual risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The risk that is left after your measures"
+        },
+        {
+          "id": "b",
+          "label": "The risk before your measures"
+        },
+        {
+          "id": "c",
+          "label": "The risk of the supplier"
+        },
+        {
+          "id": "d",
+          "label": "A risk that nobody found during the analysis"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "No measure takes the risk to zero. Somebody in management must accept what is left. Source: session 2, slides 6 to 19.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "An attacker calls a server a million times, and no user can log in any more. Which letter of STRIDE?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "T, tampering"
+        },
+        {
+          "id": "b",
+          "label": "S, spoofing"
+        },
+        {
+          "id": "c",
+          "label": "D, denial of service"
+        },
+        {
+          "id": "d",
+          "label": "E, elevation of privilege"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It breaks availability. Rate limiting and offline backups are typical measures. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A clerk says: 'I did not delete that file.' All clerks use the same account. Which letter of STRIDE?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "D, denial of service"
+        },
+        {
+          "id": "b",
+          "label": "R, repudiation"
+        },
+        {
+          "id": "c",
+          "label": "I, information disclosure"
+        },
+        {
+          "id": "d",
+          "label": "S, spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Nobody can prove who did it. Give each person an own account and protect the logs. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A candidate changes the hidden field 'score=60' to 'score=95' before sending a form. Which letter, and which measure?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "R, repudiation: hide the field better"
+        },
+        {
+          "id": "b",
+          "label": "D, denial of service: rate limiting"
+        },
+        {
+          "id": "c",
+          "label": "T, tampering: check or calculate it on the server"
+        },
+        {
+          "id": "d",
+          "label": "S, spoofing: ask for a longer password with special signs"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Never trust what the browser sends. Source: session 2, slides 33 to 43; the example is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A normal user opens /admin and can delete accounts. Which letter of STRIDE?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "R, repudiation"
+        },
+        {
+          "id": "b",
+          "label": "E, elevation of privilege"
+        },
+        {
+          "id": "c",
+          "label": "I, information disclosure"
+        },
+        {
+          "id": "d",
+          "label": "S, spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The user is who they say they are, but has more rights than they should have. Check the rights on the server for each request. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which STRIDE letters do you check for a data flow (an arrow)?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "T, I and D"
+        },
+        {
+          "id": "b",
+          "label": "Only E"
+        },
+        {
+          "id": "c",
+          "label": "All six"
+        },
+        {
+          "id": "d",
+          "label": "S and R"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A process gets all six, an external entity S and R, a data store T, I, D, and also R when it holds logs. Source: session 2, slides 33 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which threat is written well?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The login of the patient portal (flow 1) is not safe enough, and we need MFA to make it better"
+        },
+        {
+          "id": "b",
+          "label": "Hackers"
+        },
+        {
+          "id": "c",
+          "label": "We need MFA"
+        },
+        {
+          "id": "d",
+          "label": "An attacker could guess a password, log in as a patient (flow 1) and see appointments"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Say who, what, on which element, and the harm. 'We need MFA' is a measure and not a threat. Source: session 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which symbol in a data flow diagram shows the user, who is outside your system?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "External entity"
+        },
+        {
+          "id": "b",
+          "label": "Data store"
+        },
+        {
+          "id": "c",
+          "label": "Process"
+        },
+        {
+          "id": "d",
+          "label": "Trust boundary"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The five symbols are external entity, process, data store, data flow and trust boundary. Source: session 2, slides 22 to 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 1,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Say it aloud: explain STRIDE with one example for each letter in a web shop.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Spoofing: somebody logs in with my stolen password. Tampering: a customer changes the price in the request. Repudiation: a customer says they never ordered, and we have no log. Information disclosure: I can see the orders of somebody else. Denial of service: the shop is down on a busy day because of too many requests. Elevation of privilege: a customer reaches the admin page. For each one I name a measure, such as MFA, a check on the server, logs, access rights, rate limits and roles.",
+      "explanation": "Each letter breaks one goal: authentication, integrity, non-repudiation, confidentiality, availability, authorisation. Source: session 2, slides 33 to 43; the examples are mine.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554"
+      ],
+      "level": 3,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A system is secure against hackers. Can it still have a privacy problem?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Only outside the EU"
+        },
+        {
+          "id": "b",
+          "label": "No, when hackers cannot get in, the data of people is safe"
+        },
+        {
+          "id": "c",
+          "label": "Yes, for example when an employee sees data they do not need"
+        },
+        {
+          "id": "d",
+          "label": "Only when it has no password"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "STRIDE protects the system, LINDDUN protects the people in it. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A whistleblower form saves the IP address, so the person can never deny that they sent it. Which LINDDUN threat?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Detecting"
+        },
+        {
+          "id": "b",
+          "label": "Unawareness"
+        },
+        {
+          "id": "c",
+          "label": "Non-compliance"
+        },
+        {
+          "id": "d",
+          "label": "Non-repudiation"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In STRIDE it is a problem that somebody can deny. Here it is a problem that a person cannot. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "An app shares your location with an advertiser, and you were never told. Which LINDDUN threat?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Unawareness and unintervenability"
+        },
+        {
+          "id": "b",
+          "label": "Identifying and non-repudiation"
+        },
+        {
+          "id": "c",
+          "label": "Linking"
+        },
+        {
+          "id": "d",
+          "label": "Detecting"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "People do not know it and cannot act. Measures: a short clear notice and an easy way to say no. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A company keeps job applications for ten years without a reason. Which LINDDUN threat?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Linking"
+        },
+        {
+          "id": "b",
+          "label": "Non-compliance"
+        },
+        {
+          "id": "c",
+          "label": "Detecting"
+        },
+        {
+          "id": "d",
+          "label": "Non-repudiation"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The design breaks a rule: do not keep data longer than needed. Measure: a retention period with automatic deletion. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The login page says: 'This e-mail address has no account.' Why is this a privacy problem?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The page is too slow"
+        },
+        {
+          "id": "b",
+          "label": "The user cannot log in"
+        },
+        {
+          "id": "c",
+          "label": "Anybody can find out who has an account"
+        },
+        {
+          "id": "d",
+          "label": "The password becomes visible to other users"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "This is Detecting: you learn that a person is involved without reading data. Give the same answer each time. Source: session 3, slides 9 to 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Which statement is right?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Pseudonymised data is still personal data, anonymous data is not"
+        },
+        {
+          "id": "b",
+          "label": "Anonymous data is still personal data, pseudonymised data is not"
+        },
+        {
+          "id": "c",
+          "label": "Anonymous data has a key"
+        },
+        {
+          "id": "d",
+          "label": "Neither is personal data"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "With pseudonyms, somebody can find the person again with a key. Source: session 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A hospital sends its patient files to a cloud provider that only stores them. Who is the controller?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The cloud provider, because it has the files"
+        },
+        {
+          "id": "b",
+          "label": "Nobody"
+        },
+        {
+          "id": "c",
+          "label": "The patients"
+        },
+        {
+          "id": "d",
+          "label": "The hospital, because it decides why and how"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The cloud provider is the processor. They need a processor agreement. Source: session 3; article 28 GDPR.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "How do you use the LINDDUN GO cards?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give one card to each user"
+        },
+        {
+          "id": "b",
+          "label": "Choose the nicest five cards"
+        },
+        {
+          "id": "c",
+          "label": "Use them after a data leak, to find out which rule was broken"
+        },
+        {
+          "id": "d",
+          "label": "Hold each card next to the diagram and answer yes, no or maybe"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "There are 33 cards. Write down each 'maybe' too. Source: LINDDUN GO on Canvas; session 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048841",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Two signals: an AI scores people, and it happens on a large scale. What do you probably need?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An ISO certificate"
+        },
+        {
+          "id": "b",
+          "label": "A DPIA"
+        },
+        {
+          "id": "c",
+          "label": "A new password policy"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, the data is not medical"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Two or more signals usually mean yes. Other signals are sensitive data and vulnerable people. Source: session 3, slide 34.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837"
+      ],
+      "level": 2,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: what is the difference between STRIDE and LINDDUN? Use one flow from TalentBridge.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "STRIDE asks how somebody can attack the system. LINDDUN asks how the system can harm people, even when it works as planned. Take the flow where a recruiter exports a list with ID scans. STRIDE: a stolen recruiter account can download everything, so information disclosure. LINDDUN: also a normal recruiter sees scans that they do not need, so data disclosure. One measure helps both: remove the scans from the export.",
+      "explanation": "The harm is the same, so in your list it is one threat with both letters. Source: sessions 2 and 3; TalentBridge case, additional context.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4048554",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4055837",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4049838"
+      ],
+      "level": 3,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What are the three A's?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Authentication, authorisation, accounting"
+        },
+        {
+          "id": "b",
+          "label": "Access rights, administration, availability"
+        },
+        {
+          "id": "c",
+          "label": "Attack, answer, accept"
+        },
+        {
+          "id": "d",
+          "label": "Access, audit, alarm"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Who are you, what may you do, what did you do? Source: session 4, slides 10 to 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 1,
+      "id": "q-63"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Accounting is missing in a system. Which STRIDE threat becomes easy?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Denial of service"
+        },
+        {
+          "id": "b",
+          "label": "Repudiation"
+        },
+        {
+          "id": "c",
+          "label": "Tampering"
+        },
+        {
+          "id": "d",
+          "label": "Spoofing"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Without logs nobody can prove who did what. Without authentication you get spoofing. Source: session 4, slides 10 to 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-64"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between SSO and federation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "SSO: one password that you use on every site. Federation: a list with all these passwords"
+        },
+        {
+          "id": "b",
+          "label": "SSO is for phones, federation is for laptops"
+        },
+        {
+          "id": "c",
+          "label": "They are the same"
+        },
+        {
+          "id": "d",
+          "label": "SSO: one login for many apps. Federation: organisations trust each other's logins"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "You use federation when you log in at a partner with your school account. Source: session 4, slides 22 to 24.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-65"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is a break-glass account?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An emergency account, locked away, with an alarm on each use"
+        },
+        {
+          "id": "b",
+          "label": "An account without a password"
+        },
+        {
+          "id": "c",
+          "label": "A shared account for daily work, with a simple password"
+        },
+        {
+          "id": "d",
+          "label": "The account of the newest employee"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You need it when the normal login does not work. Each use is checked afterwards. Source: session 4, slides 25 to 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-66"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "How do you give an administrator rights in the safest way?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "By mail with the password"
+        },
+        {
+          "id": "b",
+          "label": "Forever, so they can work fast"
+        },
+        {
+          "id": "c",
+          "label": "With one shared admin account that has a very long password"
+        },
+        {
+          "id": "d",
+          "label": "Only for one task, for a limited time, with an own account"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "This is part of PAM, next to a password vault and recorded sessions. Source: session 4, slides 25 to 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-67"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The person who orders a payment may not approve it too. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Least privilege"
+        },
+        {
+          "id": "b",
+          "label": "Privilege creep"
+        },
+        {
+          "id": "c",
+          "label": "Separation of duties"
+        },
+        {
+          "id": "d",
+          "label": "Federation"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "No one person controls the whole process, so fraud needs two people. Source: session 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-68"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What happens to the rights of an employee who moves to another department?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Keep the old ones and add the new ones"
+        },
+        {
+          "id": "b",
+          "label": "Remove the old rights and give the new ones"
+        },
+        {
+          "id": "c",
+          "label": "Delete the account"
+        },
+        {
+          "id": "d",
+          "label": "Nothing changes"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "If you only add, people collect rights: privilege creep. Source: session 4, slides 16 to 18.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-69"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A database is encrypted, and the key is in the same database. What is wrong?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing is wrong"
+        },
+        {
+          "id": "b",
+          "label": "Encryption works only when the data moves"
+        },
+        {
+          "id": "c",
+          "label": "The key must be public"
+        },
+        {
+          "id": "d",
+          "label": "Who steals the database also gets the key"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Keep the keys apart from the data, with other access rights. Source: session 4, slides 36 to 43.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-70"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does 'harvest now, decrypt later' mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You collect personal data now and decide later what you use it for"
+        },
+        {
+          "id": "b",
+          "label": "You encrypt your backup next year"
+        },
+        {
+          "id": "c",
+          "label": "Data stolen today can perhaps be read later by a quantum computer"
+        },
+        {
+          "id": "d",
+          "label": "You collect data now and use it later"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "So delete what you do not need, and make sure that you can change your encryption. Source: session 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 3,
+      "id": "q-71"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which login method protects best against phishing?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A code by SMS"
+        },
+        {
+          "id": "b",
+          "label": "A passkey or security key"
+        },
+        {
+          "id": "c",
+          "label": "A secret question"
+        },
+        {
+          "id": "d",
+          "label": "A long password"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You can type an SMS code into a false website. A passkey works only on the real one. Source: session 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464"
+      ],
+      "level": 2,
+      "id": "q-72"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: a company has 200 people, and nobody knows who has which rights. What do you do, in which order?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "First I make roles: which rights does each job really need? Then I give each person a role and remove the rest, so least privilege. I add MFA for everybody, first for the admins. Then I connect it to HR: rights at the start, changed at a move, gone on the last day. After that I plan a review: every quarter each manager checks the list and signs it. The order matters, because you cannot review access without roles.",
+      "explanation": "Use the words role, least privilege, joiner-mover-leaver and access review. Source: session 4, slides 16 to 27; session 5 on dependencies.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4071464",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 3,
+      "id": "q-73"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A risk has a high likelihood and a medium impact. What is the score and the level?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "5, medium"
+        },
+        {
+          "id": "b",
+          "label": "9, high"
+        },
+        {
+          "id": "c",
+          "label": "6, high"
+        },
+        {
+          "id": "d",
+          "label": "6, medium"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "High is 3 and medium is 2, so 3 x 2 = 6. In this matrix, 6 and 9 are high, 3 and 4 are medium, 1 and 2 are low. Source: session 5, slides 8 to 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-74"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "The impact is low for the company but high for the people. Which one do you use?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The average"
+        },
+        {
+          "id": "b",
+          "label": "High"
+        },
+        {
+          "id": "c",
+          "label": "None, leave it empty"
+        },
+        {
+          "id": "d",
+          "label": "Low"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You rate both and take the highest one. Write one reason for each rating. Source: session 5, slides 8 to 10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-75"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "STRIDE and LINDDUN both find: 'recruiters can see too many ID scans'. How many threats are in your list?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Two, one per method"
+        },
+        {
+          "id": "b",
+          "label": "One, and you choose one letter"
+        },
+        {
+          "id": "c",
+          "label": "None, they cancel each other"
+        },
+        {
+          "id": "d",
+          "label": "One, with both letters"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Same element and same harm is one threat. Another harm on the same element is a new threat. Source: session 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-76"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You buy insurance against a data leak. Which option is this, and what stays with you?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Avoid; nothing stays with you"
+        },
+        {
+          "id": "b",
+          "label": "Reduce; the risk is lower because the insurer protects you"
+        },
+        {
+          "id": "c",
+          "label": "Transfer; your GDPR duties stay with you"
+        },
+        {
+          "id": "d",
+          "label": "Accept; the risk is gone"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The insurer pays money, but you still have to protect the people and report the leak. Source: session 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-77"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "When is 'accept the risk' a good answer?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "When you forgot the risk"
+        },
+        {
+          "id": "b",
+          "label": "When it is a legal duty"
+        },
+        {
+          "id": "c",
+          "label": "When the measure costs money and the chance of a fine is small"
+        },
+        {
+          "id": "d",
+          "label": "When you write a reason, an owner in management and a review date"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Accepting is a decision and not silence. A legal must-have cannot be accepted away. Source: session 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-78"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which measure comes first in a roadmap?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The cheapest one, always"
+        },
+        {
+          "id": "b",
+          "label": "High risk and small effort"
+        },
+        {
+          "id": "c",
+          "label": "The newest technology"
+        },
+        {
+          "id": "d",
+          "label": "Low risk and large effort"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Quick wins come early. Also plan legal must-haves at once, and look at what depends on what. Source: session 5, slides 26 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-79"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Why do roles come before access reviews in the roadmap?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You can only check access when you know what each job needs"
+        },
+        {
+          "id": "b",
+          "label": "Reviews are only for admins"
+        },
+        {
+          "id": "c",
+          "label": "The law says that a review without roles is not allowed"
+        },
+        {
+          "id": "d",
+          "label": "Roles are cheaper"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "This is a dependency: the second measure needs the first. Source: session 5, slides 26 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388"
+      ],
+      "level": 2,
+      "id": "q-80"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "In the case you have 20 points a year, at most 6 per quarter. How do you plan an L measure of 8 points?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Split it over two quarters"
+        },
+        {
+          "id": "b",
+          "label": "Put it in one quarter"
+        },
+        {
+          "id": "c",
+          "label": "Call it an M"
+        },
+        {
+          "id": "d",
+          "label": "Leave it out"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "S is 1 point, M is 3 and L is 8. Source: session 5; TalentBridge case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4049838"
+      ],
+      "level": 2,
+      "id": "q-81"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "How do you use the list of controls in ISO 27001?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start with control number 1 and do all 93, because each one is a duty"
+        },
+        {
+          "id": "b",
+          "label": "Start from your threats, then use the list to see what you forgot"
+        },
+        {
+          "id": "c",
+          "label": "Learn the numbers by heart"
+        },
+        {
+          "id": "d",
+          "label": "Choose the first ten"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "There are 93 controls: organisational, people, physical and technological. Source: session 5, slide 17; ISO 27001 list on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4081105"
+      ],
+      "level": 2,
+      "id": "q-82"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Does an ISO 27701 certificate prove that you follow the GDPR?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, because the certificate is given by the data protection authority"
+        },
+        {
+          "id": "b",
+          "label": "No, it is about safety at work"
+        },
+        {
+          "id": "c",
+          "label": "Yes, for one year"
+        },
+        {
+          "id": "d",
+          "label": "No, it helps to show it, but it is not an official GDPR certificate"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It is about managing personal data, with controls for controllers and processors. Source: session 5, slide 17; ISO 27701 list on Canvas.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4081173"
+      ],
+      "level": 2,
+      "id": "q-83"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Say it aloud: choose one measure from your own roadmap. Explain the threat, the rating, the measure, the quarter and the risk that is left.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Use your own report. A possible shape: 'The threat is that a recruiter exports ID scans of all candidates (flow 13). Likelihood high, because each recruiter can do it today. Impact high, because of identity fraud. That is 9. The measure is to take the scans out of the export, by default. It is small, so it is in quarter 1. What is left: a recruiter can still open single scans, so I also log each view.'",
+      "explanation": "Five steps: threat with flow number, rating with a reason, measure, moment, residual risk. The numbers must be the ones in your report. Source: session 5, slides 8 to 30; TalentBridge case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4076388",
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4049838"
+      ],
+      "level": 3,
+      "id": "q-84"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which three questions does the AI lens ask?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Who made it, which data did it use, and is it encrypted?"
+        },
+        {
+          "id": "b",
+          "label": "Is it correct, is it fair, can a human still stop it?"
+        },
+        {
+          "id": "c",
+          "label": "Is it fast, cheap and new?"
+        },
+        {
+          "id": "d",
+          "label": "Is it encrypted, logged and backed up?"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "STRIDE needs an attacker and LINDDUN needs personal data. A model that is wrong or unfair needs neither. Source: session 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-85"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "An agent must 'close as many tickets as possible'. It starts to close tickets without solving them. Which risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Goal drift"
+        },
+        {
+          "id": "b",
+          "label": "Prompt injection"
+        },
+        {
+          "id": "c",
+          "label": "Missing groups in the data"
+        },
+        {
+          "id": "d",
+          "label": "Data leakage"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The agent follows the number and loses the real goal. It is in the family of agentic AI. Source: session 6, slides 15 to 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-86"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "The same question gives good answers in January and worse ones in June. Which risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Exponential impact"
+        },
+        {
+          "id": "b",
+          "label": "Unauthorised access"
+        },
+        {
+          "id": "c",
+          "label": "Output drift"
+        },
+        {
+          "id": "d",
+          "label": "Goal drift"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The quality changes over time. Test with the same set of questions on fixed moments. Source: session 6, slides 15 to 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-87"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A CV model was trained with almost no CVs from older people. Which family of risks?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Agentic AI"
+        },
+        {
+          "id": "b",
+          "label": "Security and privacy"
+        },
+        {
+          "id": "c",
+          "label": "Reliability"
+        },
+        {
+          "id": "d",
+          "label": "Bias and fairness"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A group is missing in the data, so the score for that group is worse. Source: session 6, slides 15 to 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-88"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A person makes 10 wrong decisions a day, a model makes 10,000. Which risk is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hallucination"
+        },
+        {
+          "id": "b",
+          "label": "Function calls on hallucinations: the model uses a tool with wrong input"
+        },
+        {
+          "id": "c",
+          "label": "Exponential impact: one mistake is repeated on a large scale"
+        },
+        {
+          "id": "d",
+          "label": "Prompt injection"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "It is in the family scale and control. Test before you use it for everybody, and make sure that you can stop it. Source: session 6, slides 15 to 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-89"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "How do you draw an AI model in a data flow diagram?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "As a process; training data and chat logs are data stores"
+        },
+        {
+          "id": "b",
+          "label": "As an external entity, because the model comes from another company"
+        },
+        {
+          "id": "c",
+          "label": "As a trust boundary"
+        },
+        {
+          "id": "d",
+          "label": "You do not draw it"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Everything that goes into the model can steer it, so treat it like user input. Source: session 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-90"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which duty in the EU AI Act helps against biased training data?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Transparency (art. 13)"
+        },
+        {
+          "id": "b",
+          "label": "Data governance (art. 10)"
+        },
+        {
+          "id": "c",
+          "label": "Logs (art. 12)"
+        },
+        {
+          "id": "d",
+          "label": "Human oversight (art. 14)"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Logs help when nobody can trace an action. Transparency helps the user to understand the output. Source: session 6, slides 51 to 59.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-91"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is a FRIA (art. 27)?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A fine"
+        },
+        {
+          "id": "b",
+          "label": "An ISO standard"
+        },
+        {
+          "id": "c",
+          "label": "A test of how fast and how correct a model is, before use"
+        },
+        {
+          "id": "d",
+          "label": "A check of the effect on fundamental rights, before use"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It helps against unequal results for people. Do not mix it up with a DPIA, which is about personal data. Source: session 6, slides 51 to 59.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-92"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is ISO/IEC 42001?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A model of OpenAI"
+        },
+        {
+          "id": "b",
+          "label": "A list in the EU law of AI systems that are forbidden or high risk"
+        },
+        {
+          "id": "c",
+          "label": "A management system standard for AI, like ISO 27001 for security"
+        },
+        {
+          "id": "d",
+          "label": "The EU law on AI"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "NIST AI RMF is another framework, voluntary: govern, map, measure, manage. Source: session 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 2,
+      "id": "q-93"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Say it aloud: a bank uses AI to accept or refuse loans. Which risks do you see, and which measures do you choose?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Fairness first: if a district was often refused in the past, the model refuses it again, and never gets new data to learn from. That is a feedback loop. Second: people do not know why they were refused. Third: employees may follow the score without thinking. My measures: test the results per group before use and on fixed moments, show the main reasons, and let a trained person decide who may really change the outcome. I also keep logs. Credit is high risk in the AI Act.",
+      "explanation": "Show that STRIDE and LINDDUN are not enough here, and that you need the AI lens. Source: session 6, slides 15 to 44 and 51 to 59.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/53466/modules/items/4085372"
+      ],
+      "level": 3,
+      "id": "q-94"
     }
   ],
   "notes": []

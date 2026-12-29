@@ -701,6 +701,1252 @@
       ],
       "level": 2,
       "id": "q-16"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which of these is a project?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Paying the salaries each month"
+        },
+        {
+          "id": "b",
+          "label": "Building a new school"
+        },
+        {
+          "id": "c",
+          "label": "Cleaning a school every day"
+        },
+        {
+          "id": "d",
+          "label": "Answering the phone"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A project has a start, an end and its own result. Daily work repeats. Source: KICK chapter 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638156"
+      ],
+      "level": 1,
+      "id": "q-17"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What are the four phases of a waterfall project, in order?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sprint, review, retrospective, planning"
+        },
+        {
+          "id": "b",
+          "label": "Forming, storming, norming, performing"
+        },
+        {
+          "id": "c",
+          "label": "Planning, concept, closure, implementation"
+        },
+        {
+          "id": "d",
+          "label": "Concept, planning, implementation, closure"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In concept you decide why and what. The charter is the result of that phase. Source: KICK chapter 5; Week 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638160",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-18"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The deadline comes two weeks earlier, and the budget stays the same. What happens in the triangle?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Nothing, if the team works well"
+        },
+        {
+          "id": "b",
+          "label": "The budget becomes smaller too, because you work fewer days"
+        },
+        {
+          "id": "c",
+          "label": "The scope must be smaller, or the quality drops"
+        },
+        {
+          "id": "d",
+          "label": "The scope grows"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Scope, time and resources belong together. If you change one, look at the other two. Source: KICK chapter 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638157"
+      ],
+      "level": 2,
+      "id": "q-19"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A client says: 'I don't know exactly what I want. Show me something and I will react.' Which approach fits?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Waterfall with a longer planning phase, so the client can think about it"
+        },
+        {
+          "id": "b",
+          "label": "Agile, because the client sees and corrects a result each sprint"
+        },
+        {
+          "id": "c",
+          "label": "Waterfall, because the plan is clear"
+        },
+        {
+          "id": "d",
+          "label": "No project approach is possible"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Waterfall fits when the result is clear and changes are expensive, such as a building. Source: KICK chapter 6; Week 2, pages 2 to 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638161",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-20"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the weak point of waterfall?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You see mistakes late, because you deliver at the end"
+        },
+        {
+          "id": "b",
+          "label": "The client must join each day"
+        },
+        {
+          "id": "c",
+          "label": "The scope is never clear, because the client changes it each week"
+        },
+        {
+          "id": "d",
+          "label": "There is no plan"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The weak point of agile is different: it is harder to promise the exact result. Source: KICK chapter 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638161"
+      ],
+      "level": 2,
+      "id": "q-21"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between agile and Scrum?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Agile is for software, Scrum is for buildings"
+        },
+        {
+          "id": "b",
+          "label": "Agile is a method with fixed roles, Scrum is a way of thinking"
+        },
+        {
+          "id": "c",
+          "label": "They are the same"
+        },
+        {
+          "id": "d",
+          "label": "Agile is a way of thinking, Scrum is one method inside it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Scrum has fixed roles, meetings and tools. Source: Week 9, pages 2 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-22"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud: compare waterfall and agile in one minute, with an example of each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "In waterfall the scope is fixed, and we estimate the time and the resources. We plan first and deliver once at the end. This fits a factory, because it is expensive to change a building halfway. In agile the time and the resources are fixed, and the scope can change. We deliver a small part after each sprint, and the client reacts. This fits a design, because a new version is cheap. You can also mix them.",
+      "explanation": "Use your own cases: VoltStream for waterfall and the Athens package for agile. Source: KICK chapter 6; Week 2, pages 2 to 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638161",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-23"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Who signs the project charter, and why does it matter?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The whole team, so nobody can leave"
+        },
+        {
+          "id": "b",
+          "label": "The Scrum Master, so the team knows when the first sprint can start"
+        },
+        {
+          "id": "c",
+          "label": "The customer, so the invoice can be sent"
+        },
+        {
+          "id": "d",
+          "label": "The sponsor, so the project manager may use people and money"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The charter officially starts the project. Source: Week 2, pages 8 to 14; charter guide.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638165"
+      ],
+      "level": 1,
+      "id": "q-24"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "'Be stronger in Asia.' 'Ship the first batch to Thailand by 17 December.' Which is the goal and which is the objective?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first is the objective, the second is the goal"
+        },
+        {
+          "id": "b",
+          "label": "Both are objectives"
+        },
+        {
+          "id": "c",
+          "label": "The first is the goal, the second is the objective"
+        },
+        {
+          "id": "d",
+          "label": "Both are goals"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A goal is broad. An objective is concrete, and you can check if you reached it. Source: Week 2, pages 10 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-25"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What comes first, the charter or the scope statement?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The scope statement, after the Gantt chart"
+        },
+        {
+          "id": "b",
+          "label": "The charter: short, may we start? Then the scope statement: detailed, what exactly?"
+        },
+        {
+          "id": "c",
+          "label": "They are the same document"
+        },
+        {
+          "id": "d",
+          "label": "The scope statement: detailed, what exactly? Then the charter: a short summary for the client"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The scope statement lists requirements, deliverables, milestones, costs and non-goals. Source: Week 2, pages 8 to 15; Writing a scope statement.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638174"
+      ],
+      "level": 2,
+      "id": "q-26"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is a non-goal in a scope statement?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Something that you will not do, written down clearly"
+        },
+        {
+          "id": "b",
+          "label": "A goal that failed"
+        },
+        {
+          "id": "c",
+          "label": "A risk"
+        },
+        {
+          "id": "d",
+          "label": "A goal with a low priority, for later in the project"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "It prevents a fight later: 'But I thought that was included!' Source: Writing a scope statement.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638174"
+      ],
+      "level": 2,
+      "id": "q-27"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A risk has a high probability and a high impact. What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Skip it, you cannot change it"
+        },
+        {
+          "id": "b",
+          "label": "Wait until it happens, and use the reserve budget then"
+        },
+        {
+          "id": "c",
+          "label": "Put it in the closing report"
+        },
+        {
+          "id": "d",
+          "label": "Handle it first, with a counter reaction in the plan"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Probability times impact gives the order. Low and low you may skip. Source: Week 2, page 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-28"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is a milestone?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The last phase"
+        },
+        {
+          "id": "b",
+          "label": "A meeting where the team plans the next phase"
+        },
+        {
+          "id": "c",
+          "label": "A checkpoint that takes no time itself"
+        },
+        {
+          "id": "d",
+          "label": "The longest task"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "'Licences granted' is an example. You use it to see if you are on time. Source: KICK chapter 3; Week 2, pages 16 to 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-29"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Task A takes 4 days, then B takes 6 days. At the same time as B, C takes 2 days. D starts after B and C and takes 3 days. How long is the project?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "13 days"
+        },
+        {
+          "id": "b",
+          "label": "9 days"
+        },
+        {
+          "id": "c",
+          "label": "15 days"
+        },
+        {
+          "id": "d",
+          "label": "11 days"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The critical path is A, B, D: 4 + 6 + 3 = 13. C has 4 days of float. Source: KICK chapter 3; Week 2, page 25; the tasks are invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-30"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You can start painting only when the wall is dry. Which link is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Finish-to-finish"
+        },
+        {
+          "id": "b",
+          "label": "Finish-to-start"
+        },
+        {
+          "id": "c",
+          "label": "Start-to-start"
+        },
+        {
+          "id": "d",
+          "label": "Start-to-finish"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The first task must end before the second can begin. This is the most common link. Source: Week 2, pages 26 and 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "The testers may start as soon as the developers start. Which link is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Start-to-finish"
+        },
+        {
+          "id": "b",
+          "label": "Start-to-start"
+        },
+        {
+          "id": "c",
+          "label": "Finish-to-start"
+        },
+        {
+          "id": "d",
+          "label": "Finish-to-finish"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They work next to each other, but the testers cannot be first. Source: Week 2, pages 26 and 27.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A task has 5 days of float and is 3 days late. What happens to the end date?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The project is 5 days late"
+        },
+        {
+          "id": "b",
+          "label": "The project is 3 days late"
+        },
+        {
+          "id": "c",
+          "label": "Nothing, it still has 2 days left"
+        },
+        {
+          "id": "d",
+          "label": "The task becomes a milestone"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Only tasks with float 0 move the end date at once. But if it is 6 days late, the project is 1 day late. Source: KICK chapter 3; Week 2, page 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 3,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Say it aloud: how do you go from an idea to a Gantt chart?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "First I make a WBS: I split the result into small work packages, so I know what must be done. Then I make a network diagram: which package depends on which one? With the durations I find the critical path, the longest chain, which gives the shortest possible time. Then I put the tasks on a calendar: that is the Gantt chart, with milestones to check if we are on time.",
+      "explanation": "WBS is what, network is order, Gantt is when. Source: KICK chapter 3; Week 2, pages 16 to 32.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 3,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In RACI, what is the difference between Consulted and Informed?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Consulted signs, Informed does the work"
+        },
+        {
+          "id": "b",
+          "label": "There is no difference"
+        },
+        {
+          "id": "c",
+          "label": "Consulted gives advice before (two directions), Informed only gets news (one direction)"
+        },
+        {
+          "id": "d",
+          "label": "Consulted gets news after the decision (one direction), Informed gives advice before (two directions)"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Too many people in C makes the project slow. Source: Week 2, pages 38 to 40.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The sponsor and the customers: in which circle around the project are they?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "None"
+        },
+        {
+          "id": "b",
+          "label": "Meso"
+        },
+        {
+          "id": "c",
+          "label": "Macro"
+        },
+        {
+          "id": "d",
+          "label": "Micro"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Micro is the project manager with the team. Macro is politics and economics. Source: Week 2, pages 33 to 48.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The team agrees on its own rules: how do we meet, how do we decide? Which phase is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Norming"
+        },
+        {
+          "id": "b",
+          "label": "Adjourning"
+        },
+        {
+          "id": "c",
+          "label": "Forming"
+        },
+        {
+          "id": "d",
+          "label": "Performing"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "It comes after the conflicts of storming and before performing, when the work goes well. Source: Week 2, pages 46 and 47.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 1,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why must KPIs in a project be few and relevant?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "More KPIs are always better"
+        },
+        {
+          "id": "b",
+          "label": "The law allows only three"
+        },
+        {
+          "id": "c",
+          "label": "KPIs are only useful at the closing of a project"
+        },
+        {
+          "id": "d",
+          "label": "Too many numbers hide what you must act on"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "For a small project a traffic light can be enough: green, yellow, red. Source: Week 3, pages 6 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Which four sides does the Project Balanced Scorecard have?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Forming, storming, norming, performing"
+        },
+        {
+          "id": "b",
+          "label": "Scope and quality, time, resources, risks and stakeholders"
+        },
+        {
+          "id": "c",
+          "label": "Financial, customer, internal process, learning and growth"
+        },
+        {
+          "id": "d",
+          "label": "Scope, time, resources, quality"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "So you do not look at money alone. Source: Week 3, pages 6 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A client calls: 'Can you quickly add one more page?' What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask for a written change request and check the impact first"
+        },
+        {
+          "id": "b",
+          "label": "Refuse all changes"
+        },
+        {
+          "id": "c",
+          "label": "Do it and tell nobody"
+        },
+        {
+          "id": "d",
+          "label": "Do it at once, because one page has no influence on the plan"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Look at time, budget and resources, and let somebody approve it. Many small yeses are scope creep. Source: Week 3, page 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In the Eisenhower matrix, where should most of your time go?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Not urgent, not important"
+        },
+        {
+          "id": "b",
+          "label": "Urgent and important"
+        },
+        {
+          "id": "c",
+          "label": "Urgent, not important"
+        },
+        {
+          "id": "d",
+          "label": "Important, not urgent"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "There you plan and prevent problems, so fewer things become urgent. Source: Week 3, pages 15 and 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You estimate a task with an optimistic, a most likely and a pessimistic number. Which method is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Parametric"
+        },
+        {
+          "id": "b",
+          "label": "Bottom-up estimate"
+        },
+        {
+          "id": "c",
+          "label": "Three-point estimate"
+        },
+        {
+          "id": "d",
+          "label": "Historical"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Parametric is a price per unit, bottom-up adds all the details, historical uses an old project. Source: Week 3, page 17.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the difference between a prototype and a proof of concept?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A prototype is always finished"
+        },
+        {
+          "id": "b",
+          "label": "A proof of concept really works, on a small scale"
+        },
+        {
+          "id": "c",
+          "label": "A prototype is sold to customers, a proof of concept is not"
+        },
+        {
+          "id": "d",
+          "label": "There is no difference"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "First you show how it could look, then you show that it works. After that you build. Source: Week 3, pages 22 and 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A chain opens a new cash system in all 80 shops on one day. What is the risk of this 'big bang'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "If something is wrong, all shops have the problem at once"
+        },
+        {
+          "id": "b",
+          "label": "It has no risk"
+        },
+        {
+          "id": "c",
+          "label": "The team learns too slowly"
+        },
+        {
+          "id": "d",
+          "label": "It takes much longer than a roll-out in phases, so it costs more"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In phases you learn from the first shops, but it takes longer. Know your point of no return. Source: Week 3, pages 22 and 23.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is a post mortem?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A list of people who left"
+        },
+        {
+          "id": "b",
+          "label": "One evaluation at the end: what went well, what do we do better?"
+        },
+        {
+          "id": "c",
+          "label": "A meeting each day"
+        },
+        {
+          "id": "d",
+          "label": "The handover to the client, with the warranty and the last invoice"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A retrospective in Scrum comes after each sprint, so the same team can still use it. Source: Week 3, pages 24 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: which steps do you take to close a project? What goes wrong without them?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "I hand over the result to the sponsor and we check if it is complete and good. We agree on warranty and aftercare. I close the plan, the budget and the contracts. We evaluate with a post mortem, and then the team stops. Without this, nobody knows if the project is finished, small jobs keep coming, and we make the same mistakes again.",
+      "explanation": "Name the difference with a Scrum retrospective if the teacher asks for more. Source: Week 3, pages 24 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4041873"
+      ],
+      "level": 2,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "How long may a stand-up last?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "15 minutes at most"
+        },
+        {
+          "id": "b",
+          "label": "Half a day"
+        },
+        {
+          "id": "c",
+          "label": "As long as needed"
+        },
+        {
+          "id": "d",
+          "label": "1 hour"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Everybody says what is going well and where they are stuck. Problems are solved after the meeting. Source: Week 9, pages 27 to 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 1,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Who decides which item is at the top of the product backlog?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The Scrum Master"
+        },
+        {
+          "id": "b",
+          "label": "The team votes each day"
+        },
+        {
+          "id": "c",
+          "label": "The Product Owner"
+        },
+        {
+          "id": "d",
+          "label": "The fastest developer"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The Product Owner speaks with the customer and ranks the wishes. The team decides how to do the work. Source: Week 9, pages 18 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between the product backlog and the sprint backlog?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All wishes, against what we chose for this sprint"
+        },
+        {
+          "id": "b",
+          "label": "Finished work, against new work"
+        },
+        {
+          "id": "c",
+          "label": "The work of the owner, against the work of the team"
+        },
+        {
+          "id": "d",
+          "label": "There is no difference"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The sprint board shows the sprint backlog: to do, busy, done. Source: Week 9, pages 23 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A task on the sprint board is too big to finish in one sprint. What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Give it to the Scrum Master"
+        },
+        {
+          "id": "b",
+          "label": "Split it into smaller tasks"
+        },
+        {
+          "id": "c",
+          "label": "Move it to done"
+        },
+        {
+          "id": "d",
+          "label": "Make the sprint longer"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The length of a sprint is fixed. Small tasks also show progress better. Source: Week 9, pages 23 to 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does the Agile Manifesto say about documentation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Never write documentation"
+        },
+        {
+          "id": "b",
+          "label": "Documentation comes first, because the next team must be able to read it"
+        },
+        {
+          "id": "c",
+          "label": "Only the customer writes it"
+        },
+        {
+          "id": "d",
+          "label": "Working software is worth more, but documentation still has value"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The same goes for plans: reacting to change is worth more, but agile does not mean 'no plan'. Source: Week 9, pages 2 to 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does the Scrum Master do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ranks the wishes of the customer"
+        },
+        {
+          "id": "b",
+          "label": "Gives orders to the team"
+        },
+        {
+          "id": "c",
+          "label": "Pays the team"
+        },
+        {
+          "id": "d",
+          "label": "Guards the process and removes obstacles"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The team organises itself. The Scrum Master helps and is not the boss. Source: Week 9, pages 18 to 22.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: walk me through one sprint from start to end.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "At the sprint planning, the Product Owner explains the priorities and the team chooses the work. During the sprint, we have short stand-ups of max 15 minutes and move the tasks on the board. At the end we show the result in the review, and the customer reacts. Then in the retrospective we look at how we worked together, and choose one thing to improve. After that the next sprint starts, with the same length.",
+      "explanation": "The review is about the product, the retrospective is about the process. Many students mix them up. Source: Week 9, pages 27 to 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Your VoltStream plan had a go/no-go moment early in the project. Why there?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The project is almost finished, so the sponsor can close it"
+        },
+        {
+          "id": "b",
+          "label": "The company can still stop before it spends the big money"
+        },
+        {
+          "id": "c",
+          "label": "The licences are ready then"
+        },
+        {
+          "id": "d",
+          "label": "The team needs a holiday"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A decision point is most useful just before a large cost. Source: Week 2, pages 16 to 32, on milestones; your own case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Your WBS was first split per team member, and later per phase. Why is the second one better?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It has fewer colours"
+        },
+        {
+          "id": "b",
+          "label": "The teacher wants seven parts"
+        },
+        {
+          "id": "c",
+          "label": "A WBS shows the time, and each phase has a start and an end date"
+        },
+        {
+          "id": "d",
+          "label": "A WBS shows the work; who does it belongs in the RACI"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "If a person leaves, the work stays the same. Source: Week 2, pages 16 to 40; your own case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "In the Athens project you used dot voting. What is a good reason?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The manager decides alone"
+        },
+        {
+          "id": "b",
+          "label": "It gives a new budget"
+        },
+        {
+          "id": "c",
+          "label": "The team chooses fast, and each person has the same say"
+        },
+        {
+          "id": "d",
+          "label": "It replaces the opinion of the client, so you do not have to ask"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The client still has the last word through the Product Owner. Source: Week 9, page 20; your own case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 2,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Say it aloud: which mistake did your team make in the Athens project, and what would you do now?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "We held one retrospective, at the very end. Scrum asks for one after each sprint. So we saw too late that we had too few stand-ups and a messy board. Next time I plan a short retrospective after sprint 1, and two online stand-ups of 10 minutes per week. Then we can still improve during the project.",
+      "explanation": "Check it with your own memory and say it in your own words. An honest mistake with a concrete improvement is a strong answer. Source: Week 9, pages 27 to 31; your own case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4075607"
+      ],
+      "level": 3,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Say it aloud: what is the critical path in your VoltStream plan, and what do you do when a task on it is late?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "It is the longest chain of tasks, from the charter to the closure. The licences are on it, because we cannot fit out the hall without them. There is no float, so three weeks late means a shipment three weeks late. If that happens, I tell the sponsor at once. Then I look at what can start earlier or run at the same time, or if extra people help. If not, we agree on a new date or a smaller scope.",
+      "explanation": "The last part uses the triangle: time, resources or scope must give. Source: KICK chapter 3; Week 2, page 25; your own case.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56030/modules/items/3638158",
+        "https://thomasmore.instructure.com/courses/56030/modules/items/4033421"
+      ],
+      "level": 3,
+      "id": "q-58"
     }
   ],
   "notes": [

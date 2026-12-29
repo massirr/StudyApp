@@ -1329,6 +1329,2007 @@
       ],
       "level": 2,
       "id": "q-34"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why do you put the test set away before you explore the data?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "So that nothing you learn from it can influence your choices"
+        },
+        {
+          "id": "b",
+          "label": "To save memory"
+        },
+        {
+          "id": "c",
+          "label": "Because the test set often has mistakes that you must repair"
+        },
+        {
+          "id": "d",
+          "label": "To make training slower"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The test set plays the role of new data. If you look at it first, the final score is too good. Say it out loud: what is the test set for? Source: lesson 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 1,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In K-means, what do you have to choose yourself?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The accuracy"
+        },
+        {
+          "id": "b",
+          "label": "The number of groups, k"
+        },
+        {
+          "id": "c",
+          "label": "The centre of each group at the end"
+        },
+        {
+          "id": "d",
+          "label": "The right answer for each row"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Each row goes to the nearest centre, then each centre moves to the average of its rows. This repeats until nothing moves. The recap slides name clustering; K-means is extra. Say it out loud: why is there no accuracy score? Source: recap lecture.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which models need scaled features?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All models"
+        },
+        {
+          "id": "b",
+          "label": "None, scaling is only for charts"
+        },
+        {
+          "id": "c",
+          "label": "Ridge, Lasso, PCA and K-means"
+        },
+        {
+          "id": "d",
+          "label": "Decision trees and random forests"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They use distances, variances or a penalty, so big numbers would win. A tree only asks 'is it smaller than 5?', so the unit does not matter. Say it out loud: why does a tree not need it? Source: lesson 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 2,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "One income is typed wrong: 1,000 instead of 10. Which scaling method suffers most?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Standardization"
+        },
+        {
+          "id": "b",
+          "label": "Neither"
+        },
+        {
+          "id": "c",
+          "label": "Both the same"
+        },
+        {
+          "id": "d",
+          "label": "Min-max scaling"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Min-max uses the maximum, so all normal values are pressed close to 0. The mean and standard deviation move less in a large dataset. Say it out loud: give both formulas. Source: lesson 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The box plot shows 969 districts above the upper limit for population. What do you do first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Replace them with 0"
+        },
+        {
+          "id": "b",
+          "label": "Delete them all"
+        },
+        {
+          "id": "c",
+          "label": "Find out why they are so high"
+        },
+        {
+          "id": "d",
+          "label": "Change the limit until they are gone"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "An outlier can be a mistake or a real, big district. Fix or remove mistakes, keep real values, and use a log for a long tail. Say it out loud: what is the 1.5 x IQR rule? Source: recap lecture.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Q1 is 10 and Q3 is 30. Above which value is a point an outlier in a box plot?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "60"
+        },
+        {
+          "id": "b",
+          "label": "30"
+        },
+        {
+          "id": "c",
+          "label": "45"
+        },
+        {
+          "id": "d",
+          "label": "50"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "IQR = 30 - 10 = 20. The upper limit is Q3 + 1.5 x IQR = 30 + 30 = 60. Say it out loud: what does the IQR measure? Source: recap lecture; the rule is general statistics.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why did the class use a stratified split on income?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "So train and test have exactly the same number of rows"
+        },
+        {
+          "id": "b",
+          "label": "So train and test have the same mix of income groups"
+        },
+        {
+          "id": "c",
+          "label": "To remove outliers"
+        },
+        {
+          "id": "d",
+          "label": "To make the test set larger"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A random split can be unlucky: group 2 was 31.88% of the data but 30.74% of the random test set. In classification you stratify on the target. Say it out loud: when would you stratify on the class? Source: lesson 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Training RMSE is 20,000 and cross-validation RMSE is 70,000. What do you try first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Remove the test set"
+        },
+        {
+          "id": "b",
+          "label": "A stronger model"
+        },
+        {
+          "id": "c",
+          "label": "Use fewer rows for the training"
+        },
+        {
+          "id": "d",
+          "label": "Make the model simpler or limit it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Good on training and bad on new data is overfitting (high variance). If both were bad, it would be underfitting (high bias). Say it out loud: name three ways to fight overfitting. Source: lesson 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761977"
+      ],
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud: walk me through a machine learning project, in five stages.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "First, foundation: load the data, split it, explore it. Second, refinement: missing values, encoding, scaling, new features. Third, construction: build a pipeline and train a model. Fourth, validation: cross-validation and grid search to choose the settings. Fifth, final inspection: one test on the test set, with a metric that fits the goal.",
+      "explanation": "This frame is on the summary slides of the last lecture. You can hang almost every other question on it. Source: recap lecture.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/4078448"
+      ],
+      "level": 3,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is a leaf in a decision tree?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first question"
+        },
+        {
+          "id": "b",
+          "label": "A feature that the tree has not used for any question"
+        },
+        {
+          "id": "c",
+          "label": "A node without a further split, which gives the prediction"
+        },
+        {
+          "id": "d",
+          "label": "The path from top to bottom"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The root is the top node with all rows. The depth is the number of splits from the root to the leaf. Say it out loud: what does a leaf store in regression? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 1,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A node has 8 sick and 2 healthy patients. What is the Gini?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "0.80"
+        },
+        {
+          "id": "b",
+          "label": "0.32"
+        },
+        {
+          "id": "c",
+          "label": "0.20"
+        },
+        {
+          "id": "d",
+          "label": "0.50"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "1 - 0.8² - 0.2² = 1 - 0.64 - 0.04 = 0.32. A pure node has 0, and 50/50 has 0.5. Say it out loud: what does Gini measure? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A split makes one pure group of 1 patient and leaves 19 mixed ones. Why is this not a good split?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The tree looks two steps ahead and sees that the next split is better"
+        },
+        {
+          "id": "b",
+          "label": "A pure group is never allowed"
+        },
+        {
+          "id": "c",
+          "label": "The Gini of 1 patient is 1"
+        },
+        {
+          "id": "d",
+          "label": "The children are weighted by size, so the big mixed group counts most"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The small pure group barely lowers the weighted Gini. So the tree does not chase tiny groups. Say it out loud: how do you calculate the weighted Gini? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 3,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does bootstrap (bagging) mean in a random forest?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Each tree gets all the rows"
+        },
+        {
+          "id": "b",
+          "label": "Each tree learns from the mistakes of the last one"
+        },
+        {
+          "id": "c",
+          "label": "Each tree gets a random sample of rows, drawn with replacement"
+        },
+        {
+          "id": "d",
+          "label": "Bad trees are removed"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Some rows appear twice, and about 37% are left out. Different samples give different trees. Say it out loud: what is the second trick that makes the trees different? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A classification forest has 64 features and max_features='sqrt'. How many features does each split look at?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "8"
+        },
+        {
+          "id": "b",
+          "label": "64"
+        },
+        {
+          "id": "c",
+          "label": "2"
+        },
+        {
+          "id": "d",
+          "label": "32"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The square root of 64 is 8. So one strong feature cannot be the first question in each tree. Say it out loud: why do you want different trees? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "How does a random forest give its prediction?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Classification: majority vote. Regression: average"
+        },
+        {
+          "id": "b",
+          "label": "It takes the answer of the tree with the best score"
+        },
+        {
+          "id": "c",
+          "label": "It takes the last tree"
+        },
+        {
+          "id": "d",
+          "label": "It adds up all the trees"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The mistakes of single trees partly cancel out, so the variance goes down. Say it out loud: why does a forest overfit less than one tree? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What happens when you raise min_impurity_decrease from 0.001 to 0.01?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The tree gets bigger"
+        },
+        {
+          "id": "b",
+          "label": "Each leaf becomes pure"
+        },
+        {
+          "id": "c",
+          "label": "Nothing, only the speed changes"
+        },
+        {
+          "id": "d",
+          "label": "The tree gets smaller"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A split must now bring a bigger gain, so weak splits are refused. Too strict gives underfitting. Say it out loud: name one other way to limit a tree. Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A single tree is easy to explain. What is its big disadvantage?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "High bias: it is always too simple, so it also fails on the training data"
+        },
+        {
+          "id": "b",
+          "label": "High variance: a small change in the data can give a very different tree"
+        },
+        {
+          "id": "c",
+          "label": "It needs scaled data"
+        },
+        {
+          "id": "d",
+          "label": "It cannot do regression"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It is greedy and tends to memorize the training data. A forest is more stable, but harder to explain. Say it out loud: which one would you show to a bank, and why? Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Say it aloud: explain a random forest to somebody who knows what a decision tree is.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "A random forest is many decision trees that decide together. Each tree gets another random sample of the rows, and at each split it may look at only some of the features. So the trees make different mistakes. For a class they vote, for a number we take the average. One tree easily memorizes the data, but the average of many different trees is more stable. The price is that you cannot follow one simple path any more.",
+      "explanation": "Good words to use: bootstrap, max_features, vote or average, lower variance. Source: lesson 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is a hyperparameter?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The score on the test set"
+        },
+        {
+          "id": "b",
+          "label": "The best feature"
+        },
+        {
+          "id": "c",
+          "label": "A setting that you choose before training, such as alpha"
+        },
+        {
+          "id": "d",
+          "label": "A number that the model learns, such as a coefficient"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "max_depth is another example. The model cannot learn it from the training data by itself, so you try values with cross-validation. Say it out loud: name two from lessons 2 and 3. Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is the bias-variance trade-off in regularization?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You accept more variance to get more features"
+        },
+        {
+          "id": "b",
+          "label": "You trade speed for memory"
+        },
+        {
+          "id": "c",
+          "label": "You trade training rows for test rows"
+        },
+        {
+          "id": "d",
+          "label": "You accept a bit more bias to get much less variance"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The line fits the training points a little worse, but it works better on new data. Say it out loud: what happens when alpha is far too big? Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What does ElasticNet do with l1_ratio=1?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is a pure Lasso"
+        },
+        {
+          "id": "b",
+          "label": "It uses one feature"
+        },
+        {
+          "id": "c",
+          "label": "It is a pure Ridge"
+        },
+        {
+          "id": "d",
+          "label": "It has no penalty"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "alpha is how strong the penalty is, l1_ratio is the mix. Close to 0 it behaves almost like Ridge. Say it out loud: which penalty can make a weight exactly 0? Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In LogisticRegression, which setting has the stronger penalty?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "C=100"
+        },
+        {
+          "id": "b",
+          "label": "C=0.01"
+        },
+        {
+          "id": "c",
+          "label": "Both the same"
+        },
+        {
+          "id": "d",
+          "label": "C has nothing to do with it"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "C works the other way round from alpha: small C is a strong penalty. This is an easy mistake. Say it out loud: compare alpha and C in one sentence. Source: lesson 3; the direction of C is from scikit-learn.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 3,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You do 10-fold cross-validation on 1,000 rows. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The model is trained once on 900 rows and then tested 10 times on the same 100"
+        },
+        {
+          "id": "b",
+          "label": "The test set is used 10 times"
+        },
+        {
+          "id": "c",
+          "label": "The model is trained once on 100 rows"
+        },
+        {
+          "id": "d",
+          "label": "The model is trained 10 times, each time tested on another 100 rows"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Each row is used once for validation. Then you take the average of the 10 scores. Say it out loud: what does it cost? Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why does scikit-learn give a negative MSE in cross-validation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It always looks for the highest score, so an error gets a minus sign"
+        },
+        {
+          "id": "b",
+          "label": "MSE can be negative"
+        },
+        {
+          "id": "c",
+          "label": "The model is worse than always guessing the mean, so the score is below zero"
+        },
+        {
+          "id": "d",
+          "label": "It is a bug"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "-3.34 is higher than -8.22, so it wins. Remove the minus when you report it. Say it out loud: what does neg_mean_squared_error mean? Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Why use StratifiedKFold for classification?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It removes the rare class"
+        },
+        {
+          "id": "b",
+          "label": "Each fold keeps the same share of each class"
+        },
+        {
+          "id": "c",
+          "label": "Each fold has the same number of columns"
+        },
+        {
+          "id": "d",
+          "label": "It is faster"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "With a rare class, a normal fold can have no positive case at all. Then you cannot calculate the recall. Say it out loud: give an example with 3 positives in 12 rows. Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What does GridSearchCV do after it has found the best combination?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It starts again with new values"
+        },
+        {
+          "id": "b",
+          "label": "It tests the best model on the test set and shows the score"
+        },
+        {
+          "id": "c",
+          "label": "It trains that model again on all the training data"
+        },
+        {
+          "id": "d",
+          "label": "It deletes the other features"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You find the result in best_estimator_ and the settings in best_params_. The test set still waits for the end. Say it out loud: does it replace cross-validation? Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 2,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The best alpha in your grid is 100, the largest value you tried. What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Use the test set to decide"
+        },
+        {
+          "id": "b",
+          "label": "Take the average of all alphas in the grid, as the safest choice"
+        },
+        {
+          "id": "c",
+          "label": "Try larger values too, because the best one may be outside the grid"
+        },
+        {
+          "id": "d",
+          "label": "Accept it, the search is finished"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A winner at the edge is a sign that the range was too small. Say it out loud: how would you choose the next values? Source: lesson 3; this is general advice on grid search.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 3,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: explain train, validation and test. What may you not do after the test?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "The model learns from the training set. With the validation set, or with cross-validation, I choose the settings. The test set is locked away, and I use it once at the end for an honest score. After the test I may not change the settings to get a better number. If I do, the test set has helped to choose, and the score is no longer honest.",
+      "explanation": "A comparison helps: training is studying, validation is the mock exam, test is the real exam. Source: lesson 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 3,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Three predictions are wrong by 1, 0 and -2. What is the MAE?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "1.67"
+        },
+        {
+          "id": "b",
+          "label": "1"
+        },
+        {
+          "id": "c",
+          "label": "0.33"
+        },
+        {
+          "id": "d",
+          "label": "3"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Take the size without the sign: (1 + 0 + 2) / 3 = 1. So you are 1 off on average. Say it out loud: what is the MSE of the same errors? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 1,
+      "id": "q-63"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does R² = 0 mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The model is always worse than the mean"
+        },
+        {
+          "id": "b",
+          "label": "The model is perfect"
+        },
+        {
+          "id": "c",
+          "label": "The model is no better than always predicting the mean"
+        },
+        {
+          "id": "d",
+          "label": "The model is right in 0% of the cases on the test set"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "R² = 1 is perfect, and below 0 is worse than the mean. It has no unit. Say it out loud: what does R² = 0.7 mean? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-64"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the accuracy paradox?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "With rare cases, a useless model can have a high accuracy"
+        },
+        {
+          "id": "b",
+          "label": "With more data, a good model always gets a lower accuracy"
+        },
+        {
+          "id": "c",
+          "label": "Accuracy and recall are always equal"
+        },
+        {
+          "id": "d",
+          "label": "A good model always has a low accuracy"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "If 5 of 100 people are sick and the model always says 'healthy', the accuracy is 95%. But it finds nobody. Say it out loud: which metric shows the problem? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-65"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "TP = 4, FP = 2, FN = 1. What are precision and recall?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Precision 0.57, recall 0.57"
+        },
+        {
+          "id": "b",
+          "label": "Precision 0.80, recall 0.67"
+        },
+        {
+          "id": "c",
+          "label": "Precision 0.40, recall 0.20"
+        },
+        {
+          "id": "d",
+          "label": "Precision 0.67, recall 0.80"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Precision = 4 / (4 + 2). Recall = 4 / (4 + 1). Say it out loud: say both in words, starting with 'of all...'. Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-66"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why use F1 and not the normal average of precision and recall?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "F1 is low when one of the two is low"
+        },
+        {
+          "id": "b",
+          "label": "F1 also counts true negatives"
+        },
+        {
+          "id": "c",
+          "label": "F1 needs no threshold"
+        },
+        {
+          "id": "d",
+          "label": "F1 is always higher"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "With precision 1.0 and recall 0.1, the normal average is 0.55. F1 is only 0.18. So a weak side cannot hide. Say it out loud: when do you use F1? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-67"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is on the axes of a ROC curve?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Accuracy on Y, threshold on X"
+        },
+        {
+          "id": "b",
+          "label": "Error on Y, depth on X"
+        },
+        {
+          "id": "c",
+          "label": "Precision on Y, recall (TPR) on X, for each class"
+        },
+        {
+          "id": "d",
+          "label": "Recall (TPR) on Y, false positive rate on X"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Each point of the curve is one threshold. The perfect point is top left. Say it out loud: what does the diagonal line mean? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-68"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A model has AUC 0.5. What does that mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It is a good model"
+        },
+        {
+          "id": "b",
+          "label": "It is as good as guessing"
+        },
+        {
+          "id": "c",
+          "label": "Its threshold is 0.5"
+        },
+        {
+          "id": "d",
+          "label": "Half of the predictions are perfect"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "AUC is the chance that a random positive gets a higher score than a random negative. 1.0 is perfect. Say it out loud: why does AUC not depend on one threshold? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-69"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Only 1% of the cases are positive. Why look at the precision-recall curve too?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It works only with balanced classes, and ROC works only with rare classes"
+        },
+        {
+          "id": "b",
+          "label": "It needs no labels"
+        },
+        {
+          "id": "c",
+          "label": "It ignores the many true negatives, so it shows problems that ROC can hide"
+        },
+        {
+          "id": "d",
+          "label": "It is always higher than ROC"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "With many negatives, the false positive rate stays small, even with many false alarms. Precision shows those alarms. Say it out loud: what is the baseline of a PR curve? Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 3,
+      "id": "q-70"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "ROC for 3 classes with one-vs-rest: how many curves do you get?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "6"
+        },
+        {
+          "id": "b",
+          "label": "1"
+        },
+        {
+          "id": "c",
+          "label": "3"
+        },
+        {
+          "id": "d",
+          "label": "2"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Each class is positive once, against all the others together. One-vs-one looks at pairs, which is also 3 here, but 6 with 4 classes. Say it out loud: explain one-vs-rest in one sentence. Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 2,
+      "id": "q-71"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: a hospital wants a model that finds a disease. Which metric do you choose, and what do you do with the threshold?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Missing a sick patient is the most expensive mistake, so I look at recall first. I can lower the threshold, for example from 0.5 to 0.3. Then I find more sick people, but I also get more false alarms, so precision goes down. I choose the threshold on validation data and not on the test set. I would not use accuracy, because most people are healthy.",
+      "explanation": "The order is: which mistake is expensive, which metric shows it, what do you change, what gets worse. Source: lesson 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761981"
+      ],
+      "level": 3,
+      "id": "q-72"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You drop each feature with a low correlation with the target, before you train a model. Which family is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Embedded"
+        },
+        {
+          "id": "b",
+          "label": "Hybrid"
+        },
+        {
+          "id": "c",
+          "label": "Wrapper"
+        },
+        {
+          "id": "d",
+          "label": "Filter"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A filter gives each feature a score without training the final model. It is fast, but it looks at one feature at a time. Say it out loud: name the four families. Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-73"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Forward selection starts with no features and adds the best one each time. Which family is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Wrapper"
+        },
+        {
+          "id": "b",
+          "label": "Dimension reduction"
+        },
+        {
+          "id": "c",
+          "label": "Embedded"
+        },
+        {
+          "id": "d",
+          "label": "Filter"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "It trains the model again and again on other sets of features, so it is slow. RFE works the other way: it removes the weakest. Say it out loud: compare filter and wrapper. Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-74"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Why can 50 noise columns fool a model that has only 10 rows?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ten rows is too much data"
+        },
+        {
+          "id": "b",
+          "label": "The model cannot read 50 columns"
+        },
+        {
+          "id": "c",
+          "label": "One of them will probably match the target by luck"
+        },
+        {
+          "id": "d",
+          "label": "A model always prefers noise to a real feature"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The model uses the lucky column and fails on new data. With 10,000 rows such luck is very rare. Say it out loud: why do we call this high variance? Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-75"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Why does Boruta compare with the best shadow feature and not with the average one?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The best shadow is a real feature"
+        },
+        {
+          "id": "b",
+          "label": "Some noise scores high by luck, and a real feature must beat even that"
+        },
+        {
+          "id": "c",
+          "label": "The average is always 0"
+        },
+        {
+          "id": "d",
+          "label": "It is faster"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "With the average as the bar, weak features would pass too easily. Say it out loud: how is a shadow feature made? Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 3,
+      "id": "q-76"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What does BorutaShap change compared with Boruta?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "How the shadow features are made"
+        },
+        {
+          "id": "b",
+          "label": "The idea of beating the best shadow"
+        },
+        {
+          "id": "c",
+          "label": "It uses no forest"
+        },
+        {
+          "id": "d",
+          "label": "How the importance of a feature is measured"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The importance becomes the average size of the SHAP values. SHAP divides one prediction fairly over the features. Say it out loud: why the size and not the sign? Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-77"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "The average prediction is 150. SHAP values for one patient are +40, +15 and -5. What is the prediction?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "50"
+        },
+        {
+          "id": "b",
+          "label": "200"
+        },
+        {
+          "id": "c",
+          "label": "210"
+        },
+        {
+          "id": "d",
+          "label": "190"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "150 + 40 + 15 - 5 = 200. The pushes always add up exactly to the prediction. Say it out loud: which feature pushes most here? Source: lesson 5; the numbers are an example.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 3,
+      "id": "q-78"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "How many principal components do you usually keep?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All of them"
+        },
+        {
+          "id": "b",
+          "label": "Always 2"
+        },
+        {
+          "id": "c",
+          "label": "Always half of the number of original features"
+        },
+        {
+          "id": "d",
+          "label": "Enough to explain 90% to 95% of the variance"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "On the breast cancer data, 2 components keep 63% and 10 keep 95% of the 30 features. For a drawing you take 2. Say it out loud: what do you lose with fewer components? Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-79"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Which one uses the target y: Boruta or PCA?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "PCA"
+        },
+        {
+          "id": "b",
+          "label": "Neither"
+        },
+        {
+          "id": "c",
+          "label": "Boruta"
+        },
+        {
+          "id": "d",
+          "label": "Both"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Boruta asks which features help to predict y, so it is supervised. PCA looks only at the spread in X. Say it out loud: which one keeps the original columns? Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 2,
+      "id": "q-80"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Why does a random forest often do worse on PCA components than on the original pixels?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "PCA mixes the features, and a tree splits on one column at a time"
+        },
+        {
+          "id": "b",
+          "label": "A forest cannot use decimals"
+        },
+        {
+          "id": "c",
+          "label": "PCA adds noise columns"
+        },
+        {
+          "id": "d",
+          "label": "PCA removes the target from the data, so the forest has less to learn from"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The simple border becomes a slanted line, and the tree must follow it with many small steps. Say it out loud: which kind of model works well with PCA? Source: lesson 5 and its exercise.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 3,
+      "id": "q-81"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Say it aloud: compare Boruta and PCA, and say when you use each one.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Boruta chooses: it keeps the original features that beat shuffled copies. PCA builds: it makes a few new columns, each a mix of all features. Boruta uses the target, PCA does not. After Boruta I can still explain the model, for example 'income matters'. After PCA that is hard. So for a bank that must explain its decisions I use Boruta. For many correlated columns, or to make a 2D picture, I use PCA, after scaling.",
+      "explanation": "A picture that helps: Boruta picks fruit, PCA makes a smoothie. Source: lesson 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761982"
+      ],
+      "level": 3,
+      "id": "q-82"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which question do you ask for each feature to find target leakage?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Is this value a whole number?"
+        },
+        {
+          "id": "b",
+          "label": "Is the correlation with the target higher than 0?"
+        },
+        {
+          "id": "c",
+          "label": "Do I know this value at the moment I must predict?"
+        },
+        {
+          "id": "d",
+          "label": "Is the column complete?"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "If the answer is no, the feature comes from the future. Say it out loud: give one example from the churn data. Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 2,
+      "id": "q-83"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which is a red flag for data leakage?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A test AUC of 0.99 on a hard problem"
+        },
+        {
+          "id": "b",
+          "label": "A few missing values in one column"
+        },
+        {
+          "id": "c",
+          "label": "A training error above 0"
+        },
+        {
+          "id": "d",
+          "label": "A slow model"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The slides call above 95% AUC a warning. It is not proof, but look for the cause before you celebrate. Say it out loud: what do you check first? Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 2,
+      "id": "q-84"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You fill missing ages with the mean of ALL rows and then split. What is wrong?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You may never fill in a missing value in a test set"
+        },
+        {
+          "id": "b",
+          "label": "The test rows helped to calculate the mean"
+        },
+        {
+          "id": "c",
+          "label": "Nothing is wrong"
+        },
+        {
+          "id": "d",
+          "label": "The mean is always wrong"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "This is train-test contamination. Split first, fit the imputer on the training rows, and use that number on the test rows. Say it out loud: how does a pipeline prevent this? Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 3,
+      "id": "q-85"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Why is feature selection before the split worse than scaling before the split?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Scaling changes only the test rows, selection changes only the training rows"
+        },
+        {
+          "id": "b",
+          "label": "Selection changes the test labels"
+        },
+        {
+          "id": "c",
+          "label": "Selection takes more time"
+        },
+        {
+          "id": "d",
+          "label": "Selection looks at the target of the test rows, scaling does not"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In class, choosing features on all data gave an AUC of 0.876 on pure noise. Scaling before the split changed almost nothing, but it is still wrong. Say it out loud: how can noise get such a score? Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 3,
+      "id": "q-86"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "10,000 X-rays come from 3,000 patients. You split by image. What goes wrong?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The model sees too few images of each patient"
+        },
+        {
+          "id": "b",
+          "label": "Images of one patient are in both train and test"
+        },
+        {
+          "id": "c",
+          "label": "The test set is too large"
+        },
+        {
+          "id": "d",
+          "label": "The classes become balanced"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The model can recognise the patient and not the disease. Split by patient. Say it out loud: which scikit-learn tool does this? Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 2,
+      "id": "q-87"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What is the order in a pipeline?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Test set first, then scaling, then the model"
+        },
+        {
+          "id": "b",
+          "label": "The model first, scaling last"
+        },
+        {
+          "id": "c",
+          "label": "Preprocessing steps first, the model last"
+        },
+        {
+          "id": "d",
+          "label": "The order does not matter"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "fit runs the steps on the training data. predict uses the same steps on new data, but learns nothing from it. Say it out loud: what does the pipeline do inside each fold? Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 2,
+      "id": "q-88"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Say it aloud: what are the two types of data leakage? Give an example and a solution for each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Target leakage: a feature tells the answer, because it is only known after the event. Example: 'retention offer sent' in churn data. The offer is sent when the customer already wants to leave. Solution: ask for each feature if I know it when I predict, and remove it if not. Train-test contamination: information from the test set gets into the training. Example: scaling or choosing features before the split. Solution: split first and put all steps in a pipeline.",
+      "explanation": "End with the result: the score looks great in the lab and the model fails in real life. Source: lesson 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761983"
+      ],
+      "level": 3,
+      "id": "q-89"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Which two columns does Prophet need?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "ds for the date and y for the value"
+        },
+        {
+          "id": "b",
+          "label": "x and y"
+        },
+        {
+          "id": "c",
+          "label": "date for the day and target for the value"
+        },
+        {
+          "id": "d",
+          "label": "date and value"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You rename your columns before you fit. Say it out loud: what is y in the Peyton Manning data? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 1,
+      "id": "q-90"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What is a changepoint in Prophet?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A holiday"
+        },
+        {
+          "id": "b",
+          "label": "A missing day"
+        },
+        {
+          "id": "c",
+          "label": "A date where the slope of the trend changes"
+        },
+        {
+          "id": "d",
+          "label": "A date where the training data stops and the test set starts"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Between two changepoints the default trend is a straight line. Say it out loud: which setting makes the trend more flexible? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-91"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Sales double in five years, and the December peak doubles too. Which mode do you choose?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Logistic"
+        },
+        {
+          "id": "b",
+          "label": "Daily"
+        },
+        {
+          "id": "c",
+          "label": "Additive"
+        },
+        {
+          "id": "d",
+          "label": "Multiplicative"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The peak grows with the level, so it is a percentage and not a fixed amount. Say it out loud: when is additive right? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-92"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "You set changepoint_prior_scale much higher. What is the risk?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The holidays disappear"
+        },
+        {
+          "id": "b",
+          "label": "The trend follows noise: overfitting"
+        },
+        {
+          "id": "c",
+          "label": "The trend becomes a straight line"
+        },
+        {
+          "id": "d",
+          "label": "The model has no trend"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Too low is stiff and underfits. The default is 0.05. Choose it with cross-validation on the training data. Say it out loud: why not with the test set? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-93"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "The error (residuals) shows a peak each December. What does it mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The model is perfect"
+        },
+        {
+          "id": "b",
+          "label": "The horizon is too short"
+        },
+        {
+          "id": "c",
+          "label": "The data of December must be deleted"
+        },
+        {
+          "id": "d",
+          "label": "The model misses a pattern that repeats"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Good errors look like random noise around 0. Here you can add a holiday or yearly seasonality. Say it out loud: what else do you look at in the residuals? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-94"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Actual values are 100, 200 and 10. The forecasts are 110, 180 and 20. What is the MAPE?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "14%"
+        },
+        {
+          "id": "b",
+          "label": "40%"
+        },
+        {
+          "id": "c",
+          "label": "100%"
+        },
+        {
+          "id": "d",
+          "label": "13%"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The errors are 10%, 10% and 100%, and the average is 40%. The small value of 10 decides almost everything. Say it out loud: why is MAPE dangerous near 0? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-95"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "In Prophet's cross-validation, what do initial, period and horizon mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "First day of the data, last day of the data, number of holidays between them"
+        },
+        {
+          "id": "b",
+          "label": "Number of folds, rows, columns"
+        },
+        {
+          "id": "c",
+          "label": "First training length, step between cutoffs, how far you forecast"
+        },
+        {
+          "id": "d",
+          "label": "Trend, season, holiday"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Training always comes before the forecast. That is why this is allowed and a normal shuffled K-fold is not. Say it out loud: draw it with three bars. Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 3,
+      "id": "q-96"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Adding weekly seasonality raised the test MAE from 0.54 to 0.56. What do you conclude?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Check it with cross-validation, because one test period can mislead"
+        },
+        {
+          "id": "b",
+          "label": "Always keep it, more is better"
+        },
+        {
+          "id": "c",
+          "label": "Remove it at once, because a higher test error always means a worse model"
+        },
+        {
+          "id": "d",
+          "label": "The data has no weeks"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "In class, holidays looked much better on one split, but almost equal in cross-validation. Say it out loud: why is one split not enough? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 3,
+      "id": "q-97"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "What do yhat_lower and yhat_upper show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The best and worst model"
+        },
+        {
+          "id": "b",
+          "label": "The start and end date"
+        },
+        {
+          "id": "c",
+          "label": "The lowest and highest value in the past"
+        },
+        {
+          "id": "d",
+          "label": "The range where the real value probably falls"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Check on the test period if most real points fall inside it. A forecast without a range hides the uncertainty. Say it out loud: why does the range grow further in the future? Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 2,
+      "id": "q-98"
+    },
+    {
+      "topicId": "t-7",
+      "prompt": "Say it aloud: write the Prophet equation on the board and explain each part.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "y(t) = g(t) + s(t) + h(t) + error. g is the trend, the slow direction, which can bend at changepoints. s is the seasonality, patterns that repeat per week or per year. h is for holidays and events, such as the Super Bowl, because the date moves each year. The error is what is left, and it should look like random noise. The parts are added, so I can look at each one alone. If the season grows with the level, I use the multiplicative mode.",
+      "explanation": "Use one example for each letter. Peyton Manning works well: career, football season, Super Bowl. Source: lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 3,
+      "id": "q-99"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "What is a naive baseline in forecasting, and why do you want one?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A very simple forecast, such as 'same as last week', that your model must beat"
+        },
+        {
+          "id": "b",
+          "label": "The first model in the notebook, to save time"
+        },
+        {
+          "id": "c",
+          "label": "The best model of last year, which you train again on the new data every month"
+        },
+        {
+          "id": "d",
+          "label": "A model without a test set"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "If a complicated model does not beat it, the model adds nothing. Say it out loud: which baseline fits your own take-home data? Source: general forecasting advice, next to lesson 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761984"
+      ],
+      "level": 3,
+      "id": "q-100"
+    },
+    {
+      "topicId": "t-8",
+      "prompt": "Say it aloud: your forest has a train error of 6.6% and a test error of 17.7%. What does this say, and what could you do next?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "The gap shows that the forest overfits: it remembers part of the training data. Still, the test error is the number that counts, and I compare it with the other models. To make the gap smaller I could limit the depth, ask for more rows per leaf, or use fewer features per split. I would choose these settings with cross-validation on the training data. I did not do a grid search in the take-home, and I would say that honestly.",
+      "explanation": "A gap alone does not make a model bad. Compare the test errors of the models too. Source: lesson 2 on forests, lesson 3 on grid search.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761978",
+        "https://thomasmore.instructure.com/courses/56444/modules/items/3761979"
+      ],
+      "level": 3,
+      "id": "q-101"
     }
   ],
   "notes": []

@@ -842,6 +842,1266 @@
       ],
       "level": 1,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A bakery wants to automate. It makes 60 delivery notes a week by hand (5 minutes each, always the same), answers 2 complaints a month, and designs one wedding cake a week. Which task do you put at number one?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The wedding cakes"
+        },
+        {
+          "id": "b",
+          "label": "All three at the same time"
+        },
+        {
+          "id": "c",
+          "label": "The delivery notes"
+        },
+        {
+          "id": "d",
+          "label": "The complaints"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Delivery notes are frequent, take 5 hours a week together, and follow a fixed rule. Complaints are rare and need judgement about people. A wedding cake is different every time. In the exam, write the sum: 60 x 5 minutes = 300 minutes. Source: Canvas, course overview, page 26, question type 'Analyse a process'; the case is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-21"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What do you show in a to-be model that you do not have in the as-is model?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The new steps, who or what does each one, and what happens when something fails"
+        },
+        {
+          "id": "b",
+          "label": "The complaints of the staff about today, and how much time each task costs now"
+        },
+        {
+          "id": "c",
+          "label": "The source code of the workflow"
+        },
+        {
+          "id": "d",
+          "label": "The salary of each person"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The to-be is the process after the change. Start with a trigger, end with a result, and draw the path for a failure too. A drawing with only the happy path hides the hardest part. Source: public page (SAP Signavio); Canvas, course overview, page 23, asks for a to-be model.",
+      "sourceUrls": [
+        "https://www.signavio.com/wiki/process-discovery/as-is-to-be-process-mapping/",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-22"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "In a BPMN drawing, what does a circle mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A department"
+        },
+        {
+          "id": "b",
+          "label": "A decision"
+        },
+        {
+          "id": "c",
+          "label": "A task that one person or one system does"
+        },
+        {
+          "id": "d",
+          "label": "An event, such as the start or the end of the process"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A circle is an event. A rounded box is a task, a diamond is a decision, and a lane shows who does the work. Source: public page (Lucid); Canvas, course overview, page 30, names bpmn.io and draw.io for drawing processes.",
+      "sourceUrls": [
+        "https://lucid.co/diagram/bpmn/tutorial",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-23"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The LoopCasts handbook never says 'this is inefficient'. It only says 'this is how we do it'. What must you do with it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask the lecturer for the list of problems"
+        },
+        {
+          "id": "b",
+          "label": "Find the problems yourself in the description"
+        },
+        {
+          "id": "c",
+          "label": "Automate every chapter"
+        },
+        {
+          "id": "d",
+          "label": "Rewrite the handbook first"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The slides say that nobody will tell you what the problems are. In the exam you also get a description and must mark the candidates yourself. Look for copying by hand, waiting, checking twice and work that depends on one person. Source: Canvas, course overview, page 16.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020875"
+      ],
+      "level": 2,
+      "id": "q-24"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Which signs in a process description point to a good automation candidate? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "The step needs taste or trust"
+        },
+        {
+          "id": "b",
+          "label": "A step waits until one person is in the office"
+        },
+        {
+          "id": "c",
+          "label": "The same data is typed into two systems"
+        },
+        {
+          "id": "d",
+          "label": "The rule is always the same"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Double typing, waiting for one person and a fixed rule are all signs that a machine can take over. Work that needs taste or trust should stay with a person. Source: Canvas, course overview, pages 16 and 26; the signs come from your method page.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-25"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The course asks three questions all semester: What? How? Should we? A working n8n workflow answers which one?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "All three"
+        },
+        {
+          "id": "b",
+          "label": "Only 'What?'"
+        },
+        {
+          "id": "c",
+          "label": "Only 'How?'"
+        },
+        {
+          "id": "d",
+          "label": "'What?' and 'Should we?'"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "'What' is choosing what is worth automating. 'Should we' is judging if it is good and safe. A workflow that runs says nothing about those two, and you are graded on all three. Source: Canvas, course overview, page 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-26"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Write it like the exam: a dentist's practice phones every patient the day before, about 25 calls a day of 2 minutes each. Is this a good candidate for automation? Give your reason and one trade-off.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Yes. It happens 25 times a day, so about 50 minutes a day, and the rule is always the same: call everyone with an appointment tomorrow. A scheduled workflow can read tomorrow's appointments and send a text message. Trade-off: some older patients do not read messages, so patients without a mobile number, or who do not confirm, stay on a short list that a person calls.",
+      "explanation": "A good answer has the numbers from the case, the fixed rule, a tool that fits, and one honest trade-off. 'It is faster' without a why earns nothing. Source: Canvas, course overview, pages 26 and 27; the case is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-27"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A workflow has the schedule below. When does it run?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Every Monday at 07:30"
+        },
+        {
+          "id": "b",
+          "label": "Every day at 07:30"
+        },
+        {
+          "id": "c",
+          "label": "Every 30 minutes until 07:00"
+        },
+        {
+          "id": "d",
+          "label": "On the 1st of every month at 07:30"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The places are minute, hour, day of the month, month, day of the week. So minute 30, hour 7, any day of the month, any month, and weekday 1, which is Monday. Source: public page (n8n docs, Schedule Trigger); Canvas, course overview, page 20, names cron.",
+      "sourceUrls": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "30 7 * * 1"
+      },
+      "level": 2,
+      "id": "q-28"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You want a job at 06:00 on the first day of every month. Which cron line is right?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "0 6 * * 1"
+        },
+        {
+          "id": "b",
+          "label": "0 6 1 * *"
+        },
+        {
+          "id": "c",
+          "label": "1 6 * * *"
+        },
+        {
+          "id": "d",
+          "label": "6 0 1 * *"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Minute 0, hour 6, day of the month 1, every month, any weekday. The line 0 6 * * 1 is every Monday at 06:00. The line 6 0 1 * * runs at six minutes past midnight. Source: public page (n8n docs, Schedule Trigger); Canvas, course overview, page 20.",
+      "sourceUrls": [
+        "https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.scheduletrigger",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-29"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which of these is a time-based trigger?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A new file that arrives in a folder and starts a workflow"
+        },
+        {
+          "id": "b",
+          "label": "A webhook from the payment service"
+        },
+        {
+          "id": "c",
+          "label": "A cron job that starts every night at 02:00"
+        },
+        {
+          "id": "d",
+          "label": "A customer who sends a form"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Time-based means that the clock starts it. The other three start because something happened, so they are event-based. Source: Canvas, course overview, pages 11 and 20.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-30"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A shop gets a stock file by e-mail, and three services must react: the web shop, a spreadsheet and a chat message to the team. The rules are clear. Which tool fits best?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A person who does it by hand"
+        },
+        {
+          "id": "b",
+          "label": "A shell script on one laptop"
+        },
+        {
+          "id": "c",
+          "label": "An n8n workflow"
+        },
+        {
+          "id": "d",
+          "label": "An AI agent"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Several services with clear rules is exactly what a workflow tool is for. An agent adds cost and surprises when the steps are already known. A script on a laptop stops when the laptop is closed. Trade-off: n8n is one more server that you must keep running. Source: Canvas, course overview, page 26, question type 'Choose and justify'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Customers send free text about broken products. You want to know which of five product groups each mail is about. The rest of the flow is fixed. What do you use?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "One AI step inside a workflow"
+        },
+        {
+          "id": "b",
+          "label": "An AI agent with many tools"
+        },
+        {
+          "id": "c",
+          "label": "A webhook"
+        },
+        {
+          "id": "d",
+          "label": "A cron job"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Understanding free text is hard for a rule, so an AI step fits. But the path is fixed, so you do not need an agent. If the customer can pick the group from a list on a form, you do not even need AI. Source: public page (Anthropic); Canvas, course overview, page 24, asks for the reason why AI fits there.",
+      "sourceUrls": [
+        "https://www.anthropic.com/research/building-effective-agents",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "When would you NOT use n8n for a step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The step sends a message to the team chat"
+        },
+        {
+          "id": "b",
+          "label": "The step decides about money or access, and nobody tests the workflow"
+        },
+        {
+          "id": "c",
+          "label": "The step runs every morning and only informs people"
+        },
+        {
+          "id": "d",
+          "label": "The business wants to change the text without a developer"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Money and access need tested code, because a mistake is expensive and a workflow change goes live without a test. The other three are good reasons to use n8n. The slides tell you to know this for every tool. Source: your own file, decision 0001; Canvas, course overview, page 28.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0001-n8n-or-code.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "The forgotten password e-mail of LoopCasts was sent through n8n first. You moved it into the site. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "n8n can only send e-mails that a person has approved first"
+        },
+        {
+          "id": "b",
+          "label": "n8n cannot send e-mails"
+        },
+        {
+          "id": "c",
+          "label": "Code sends e-mails faster"
+        },
+        {
+          "id": "d",
+          "label": "If n8n was down, the customer was locked out and nobody saw it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A login must always work, so it may not depend on an extra server. The invoice mail stayed in n8n, because a late invoice mail locks nobody out. Source: your own file, decision 0001; Canvas, course overview, page 25, asks what breaks first.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0001-n8n-or-code.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Stripe could send events through Azure Event Grid. Why did you let Stripe call the site directly?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Direct calls come from Stripe, so the site does not have to check them"
+        },
+        {
+          "id": "b",
+          "label": "Event Grid cannot receive events from Stripe"
+        },
+        {
+          "id": "c",
+          "label": "The site cannot receive webhooks"
+        },
+        {
+          "id": "d",
+          "label": "There is only one receiver, so an extra service adds work and no benefit"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Event Grid is useful when several systems need the same event. LoopCasts has one receiver. Stripe also tries again by itself when a delivery fails. You would look at it again when a second system needs the payment event. Source: your own file, decision 0004; Canvas, course overview, page 25: 'what did you decide against?'",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0004-direct-webhook-not-event-grid.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You ask a supplier's system every 10 minutes if there is a new price list. There is one new list a week. What is the weak point of this polling?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Almost every question gets the answer 'nothing new'"
+        },
+        {
+          "id": "b",
+          "label": "The price list arrives before you ask"
+        },
+        {
+          "id": "c",
+          "label": "You need a public address to receive calls"
+        },
+        {
+          "id": "d",
+          "label": "The supplier must know when your system is on"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Polling 144 times a day for one change a week is a lot of useless work, and you can still be up to 10 minutes late. A public address is a point of webhooks, not of polling. Source: public page (Hookdeck); Canvas, course overview, page 26.",
+      "sourceUrls": [
+        "https://hookdeck.com/webhooks/faq/webhook-vs-api-polling",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Why is it good to keep a workflow file or an environment file in git?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Git makes the workflow run faster"
+        },
+        {
+          "id": "b",
+          "label": "Git hides the passwords in the file, so you can share it with everybody"
+        },
+        {
+          "id": "c",
+          "label": "The process is written down as code, so you can see changes and go back"
+        },
+        {
+          "id": "d",
+          "label": "Then you do not need documentation"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You can compare versions, undo a mistake, and somebody else can start the same environment. Git does not hide secrets: a password in git stays in the history. Source: Canvas, course overview, page 20 (ddev, a workflow file in git).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Exam example from the slides: explain the difference between polling and a webhook, with a LoopCasts example of each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "With polling, my system keeps asking the other system if there is something new. With a webhook, the other system calls mine when something happens. LoopCasts example of a webhook: Stripe calls the site when a customer has paid. Example of polling: the renewal workflow asks the site every morning which accounts end soon. Trade-off: a webhook is fast, but needs a public address and a check of who is calling. Polling is simple, but it is slower and asks many times for nothing.",
+      "explanation": "Check your answer for four parts: name, explain, apply to LoopCasts, trade-off. The renewal reminder is a scheduled question to the site, so it is a fair example of polling once a day. Source: Canvas, course overview, pages 26 and 27; public page (Hookdeck); your own file, n8n.md.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877",
+        "https://hookdeck.com/webhooks/faq/webhook-vs-api-polling",
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "This workflow runs for an order from a customer outside Belgium. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The customer gets a Dutch invoice"
+        },
+        {
+          "id": "b",
+          "label": "The workflow waits and asks a person what to do"
+        },
+        {
+          "id": "c",
+          "label": "n8n tries again in one hour"
+        },
+        {
+          "id": "d",
+          "label": "Nothing: the branch goes nowhere, and nobody notices"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The 'no' branch has no next step. The workflow ends without an error, so an error workflow does not warn you either. Always check that every branch goes somewhere. Source: Canvas, course overview, page 26, question type 'Read a workflow'; the workflow is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "Webhook: new order\n  -> IF country = Belgium\n       yes -> Make invoice -> E-mail invoice\n       no  -> (empty)"
+      },
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In the workflow below, a customer leaves the e-mail field empty. Where does it break?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "At 'Add row': a sheet cannot hold an empty cell"
+        },
+        {
+          "id": "b",
+          "label": "At the webhook: it refuses empty fields by itself"
+        },
+        {
+          "id": "c",
+          "label": "Nowhere: n8n finds the address itself"
+        },
+        {
+          "id": "d",
+          "label": "At 'Send confirmation': there is no address to send to"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A webhook takes what it gets, and the sheet stores an empty cell. The mail step fails, and the row is already written. Fix: check the input directly after the trigger and send bad input to a person. Source: Canvas, course overview, page 26; the workflow is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "Webhook: form sent\n  -> Add row to Google Sheet\n  -> Send confirmation to {{ email }}"
+      },
+      "level": 2,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The mail server is down for ten minutes. The step below runs in that time. What is the best design?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Try again a few times, and send a message to a person if it still fails"
+        },
+        {
+          "id": "b",
+          "label": "Ignore the error, continue, and hope that the customer calls when it is missing"
+        },
+        {
+          "id": "c",
+          "label": "Start the whole workflow again every second"
+        },
+        {
+          "id": "d",
+          "label": "Delete the order"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Many failures are short, so a retry solves them. If it still fails, somebody must know. Ignoring it is failing silently. If you retry, make sure that doing it twice does no harm. Source: public page (n8n docs); Canvas, course overview, page 20: 'design for failure: nothing fails silently'.",
+      "sourceUrls": [
+        "https://docs.n8n.io/build/flow-logic/handle-errors-gracefully",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "New order -> Make invoice -> Send invoice e-mail"
+      },
+      "level": 3,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What is wrong with this step?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The header name is too short"
+        },
+        {
+          "id": "b",
+          "label": "The key is written in the workflow, so everybody who sees the workflow has it"
+        },
+        {
+          "id": "c",
+          "label": "The address uses https"
+        },
+        {
+          "id": "d",
+          "label": "The step runs only after a webhook, so it also needs a cron trigger"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A secret belongs in the credentials of n8n or in an environment variable. If the workflow file goes to git, the key stays in the history, so you must also make a new key. Source: Canvas, course overview, page 23: 'no secrets in the workflow'. The key is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "HTTP Request\n  URL:    https://api.example.com/orders\n  Header: Authorization = Bearer abc123-my-real-key"
+      },
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A stranger finds the address of your payment webhook and sends a fake 'paid' message. How does LoopCasts stay safe?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The address is long, so nobody can guess it"
+        },
+        {
+          "id": "b",
+          "label": "The site believes every message that has the right order number and the right price"
+        },
+        {
+          "id": "c",
+          "label": "The site takes only the id from the message and asks Stripe for the real status"
+        },
+        {
+          "id": "d",
+          "label": "A person reads every payment message first"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A webhook address is public. So you do not trust the content: you ask the source. A secret in the header is another way to check who is calling. Source: your own file, decision 0004; Canvas, course overview, page 26, question type 'Evaluate'.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/decisions/0004-direct-webhook-not-event-grid.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You make a step idempotent for invoices. Which check do you add?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Is it a weekday?"
+        },
+        {
+          "id": "b",
+          "label": "Does an invoice for this order number already exist?"
+        },
+        {
+          "id": "c",
+          "label": "Did the mail server answer within ten seconds?"
+        },
+        {
+          "id": "d",
+          "label": "Is the customer from Belgium?"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "If the invoice exists, you stop or return the old one. So the same message twice still gives one invoice. The check must use something that is the same both times, such as the order number or the event id. Source: public page (Hookdeck); Canvas, course overview, page 26.",
+      "sourceUrls": [
+        "https://hookdeck.com/guides/webhooks/implement-webhook-idempotency",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "In your 'LoopCasts e-mails' workflow, the first step after the webhook is 'Secret OK?'. What does it do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It chooses the language of the e-mail"
+        },
+        {
+          "id": "b",
+          "label": "It checks in the database if the customer has really paid"
+        },
+        {
+          "id": "c",
+          "label": "It encrypts the e-mail"
+        },
+        {
+          "id": "d",
+          "label": "It ignores every call that does not carry the shared secret"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The site and n8n know the same secret, and the site sends it in a header. Without this check, anyone with the address could send e-mails in the name of LoopCasts. Source: your own file, n8n.md, section 3; Canvas, course overview, page 26.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A teammate adds a new event 'course.finished' to the site, but forgets to publish the changed workflow in n8n. The old workflow sends unknown events to 'Other event: ignore'. What do you see?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "n8n answers OK, but no e-mail is sent"
+        },
+        {
+          "id": "b",
+          "label": "The customer gets two e-mails"
+        },
+        {
+          "id": "c",
+          "label": "The site stops working"
+        },
+        {
+          "id": "d",
+          "label": "n8n makes the new e-mail itself"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "This is a silent failure: everything looks fine. A better design sends unknown events to a log or to a person. Source: your own file, n8n.md, section 3; Canvas, course overview, page 20.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You read a workflow that you did not build. Which questions help you find where it breaks? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "What starts it, and can a stranger start it too?"
+        },
+        {
+          "id": "b",
+          "label": "Does every branch go somewhere?"
+        },
+        {
+          "id": "c",
+          "label": "What happens when the same event arrives twice?"
+        },
+        {
+          "id": "d",
+          "label": "Which colour do the nodes have?"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Also ask: what happens with an empty value, what happens when a service is down, and is there a secret in the workflow? With these six questions you can read any workflow. Source: Canvas, course overview, pages 26 and 28; the list comes from your method page.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Read this workflow and answer like the exam: what happens with a normal order, where can it break, and what is missing?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Normal order: the webhook starts it, the stock goes down by one, and the customer gets an e-mail. It can break when the stock system is down, when the e-mail address is empty, or when the same order arrives twice, because then the stock goes down twice. Missing: a check of who calls the webhook, a check of the input, a check if this order was already handled, and a message to a person when a step fails.",
+      "explanation": "Name the normal path first, then the weak points, then one measure for each. The double event is the point many people forget. Source: Canvas, course overview, page 26; the workflow is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "codeSnippet": {
+        "language": "text",
+        "code": "Webhook: new order\n  -> Stock system: minus 1\n  -> E-mail to customer: 'Your order is on its way'"
+      },
+      "level": 3,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You can draw every step of a process in advance. Do you need an agent?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Yes, but only with a large model"
+        },
+        {
+          "id": "b",
+          "label": "Yes, an agent is always better"
+        },
+        {
+          "id": "c",
+          "label": "No, because agents cannot use tools"
+        },
+        {
+          "id": "d",
+          "label": "No, a fixed workflow is enough"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "An agent is useful when the steps are different each time and you cannot draw them. A fixed workflow is cheaper, easier to test and does the same thing every time. Source: public page (Anthropic); Canvas, course overview, page 28: 'when would you not use it?'",
+      "sourceUrls": [
+        "https://www.anthropic.com/research/building-effective-agents",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You justify an agent in the exam. Which questions must you answer? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Which company makes the newest model?"
+        },
+        {
+          "id": "b",
+          "label": "Which work is it, and why can a rule not do it?"
+        },
+        {
+          "id": "c",
+          "label": "Who approves, and for which actions?"
+        },
+        {
+          "id": "d",
+          "label": "What may it never do?"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Also say what it reads, which tools it gets, how you notice a mistake, what it costs per case, and who takes over when it is off. The newest model is not an argument. Source: Canvas, course overview, pages 24 and 26; the questions come from your method page.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A support agent only has to read orders and write draft replies. What access do you give it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Full access to the database, so it never gets stuck"
+        },
+        {
+          "id": "b",
+          "label": "Read orders and save drafts, nothing more"
+        },
+        {
+          "id": "c",
+          "label": "The login of the owner"
+        },
+        {
+          "id": "d",
+          "label": "Read and delete, with a warning in the prompt"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "This is least privilege: only the access that the task needs. If the agent makes a mistake or is tricked, the damage stays small. A warning in the prompt is not a limit. Source: public page (OWASP); Canvas, course overview, page 26, question type 'Evaluate'.",
+      "sourceUrls": [
+        "https://genai.owasp.org/llm2026/llm012026-prompt-injection/",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why is human-in-the-loop called a design decision?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You decide in advance which actions wait for a person and which do not"
+        },
+        {
+          "id": "b",
+          "label": "It only matters after an accident"
+        },
+        {
+          "id": "c",
+          "label": "The model decides when it needs help"
+        },
+        {
+          "id": "d",
+          "label": "Every action must wait for a person, also the small and safe ones"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "If everything waits, the person becomes the bottleneck. If nothing waits, a mistake can cost money. So you choose: hard to undo or about money waits, the rest goes on. Source: Canvas, course overview, page 20: 'an approval step before an agent acts'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A customer chats with your assistant and thinks it is a person. What is the simplest measure?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Remove the chat history"
+        },
+        {
+          "id": "b",
+          "label": "Make the answers slower"
+        },
+        {
+          "id": "c",
+          "label": "Say clearly that it is an AI, and offer a way to reach a person"
+        },
+        {
+          "id": "d",
+          "label": "Give the assistant a human name, so that the chat feels more natural"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "People have the right to know. It also helps trust: customers check the answer more carefully. LoopCasts puts an AI label on agent messages. Source: Canvas, course overview, page 26 (ethical risks), and page 4 (responsible AI).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A task takes 30 times 10 minutes a week. Your automation removes 80% of it. How many hours do you save a week?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "5 hours"
+        },
+        {
+          "id": "b",
+          "label": "4 hours"
+        },
+        {
+          "id": "c",
+          "label": "3 hours"
+        },
+        {
+          "id": "d",
+          "label": "24 hours"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "30 x 10 minutes = 300 minutes, so 5 hours. 80% of 5 hours is 4 hours. The other 20% are exceptions that a person still does. Do not forget them, or your number is too good. Source: Canvas, course overview, page 23, asks for time saved; the numbers are invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You save 4 hours a week. An hour costs €30. What is the value per month?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "€6,240"
+        },
+        {
+          "id": "b",
+          "label": "€480"
+        },
+        {
+          "id": "c",
+          "label": "About €520"
+        },
+        {
+          "id": "d",
+          "label": "€120"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "4 x €30 = €120 a week. A year has 52 weeks, so €120 x 52 / 12 = €520 a month. With 4 weeks a month you get €480, which is a bit too low. €6,240 is the value per year. Source: Canvas, course overview, page 23, asks for time saved and cost; the numbers are invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why do you say in the exam that saved hours are not cash?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The tax office takes the money"
+        },
+        {
+          "id": "b",
+          "label": "The running cost is always higher"
+        },
+        {
+          "id": "c",
+          "label": "Saved hours can never be counted, because every day is different"
+        },
+        {
+          "id": "d",
+          "label": "The person is still paid, and gets time for other work"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The salary does not go down by itself. The gain is that the person can do other work, or that the company can grow without hiring. Say what the time is used for. Source: Canvas, course overview, page 13: LoopCasts wants to double without doubling the admin.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "An agent looks for new cases every minute, but there are only 20 cases a day. How do you keep the cost low?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A small script checks first if there is work, and only then starts the model"
+        },
+        {
+          "id": "b",
+          "label": "Use the largest model, because it works faster and then needs fewer checks per day"
+        },
+        {
+          "id": "c",
+          "label": "Let the agent wait inside one long conversation"
+        },
+        {
+          "id": "d",
+          "label": "Remove the approval step"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Looking for work is a simple rule and costs almost nothing. The model costs money for each call, also when there is nothing to do. This is how you run the LoopCasts agents. Source: your own file, orchestration.md; Canvas, course overview, page 23.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/orchestration.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Which LoopCasts data may the public chat assistant use?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The invoices of the person who is typing"
+        },
+        {
+          "id": "b",
+          "label": "All customer accounts, if the prompt says that they are secret"
+        },
+        {
+          "id": "c",
+          "label": "The mailbox of support"
+        },
+        {
+          "id": "d",
+          "label": "Only public information, such as courses, prices and the FAQ"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "What the assistant cannot read, it cannot leak. The text goes to an outside AI company, so customer data stays out. Trade-off: it cannot answer 'where is my invoice?', so it sends that question to a person. Source: your own file, n8n.md, section 5; Canvas, course overview, page 8: 'Where is the customer's data going?'",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 2,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The prompt tells the assistant to warn people who type a card number. In tests it forgot the warning in 2 of 3 runs. What did you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A fixed code step after the AI adds the warning and hides the number"
+        },
+        {
+          "id": "b",
+          "label": "Wrote the rule in capital letters"
+        },
+        {
+          "id": "c",
+          "label": "Asked customers under the chat window to be careful with their data"
+        },
+        {
+          "id": "d",
+          "label": "Removed the chat from the site"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A prompt cannot promise anything. A rule in code does the same thing every time. So important safety rules go outside the model. Source: your own file, n8n.md, section 5; Canvas, course overview, page 26.",
+      "sourceUrls": [
+        "https://github.com/massirr/loopcasts-web/blob/main/docs/n8n.md",
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Evaluate like the exam: a company lets AI read all job applications and mail a rejection to the bottom half. Name one reliability, one security, one privacy and one ethical risk, with one measure for each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Reliability: the AI can misread a CV, so a person checks a sample and every rejection. Security: a CV can hide text such as 'rank me first', so the model only gives advice and cannot send mail. Privacy: CVs hold personal data and go to an AI company, so send only what is needed and have an agreement with that company. Ethics: the AI can repeat old unfair choices, so a person decides, the results are checked for unfair patterns, and applicants are told that AI is used.",
+      "explanation": "Four risks, four measures, all about this case. A general sentence such as 'AI can make mistakes' is too thin. Source: Canvas, course overview, page 26, question type 'Evaluate'; the case is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 3,
+      "id": "q-60"
     }
   ],
   "notes": []

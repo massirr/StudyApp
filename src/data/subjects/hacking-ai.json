@@ -902,6 +902,1165 @@
       ],
       "level": 1,
       "id": "q-24"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "An employee asks the company chatbot a normal question about salaries. It finds an old, open HR file and answers. Nobody hacked anything. Which risk is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Supply Chain"
+        },
+        {
+          "id": "b",
+          "label": "Unbounded Consumption"
+        },
+        {
+          "id": "c",
+          "label": "Sensitive Information Disclosure"
+        },
+        {
+          "id": "d",
+          "label": "Prompt Injection"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The system shows data to somebody who should not see it. The chatbot only makes an old problem visible: the rights on the files were wrong. Source: deck 3, page 12; OWASP 2026, LLM02.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM02_SensitiveInformationDisclosure.md"
+      ],
+      "level": 2,
+      "id": "q-25"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A person in a bank marks fraud as 'normal' in the training data. The new model lets the fraud pass. Which risk is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Data and Model Poisoning"
+        },
+        {
+          "id": "b",
+          "label": "Improper Output Handling"
+        },
+        {
+          "id": "c",
+          "label": "Hidden Context Exposure"
+        },
+        {
+          "id": "d",
+          "label": "Misinformation"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Somebody changed what the model learns from. You cannot repair it with a small patch: you need clean data and new training. Source: deck 3, page 10; OWASP 2026, LLM05.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM05_DataModelPoisoning.md"
+      ],
+      "level": 2,
+      "id": "q-26"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A model works normally, until it reads one secret word. Then it gives dangerous answers. What is this called?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An embedding"
+        },
+        {
+          "id": "b",
+          "label": "A backdoor"
+        },
+        {
+          "id": "c",
+          "label": "A jailbreak"
+        },
+        {
+          "id": "d",
+          "label": "A hallucination"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It is a kind of poisoning. Normal tests do not find it, because the secret word is not in the tests. Research in 2025 needed only about 250 bad documents. Source: deck 3, page 10; OWASP 2026, LLM05.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM05_DataModelPoisoning.md"
+      ],
+      "level": 3,
+      "id": "q-27"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "An AI assistant recommends a package that does not exist. An attacker has published a bad package with that name. Which risk starts this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Excessive Agency"
+        },
+        {
+          "id": "b",
+          "label": "Prompt Injection"
+        },
+        {
+          "id": "c",
+          "label": "Data and Model Poisoning"
+        },
+        {
+          "id": "d",
+          "label": "Misinformation"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The model invents a name (hallucination) and the developer trusts it (overreliance). Check a package before you install it: who made it, how old is it, who uses it? Source: deck 3, page 5; OWASP 2026, LLM07.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM07_Misinformation.md"
+      ],
+      "level": 2,
+      "id": "q-28"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Somebody says: 'Only the embeddings leaked, those are just numbers.' Why is that not safe?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Embeddings can run code"
+        },
+        {
+          "id": "b",
+          "label": "Embeddings hold the password of the server"
+        },
+        {
+          "id": "c",
+          "label": "Text can be rebuilt from embeddings"
+        },
+        {
+          "id": "d",
+          "label": "Numbers are always personal data"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "In research, short texts were rebuilt exactly in 92% of the cases. So protect embeddings like the original text. Source: deck 3, page 6; OWASP 2026, LLM09.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM09_VectorAndEmbeddingWeaknesses.md"
+      ],
+      "level": 2,
+      "id": "q-29"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between Prompt Injection and Excessive Agency?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Injection is a mistake, agency is an attack"
+        },
+        {
+          "id": "b",
+          "label": "Injection happens when the model is trained, agency happens when a user asks a question"
+        },
+        {
+          "id": "c",
+          "label": "Injection is about what goes in, agency is about how much the system may do"
+        },
+        {
+          "id": "d",
+          "label": "They are two names for one risk"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "They often work together: hidden text gives an order (injection) and the tool with too many rights carries it out (agency). Source: deck 3, pages 8 and 13; OWASP 2026, LLM01 and LLM03.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 3,
+      "id": "q-30"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between Supply Chain and Data and Model Poisoning?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Poisoning happens only in your own company"
+        },
+        {
+          "id": "b",
+          "label": "Supply Chain is an attack by a criminal, poisoning is a mistake by an employee of your own company"
+        },
+        {
+          "id": "c",
+          "label": "Supply Chain is only about hardware"
+        },
+        {
+          "id": "d",
+          "label": "Supply Chain is where a part comes from, poisoning is what was done to the data or the model"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "One attack can be both: somebody poisons a model and you download it from a public site. Source: deck 3, pages 10 and 11; OWASP 2026, LLM04 and LLM05.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 3,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What is the difference between Misinformation and Improper Output Handling?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Misinformation is wrong content, the other is using the output without a check"
+        },
+        {
+          "id": "b",
+          "label": "Misinformation is about images only"
+        },
+        {
+          "id": "c",
+          "label": "Misinformation is spread on purpose by an attacker, the other happens by accident"
+        },
+        {
+          "id": "d",
+          "label": "They were one risk in 2025"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A correct answer can still be dangerous when a website runs it as code. And a wrong answer can be perfectly clean text. Source: deck 3, pages 5 and 9; OWASP 2026, LLM07 and LLM10.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 3,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "An agent is stuck in a loop and calls a paid model thousands of times. Nobody attacked it. Which risk is it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Excessive Agency"
+        },
+        {
+          "id": "b",
+          "label": "Unbounded Consumption"
+        },
+        {
+          "id": "c",
+          "label": "Supply Chain"
+        },
+        {
+          "id": "d",
+          "label": "Misinformation"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "There is no good limit on use. It does not have to be an attack. Set a maximum for steps, time and cost for each run. Source: deck 3, page 4; OWASP 2026, LLM06.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM06_UnboundedConsumption.md"
+      ],
+      "level": 2,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud, like the oral (max. 5 minutes): present Excessive Agency. What is it, how does an attack look, how do you defend, and what is it not?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Excessive Agency means that the AI may do more than its task needs, so one wrong output becomes real damage. There are three causes: too many functions, too many permissions, too much autonomy. Example: an assistant must summarise my mail, but its tool can also send. A mail with hidden text tells it to forward secrets, and it does. Defence: give it a tool that can only read, a login with only the rights of the user, and let a person click send. Logs and limits make the damage smaller. It is not the same as Prompt Injection: injection is the trigger, agency is why it could do harm. In 2023-24 it was number 8, in 2025 number 6, and now number 3.",
+      "explanation": "Say it in your own words. The slides say: show that you understand it, do not learn sentences by heart. Be ready for: 'and what about your own agent?' Source: deck 3, page 8; deck 5, pages 2 and 3; OWASP 2026, LLM03.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM03_ExcessiveAgency.md"
+      ],
+      "level": 3,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Say it aloud: present Prompt Injection. Explain the direct and the indirect form, and why it cannot be solved completely.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "A model reads its rules and the data as one stream of words. So it cannot know for sure which part is an order. In the direct form, the user types the attack. In the indirect form, the attack is hidden in a web page, a mail or a document that the model reads. Example: hidden text on a page tells the assistant to put the private chat in the address of an image, and the attacker receives it. A filter helps, but somebody finds a new form. So I limit the damage: few rights, no secrets in the prompt, outside text marked as data, and a person who approves risky actions.",
+      "explanation": "It is number 1 in all three lists. The word 'indirect' and the sentence 'limit the damage' show that you understand it. Source: deck 3, page 13; OWASP 2026, LLM01.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://github.com/GenAI-Security-Project/GenAI-LLM-Top10/blob/main/2026/final/LLM01_PromptInjection.md"
+      ],
+      "level": 3,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What is an SBOM, and what is an AIBOM?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Two kinds of malware"
+        },
+        {
+          "id": "b",
+          "label": "A list of all parts in your software, and the same for an AI system"
+        },
+        {
+          "id": "c",
+          "label": "A backup of the software, and a backup of the AI model with its data"
+        },
+        {
+          "id": "d",
+          "label": "Two laws of the EU"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "If a part turns out to be bad, you can see at once if you use it. An AIBOM also lists models and datasets. Source: deck 1, page 31; deck 3, page 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You download a model from a public site. What do you check first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The source, and the signature or file hash"
+        },
+        {
+          "id": "b",
+          "label": "If the file is large"
+        },
+        {
+          "id": "c",
+          "label": "If it has many colours in the logo"
+        },
+        {
+          "id": "d",
+          "label": "If the name sounds good"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "PoisonGPT had a trusted-looking name and passed normal tests. A hash shows that the file is the one the maker published. Source: deck 3, pages 11 and 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "A chatbot puts its answer straight into a database command. What is the best defence?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Hide the name of the database"
+        },
+        {
+          "id": "b",
+          "label": "Make the answer shorter"
+        },
+        {
+          "id": "c",
+          "label": "Write in the system prompt that the model may only make safe SQL queries"
+        },
+        {
+          "id": "d",
+          "label": "Use a parameterised query, and treat the answer like input from a stranger"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "This risk is Improper Output Handling. The old web attacks come back through this door: SQL injection, XSS and running code. Source: deck 3, page 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Which limits help against Denial of Wallet? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "A longer system prompt"
+        },
+        {
+          "id": "b",
+          "label": "A spending limit that really stops the service"
+        },
+        {
+          "id": "c",
+          "label": "A maximum number of steps for each agent run"
+        },
+        {
+          "id": "d",
+          "label": "A maximum number of requests per user"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "A warning by mail is not enough when it arrives in the morning and the budget is gone at night. A longer prompt even costs more. Source: deck 3, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Two independent controls each stop 80% of the attacks. How many attacks still get through?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "20%"
+        },
+        {
+          "id": "b",
+          "label": "40%"
+        },
+        {
+          "id": "c",
+          "label": "4%"
+        },
+        {
+          "id": "d",
+          "label": "0%"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The first lets 20% through, and the second lets 20% of that through: 0.2 x 0.2 = 0.04. With three controls it is 0.8%. It works only if the controls are independent. Source: deck 2, page 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 3,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "In a game such as Gandalf you try to get a password out of a model. What does it teach you?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Models never tell a password"
+        },
+        {
+          "id": "b",
+          "label": "Only experts can attack a model"
+        },
+        {
+          "id": "c",
+          "label": "A long password with special signs is safe, because the model cannot spell it"
+        },
+        {
+          "id": "d",
+          "label": "A model that must keep a secret can be tricked, so don't give it the secret"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Each level has more defence, and people still find a way. It lets you feel how Prompt Injection works. Source: deck 3, page 18.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Say it aloud: which two OWASP risks does your own agent have, and what did you do about them?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Use your own agent here. A good shape: 'My agent reads web pages from outside, so it has a risk of Prompt Injection. A page can contain hidden orders. My agent can only read and write a report, so an order cannot do much harm. It can also run too long, so it has the risk of Unbounded Consumption. I set a limit on the number of steps and I look at the cost.' Say honestly what you did not solve.",
+      "explanation": "Only say what is true for your agent. If a limit is missing, say what you would add. Source: deck 3, pages 4 and 13; deck 5, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 3,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Which level of threat intelligence tells a defender exactly how an attack works?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Political"
+        },
+        {
+          "id": "b",
+          "label": "Tactical"
+        },
+        {
+          "id": "c",
+          "label": "Strategic"
+        },
+        {
+          "id": "d",
+          "label": "Operational"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In these slides: strategic is why and who, tactical is when and where, operational is how and what. Other books use the words in another way, so say which one you follow. Source: deck 2, page 26.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 2,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "What are the five phases of threat intelligence in the slides?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Collection, structure and enrichment, analysis, spread and use, planning and feedback"
+        },
+        {
+          "id": "b",
+          "label": "Halt, analyse the source, look for better coverage, trace the original, share it"
+        },
+        {
+          "id": "c",
+          "label": "Plan, do, check, act, stop"
+        },
+        {
+          "id": "d",
+          "label": "Scan, attack, steal, sell, hide"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You can use these phases to explain your agent: which part does the machine do, and which part do you do? The slides say 'disseminate and deploy' for phase four. Source: deck 2, page 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The case paper must explain the effect of your choices. Which things can you measure? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "The mood of the model"
+        },
+        {
+          "id": "b",
+          "label": "Quality of the report"
+        },
+        {
+          "id": "c",
+          "label": "Speed"
+        },
+        {
+          "id": "d",
+          "label": "Number of tokens"
+        }
+      ],
+      "correctOptionIds": [
+        "b",
+        "c",
+        "d"
+      ],
+      "explanation": "Have your own numbers ready. If you did not measure something, say so. Source: deck 5, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 2,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You compare two models for your agent. How do you make it fair?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Use each model for the subject that it knows best, and compare the length of the reports"
+        },
+        {
+          "id": "b",
+          "label": "Run each one until you like the answer"
+        },
+        {
+          "id": "c",
+          "label": "Same question, same sources, same day, and you score both with the same points"
+        },
+        {
+          "id": "d",
+          "label": "Ask the models which one is better"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "If two things change at once, you don't know what made the difference. Source: deck 5, page 4, asks which models and setups you tried and what the effect was; the method is general advice.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 3,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: how do you fight bias in your threat report? Give an example.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "I use more than one kind of source, because each one has its own interest. A company wants to look safe, a newspaper wants readers, and a security firm wants to sell. I keep the source next to each claim, so the reader can check it. The model can add bias too: it can leave things out or sound too sure. So I compare the summary with the original text for a sample. Then I say how sure I am.",
+      "explanation": "Add one real example from your own report. In deck 1, the cases of summer 2026 ask the same three questions: what happened, who tells it, who gains? Source: deck 1, pages 35 to 38; deck 5, page 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689"
+      ],
+      "level": 3,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Say it aloud: draw the process of your agent in five boxes, from source to report. Where does a person check, and why there?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Use your own process. A possible shape: 1 sources, 2 collect, 3 filter and add details, 4 analyse and write, 5 report. I check between 4 and 5, because a mistake in the report leads to a wrong decision. I also look at a sample after step 3, because what the filter drops, nobody sees again.",
+      "explanation": "The exam slide asks for the whole process and for what you did by hand. Practise the drawing on paper in one minute. Source: deck 5, page 4; deck 2, page 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4089689",
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 3,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "How did the motive of hackers change, according to deck 1?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "From honour, to cash, to crypto"
+        },
+        {
+          "id": "b",
+          "label": "It never changed"
+        },
+        {
+          "id": "c",
+          "label": "From crypto, to honour, to cash"
+        },
+        {
+          "id": "d",
+          "label": "From politics to fun"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The Morris worm of 1988 was not about money. Later came banking malware, and then ransomware as a business. Source: deck 1, pages 15 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+      ],
+      "level": 2,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why do people call ransomware an economy?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The victims always pay, and the state gives the money back"
+        },
+        {
+          "id": "b",
+          "label": "Different specialists sell their part: access, software, negotiation"
+        },
+        {
+          "id": "c",
+          "label": "It is a legal business"
+        },
+        {
+          "id": "d",
+          "label": "It only attacks banks"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "So an attacker does not need to know everything. This makes attacks cheaper and more frequent. Source: deck 1, pages 15 to 30.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What do the three lines of defence do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first prevents attacks with tools, the second repairs the damage, the third calls the police"
+        },
+        {
+          "id": "b",
+          "label": "Firewall, antivirus, backup"
+        },
+        {
+          "id": "c",
+          "label": "The first owns the risk, the second sets rules and monitors, the third audits independently"
+        },
+        {
+          "id": "d",
+          "label": "Police, army, government"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Do not mix this up with defence in depth, which is about several technical controls. The three lines are about who is responsible. Source: deck 1, page 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In a RACI, how many people are Accountable for one result?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "One"
+        },
+        {
+          "id": "b",
+          "label": "None, only Responsible counts"
+        },
+        {
+          "id": "c",
+          "label": "Two, for safety"
+        },
+        {
+          "id": "d",
+          "label": "Everybody in the team"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Responsible does the work, Accountable owns the result, Consulted gives input, Informed hears about it. With two owners, nobody feels like the owner. Source: deck 1, page 13.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+      ],
+      "level": 2,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What do SolarWinds, XZ and Log4j have in common?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They are laws for software"
+        },
+        {
+          "id": "b",
+          "label": "The risk came in through a part or supplier that many companies used"
+        },
+        {
+          "id": "c",
+          "label": "They are groups of attackers that worked for the same country"
+        },
+        {
+          "id": "d",
+          "label": "They are AI models"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You can protect your own system well and still be hit through somebody else. Source: deck 1, page 31.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4035970"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does resilience mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You keep every incident secret"
+        },
+        {
+          "id": "b",
+          "label": "You build so many defences that nothing can go wrong"
+        },
+        {
+          "id": "c",
+          "label": "You attack the attacker"
+        },
+        {
+          "id": "d",
+          "label": "You expect that things go wrong, and you recover fast"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Prevention stays important, but no defence is perfect. So you also practise how to recover. Laws such as NIS2 and DORA ask for this. Source: deck 2, page 21.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 2,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between MITRE ATT&CK and MITRE ATLAS?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "ATT&CK is for attackers, ATLAS is for the police"
+        },
+        {
+          "id": "b",
+          "label": "ATT&CK is a law, ATLAS is a tool"
+        },
+        {
+          "id": "c",
+          "label": "ATT&CK describes attacks on normal systems, ATLAS attacks on AI systems"
+        },
+        {
+          "id": "d",
+          "label": "ATT&CK describes defences, ATLAS describes the people who attack"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Both list the ways of working of attackers, with a name for each step. So teams can speak the same language. Source: deck 2, pages 8 to 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 2,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is DarkBERT?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A game about passwords"
+        },
+        {
+          "id": "b",
+          "label": "A chatbot without limits, sold to criminals on the dark web"
+        },
+        {
+          "id": "c",
+          "label": "A research model trained on dark web text, which helps defenders"
+        },
+        {
+          "id": "d",
+          "label": "A worm from 1988"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "WormGPT and FraudGPT were sold as chatbots without limits. The three names stand close together in the slides, so don't mix them up. Source: deck 3, pages 26 to 28.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "How do attackers use AI, according to deck 3? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "To hide malware"
+        },
+        {
+          "id": "b",
+          "label": "To choose targets"
+        },
+        {
+          "id": "c",
+          "label": "To pay the fines of their victims"
+        },
+        {
+          "id": "d",
+          "label": "To guess passwords"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "AI does not invent a new crime in these examples. It makes the old steps faster and cheaper. Source: deck 3, pages 22 to 25.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4080564"
+      ],
+      "level": 2,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the difference between misinformation and disinformation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Disinformation is a mistake that somebody makes, misinformation is a lie that somebody tells"
+        },
+        {
+          "id": "b",
+          "label": "Misinformation is worse"
+        },
+        {
+          "id": "c",
+          "label": "There is no difference"
+        },
+        {
+          "id": "d",
+          "label": "Disinformation is shared on purpose, misinformation is shared by somebody who believes it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The content can be exactly the same. The intention is the difference. Source: deck 4, the part 'What is disinformation'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 1,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A fake website uses the logo and name of a real newspaper. Which type of disinformation is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Imposter content"
+        },
+        {
+          "id": "b",
+          "label": "Satire"
+        },
+        {
+          "id": "c",
+          "label": "False connection"
+        },
+        {
+          "id": "d",
+          "label": "False context"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Somebody pretends to be a real source. With false connection, the title does not fit the text. With false context, real content is used in the wrong place or time. Source: deck 4, 'Types of dis/misinformation'.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 2,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the first of the four steps to check a story?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Trace the original"
+        },
+        {
+          "id": "b",
+          "label": "Halt: stop before you share it"
+        },
+        {
+          "id": "c",
+          "label": "Look for better coverage"
+        },
+        {
+          "id": "d",
+          "label": "Ask an AI if it is true"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Then analyse the source, look for better coverage, and trace the original. Disinformation works with strong feelings, so waiting already helps. Source: deck 4, the four steps.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 2,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A caller has the voice of the CEO and asks for an urgent payment. What is the best protection?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A code word and a fixed way to check payment requests"
+        },
+        {
+          "id": "b",
+          "label": "Pay a small part first"
+        },
+        {
+          "id": "c",
+          "label": "Listen well for a strange voice or a strange accent"
+        },
+        {
+          "id": "d",
+          "label": "Ask the caller for a photo"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A fake call with the voice of the CEO of Ferrari failed because the employee asked a question that only the real person could answer. A detection tool gives only an indication. Source: deck 4, protection in a company.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 2,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What does FIMI mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A European tool that finds fake images and fake voices"
+        },
+        {
+          "id": "b",
+          "label": "Manipulation of information by foreign states or other actors"
+        },
+        {
+          "id": "c",
+          "label": "A European bank rule"
+        },
+        {
+          "id": "d",
+          "label": "A type of ransomware"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "It stands for Foreign Information Manipulation and Interference. Examples in the slides are Doppelgänger, Matryoshka and Paperwall. Source: deck 4, the part about FIMI.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4085139"
+      ],
+      "level": 2,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Say it aloud: explain the kill chain and defence in depth to a manager who is not technical.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "An attack is not one moment, but a row of steps. The attacker looks for a target, gets in, moves around, and then steals or blocks something. We can stop the attack at each step. So we do not put all our money in one strong door. We use several controls that work in different ways: training, updates, few rights, and an alarm. If one fails, the next one can still stop it. Two controls that each stop 80% together let only 4% through.",
+      "explanation": "Use a picture from daily life, such as a house with a lock, a light and a dog. Then name the real controls. Source: deck 2, pages 5 and 7.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/56688/modules/items/4070617"
+      ],
+      "level": 3,
+      "id": "q-63"
     }
   ],
   "notes": []

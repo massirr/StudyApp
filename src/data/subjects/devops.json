@@ -906,6 +906,39 @@
       ],
       "level": 1,
       "id": "q-20"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You delete one backend Pod. A few seconds later there is a new one. Why?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubectl keeps a backup of each Pod"
+        },
+        {
+          "id": "b",
+          "label": "A controller sees fewer Pods than you asked for and starts a new one"
+        },
+        {
+          "id": "c",
+          "label": "The Service starts a new Pod"
+        },
+        {
+          "id": "d",
+          "label": "Docker restarts the old container"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "This is desired state. You write how many Pods you want. The controller manager compares that with what really runs and fixes the difference. The new Pod has a new name. Sources: lecture 8, pages 11 and 18; TaskFlow task 14, Self-Healing.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "level": 1,
+      "id": "q-21"
     }
   ],
   "notes": []

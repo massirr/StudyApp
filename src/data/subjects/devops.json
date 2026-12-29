@@ -1353,6 +1353,39 @@
       },
       "level": 1,
       "id": "q-33"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The scan finds a problem in a package that your app does not use. It came with the base image. Why does the scan still fail?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The scan reads only your package.json"
+        },
+        {
+          "id": "b",
+          "label": "The scan looks at the whole image, not only at your own code"
+        },
+        {
+          "id": "c",
+          "label": "The scan is broken"
+        },
+        {
+          "id": "d",
+          "label": "The app is not running"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Everything in the image counts: the system packages and tools such as npm or pip too. So changing your own package list does not always help. Update the base image, or remove a tool that the app does not need when it runs. Source: lecture 11, page 8. See also lecture 6, page 38, about a small attack surface.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076616",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4060412"
+      ],
+      "level": 2,
+      "id": "q-34"
     }
   ],
   "notes": []

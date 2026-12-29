@@ -1101,6 +1101,43 @@
       ],
       "level": 2,
       "id": "q-26"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "A Pod shows CreateContainerConfigError. It uses this block. What is the most likely cause?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The app has a bug and stops"
+        },
+        {
+          "id": "b",
+          "label": "The Secret or the key does not exist in this namespace"
+        },
+        {
+          "id": "c",
+          "label": "The password is wrong"
+        },
+        {
+          "id": "d",
+          "label": "The image tag is wrong"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Kubernetes cannot build the settings of the container, so the container never starts. 'kubectl describe pod' names the missing Secret or key under Events. A wrong password is different: the app starts and then fails. Sources: lecture 9, pages 19 and 20; lecture 13, page 9 for describe and Events.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4090172"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "env:\n  - name: DB_PASSWORD\n    valueFrom:\n      secretKeyRef:\n        name: app-secrets\n        key: db-password"
+      },
+      "level": 2,
+      "id": "q-27"
     }
   ],
   "notes": []

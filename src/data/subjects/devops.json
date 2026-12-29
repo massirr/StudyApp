@@ -971,6 +971,40 @@
       ],
       "level": 1,
       "id": "q-22"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which parts run on every worker node? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "kubelet"
+        },
+        {
+          "id": "b",
+          "label": "kube-proxy"
+        },
+        {
+          "id": "c",
+          "label": "etcd"
+        },
+        {
+          "id": "d",
+          "label": "Container runtime"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "The kubelet, kube-proxy and the container runtime do the work on each node. etcd belongs to the control plane, with the API server, the scheduler and the controller manager. In a local cluster with one node, both groups are on the same node. Source: lecture 8, pages 10 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 2,
+      "id": "q-23"
     }
   ],
   "notes": []

@@ -1037,6 +1037,38 @@
       ],
       "level": 2,
       "id": "q-24"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "You change LOG_LEVEL in a ConfigMap and apply it. The Pods read it with envFrom, but still use the old value. What do you do?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Restart the Pods with kubectl rollout restart"
+        },
+        {
+          "id": "b",
+          "label": "Build a new image"
+        },
+        {
+          "id": "c",
+          "label": "Delete the namespace"
+        },
+        {
+          "id": "d",
+          "label": "Change the Service"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "A container gets its environment variables only when it starts. 'kubectl rollout restart deployment/backend' replaces the Pods, and the new ones read the new value. Check with 'kubectl exec deploy/backend -- env'. Source for ConfigMaps and envFrom: lecture 9, pages 17 and 18. The restart command is not on the slide.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-25"
     }
   ],
   "notes": []

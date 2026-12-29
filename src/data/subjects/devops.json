@@ -1005,6 +1005,38 @@
       ],
       "level": 2,
       "id": "q-23"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "TaskFlow runs in Kubernetes. The browser asks for /api/tasks. Which path does the request take?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Browser, backend Service, backend Pod, frontend Pod"
+        },
+        {
+          "id": "b",
+          "label": "Browser, database Service, backend Pod, frontend Pod"
+        },
+        {
+          "id": "c",
+          "label": "Browser, frontend Service, frontend Pod, backend Service, backend Pod, database Service, database Pod"
+        },
+        {
+          "id": "d",
+          "label": "Browser, backend Pod directly, because the browser knows its IP address"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Only the frontend can be reached from outside. The frontend Pod sends /api on to the backend Service by name. The backend Service is ClusterIP, so the browser cannot reach it directly. Source: TaskFlow task 14, architecture and task 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "level": 2,
+      "id": "q-24"
     }
   ],
   "notes": []

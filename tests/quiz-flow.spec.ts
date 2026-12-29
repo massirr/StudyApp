@@ -63,3 +63,38 @@ test('score screen shows after completing all topic questions', async ({ page })
     await expect(page.getByRole('button', { name: 'Retake Quiz' })).toBeVisible();
     await expect(page.getByRole('link', { name: 'Back to Dashboard' })).toBeVisible();
 });
+
+test('code questions are open before Level 1 is passed', async ({ page }) => {
+    await page.goto('/devops');
+    await page.locator('.topics-list a').first().click();
+    await page.getByRole('link', { name: /^Level 2: \d+ questions? with code$/ }).click();
+    await expect(page.getByRole('button', { name: 'Submit Answer' })).toBeVisible();
+    await expect(page.locator('pre code').first()).toBeVisible();
+});
+
+test('data saved with older questions is not reused', async ({ page }) => {
+    await page.goto('/devops');
+    await page.evaluate(() => {
+        localStorage.setItem('studyapp_quiz:devops:t-4:1', JSON.stringify({
+            index: 1, completedQuestionIds: ['old'], correctQuestionIds: ['old']
+        }));
+        localStorage.setItem('studyapp_progress', JSON.stringify({
+            version: 2,
+            subjects: { devops: {
+                completedTopicIds: ['t-4'], completedSubtopicIds: {}, completedDecks: { 't-4': 'old' }
+            } }
+        }));
+    });
+    await page.reload();
+    await expect(page.getByText('New questions', { exact: true })).toHaveCount(1);
+    await page.goto('/devops/quiz?topic=' + await page.evaluate(() =>
+        document.querySelectorAll('.topics-list h2 a')[3].getAttribute('href')!.split('/').pop()));
+    await expect(page.getByText(/Question 1 of/)).toBeVisible();
+
+    // Same questions: a reload resumes where the learner was.
+    await page.getByRole('radio').or(page.getByRole('checkbox')).first().check();
+    await page.getByRole('button', { name: 'Submit Answer' }).click();
+    await page.getByRole('button', { name: 'Next' }).click();
+    await page.reload();
+    await expect(page.getByText(/Question 2 of/)).toBeVisible();
+});

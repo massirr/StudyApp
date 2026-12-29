@@ -3,6 +3,7 @@ import { Subject } from '../../types/study';
 import { getAllQuestions, getCodeSnippetQuestionsForTopic, getQuestionsForTopic } from '../../data/subjects';
 import { useQuizState, scorePercent } from '../../hooks/useQuizState';
 import { useProgress } from '../../hooks/useProgress';
+import { deckHash } from '../../utils/deckVersion';
 import AnswerPicker from './AnswerPicker';
 import FeedbackPanel from './FeedbackPanel';
 import QuizHeader from './QuizHeader';
@@ -18,8 +19,8 @@ interface QuizPageProps {
 
 const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) => {
   const [showFeedback, setShowFeedback] = useState(false);
-  const { progress, markTopicComplete, markLevel2Unlocked, recordAttempt, latestFor } =
-    useProgress(subject.id);
+  const { progress, markTopicComplete, recordAttempt, latestFor } =
+    useProgress(subject);
 
   const quizTitle = `${subject.shortLabel} Quiz`;
   const dashboardHref = `/${subject.slug}`;
@@ -76,11 +77,7 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
     if (isComplete && topicSlug && topic) {
       setPreviousPercent(latestFor(topic.id)?.percent ?? null);
       markTopicComplete(topic.id);
-      const pct = scorePercent(correctCount, total);
-      recordAttempt(topic.id, correctCount, total);
-      if (level === 1 && pct >= 70) {
-        markLevel2Unlocked(topic.id);
-      }
+      recordAttempt(topic.id, correctCount, total, deckHash(questions));
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isComplete]);
@@ -126,7 +123,6 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
   if (isComplete && !showFeedback) {
     const pct = scorePercent(correctCount, total);
     const passed = pct >= 80;
-    const unlocksLevel2 = pct >= 70;
     const scoreMessage =
       pct >= 80
         ? 'Excellent — you passed!'
@@ -157,7 +153,7 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
           {topicSlug && (
             <p className={styles.attemptDelta}>
               {previousPercent === null
-                ? 'First attempt on this topic.'
+                ? 'First attempt on these questions.'
                 : pct > previousPercent
                 ? `+${pct - previousPercent}% since your last attempt (${previousPercent}%)`
                 : pct < previousPercent
@@ -172,18 +168,12 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
             <p className={styles.autoCompleteNote}>Topic marked as complete.</p>
           )}
           {showLevel2Cta && (
-            unlocksLevel2 ? (
-              <a
-                className={styles.level2Button}
-                href={`${dashboardHref}/quiz?topic=${topicSlug}&level=2`}
-              >
-                Try Level 2: Code Questions →
-              </a>
-            ) : (
-              <p className={styles.level2Hint}>
-                Score 70% or higher to unlock code questions.
-              </p>
-            )
+            <a
+              className={styles.level2Button}
+              href={`${dashboardHref}/quiz?topic=${topicSlug}&level=2`}
+            >
+              Try Level 2: Code Questions →
+            </a>
           )}
           <div className={styles.scoreActions}>
             <button className={styles.submitButton} onClick={handleRestart}>

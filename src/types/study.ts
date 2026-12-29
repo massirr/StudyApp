@@ -73,14 +73,15 @@ export interface QuizAttempt {
     correct: number;
     total: number;
     percent: number;
+    deck?: string; // deckHash of the questions; absent on older attempts
 }
 
 export interface SubjectProgress {
     completedTopicIds: string[];
     completedSubtopicIds: Record<string, string[]>;
     lastVisitedTopicSlug?: string;
-    // Topic ids whose Level 1 quiz was passed at >=70%, which unlocks Level 2.
-    level2UnlockedTopicIds?: string[];
+    // topicHash at the moment each topic was completed. Absent on older data.
+    completedDecks?: Record<string, string>;
     // Finished attempts per topic id, oldest first, capped at ATTEMPT_LIMIT.
     // Optional so existing v2 payloads stay valid without a migration.
     attempts?: Record<string, QuizAttempt[]>;

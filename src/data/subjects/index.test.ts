@@ -5,6 +5,8 @@ import {
   getAllQuestions,
   getQuestionsForTopic,
   getCodeSnippetQuestionsForTopic,
+  getQuestionCountForTopic,
+  formatQuestionCount,
 } from './index';
 
 describe('subject registry', () => {
@@ -39,5 +41,15 @@ describe('code-snippet tier split (D8)', () => {
   it('getCodeSnippetQuestionsForTopic returns only code questions for that topic', () => {
     const code = getCodeSnippetQuestionsForTopic(s, topicId);
     expect(code.every((q) => q.topicId === topicId && !!q.codeSnippet)).toBe(true);
+  });
+  it('topic counts add up to every stored question, code questions included', () => {
+    for (const subject of getSubjects()) {
+      const shown = subject.topics.reduce((n, t) => n + getQuestionCountForTopic(subject, t.id), 0);
+      expect(shown, subject.slug).toBe(subject.questions.length);
+    }
+  });
+  it('formats counts', () => {
+    expect(formatQuestionCount(1)).toBe('1 question');
+    expect(formatQuestionCount(4, 3)).toBe('4 questions, 3 with code');
   });
 });

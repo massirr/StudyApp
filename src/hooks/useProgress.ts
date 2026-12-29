@@ -1,5 +1,7 @@
 import { useContext } from 'react';
 import { ProgressContext } from '../context/ProgressContext';
+import { Subject, SubjectProgress } from '../types/study';
+import { isCompletionCurrent, isCurrentAttempt, topicHash } from '../utils/deckVersion';
 import {
     appendAttempt,
     bestAttempt,
@@ -9,51 +11,63 @@ import {
 } from '../utils/progressStorage';
 import { scorePercent } from './useQuizState';
 
-export const useProgress = (subjectId: string) => {
+export const useProgress = (subject: Subject) => {
+    const subjectId = subject.id;
     const ctx = useContext(ProgressContext);
     if (!ctx) {
         throw new Error('useProgress must be used within ProgressProvider');
     }
 
-    const progress = ctx.state.subjects[subjectId] ?? emptySubjectProgress();
+    const stored = ctx.state.subjects[subjectId] ?? emptySubjectProgress();
+    // A topic whose questions changed since it was completed is open again.
+    const progress: SubjectProgress = {
+        ...stored,
+        completedTopicIds: stored.completedTopicIds.filter((id) =>
+            isCompletionCurrent(subject, stored, id)
+        )
+    };
+    const complete = (p: SubjectProgress, topicId: string): SubjectProgress => ({
+        ...p,
+        completedTopicIds: [...new Set([...p.completedTopicIds, topicId])],
+        completedDecks: { ...p.completedDecks, [topicId]: topicHash(subject, topicId) }
+    });
+    const attemptsFor = (topicId: string) => readAttempts(stored, topicId);
+    const currentAttemptsFor = (topicId: string) =>
+        attemptsFor(topicId).filter((a) => isCurrentAttempt(subject, topicId, a));
 
     return {
         progress,
-        toggleTopicComplete: (topicId: string) =>
-            ctx.updateSubject(subjectId, (p) => ({
-                ...p,
-                completedTopicIds: p.completedTopicIds.includes(topicId)
-                    ? p.completedTopicIds.filter((id) => id !== topicId)
-                    : [...p.completedTopicIds, topicId]
-            })),
+        hasNewQuestions: (topicId: string) =>
+            stored.completedTopicIds.includes(topicId) &&
+            !progress.completedTopicIds.includes(topicId),
+        toggleTopicComplete: (topicId: string) => {
+            const isComplete = progress.completedTopicIds.includes(topicId);
+            ctx.updateSubject(subjectId, (p) =>
+                isComplete
+                    ? { ...p, completedTopicIds: p.completedTopicIds.filter((id) => id !== topicId) }
+                    : complete(p, topicId)
+            );
+        },
         markTopicComplete: (topicId: string) =>
-            ctx.updateSubject(subjectId, (p) =>
-                p.completedTopicIds.includes(topicId)
-                    ? p
-                    : { ...p, completedTopicIds: [...p.completedTopicIds, topicId] }
-            ),
-        markLevel2Unlocked: (topicId: string) =>
-            ctx.updateSubject(subjectId, (p) =>
-                (p.level2UnlockedTopicIds ?? []).includes(topicId)
-                    ? p
-                    : { ...p, level2UnlockedTopicIds: [...(p.level2UnlockedTopicIds ?? []), topicId] }
-            ),
+            ctx.updateSubject(subjectId, (p) => complete(p, topicId)),
         setLastVisitedTopic: (slug: string) =>
             ctx.updateSubject(subjectId, (p) =>
                 p.lastVisitedTopicSlug === slug ? p : { ...p, lastVisitedTopicSlug: slug }
             ),
-        recordAttempt: (topicId: string, correct: number, total: number) =>
+        recordAttempt: (topicId: string, correct: number, total: number, deck: string) =>
             ctx.updateSubject(subjectId, (p) =>
                 appendAttempt(p, topicId, {
                     finishedAt: new Date().toISOString(),
                     correct,
                     total,
-                    percent: scorePercent(correct, total)
+                    percent: scorePercent(correct, total),
+                    deck
                 })
             ),
-        attemptsFor: (topicId: string) => readAttempts(progress, topicId),
-        bestFor: (topicId: string) => bestAttempt(readAttempts(progress, topicId)),
-        latestFor: (topicId: string) => latestAttempt(readAttempts(progress, topicId)),
+        attemptsFor,
+        currentAttemptsFor,
+        bestFor: (topicId: string) => bestAttempt(currentAttemptsFor(topicId)),
+        latestFor: (topicId: string) => latestAttempt(currentAttemptsFor(topicId)),
         resetProgress: ctx.resetProgress
     };
 };

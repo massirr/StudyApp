@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { getCodeSnippetQuestionsForTopic, getContentNotesForTopic, getQuestionCountForTopic, getSourceByUrl } from '../data/subjects';
+import { formatQuestionCount, getCodeSnippetQuestionsForTopic, getContentNotesForTopic, getQuestionCountForTopic, getSourceByUrl } from '../data/subjects';
 import { Subject, Topic } from '../types/study';
 import { useProgress } from '../hooks/useProgress';
 import { bestAttempt, latestAttempt } from '../utils/progressStorage';
@@ -10,16 +10,17 @@ interface TopicPageProps {
 }
 
 const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
-    const { progress, setLastVisitedTopic, attemptsFor } = useProgress(subject.id);
+    const { setLastVisitedTopic, attemptsFor, currentAttemptsFor } = useProgress(subject);
     const notes = getContentNotesForTopic(subject, topic.id);
     const questionCount = getQuestionCountForTopic(subject, topic.id);
     const level2Count = getCodeSnippetQuestionsForTopic(subject, topic.id).length;
-    const level2Unlocked = (progress.level2UnlockedTopicIds ?? []).includes(topic.id);
+    const level1Count = questionCount - level2Count;
     // Derive from the list already in hand — bestFor/latestFor would each re-read
     // and re-validate the same stored array.
     const attempts = attemptsFor(topic.id);
-    const best = bestAttempt(attempts);
-    const latest = latestAttempt(attempts);
+    const currentAttempts = currentAttemptsFor(topic.id);
+    const best = bestAttempt(currentAttempts);
+    const latest = latestAttempt(currentAttempts);
 
     useEffect(() => {
         setLastVisitedTopic(topic.slug);
@@ -86,11 +87,11 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
                     <h2>Your attempts</h2>
                     <div className="attempt-summary">
                         <div className="attempt-stat">
-                            <span className="attempt-stat-value">{best?.percent ?? 0}%</span>
+                            <span className="attempt-stat-value">{best ? `${best.percent}%` : '-'}</span>
                             <span className="attempt-stat-label">Best</span>
                         </div>
                         <div className="attempt-stat">
-                            <span className="attempt-stat-value">{latest?.percent ?? 0}%</span>
+                            <span className="attempt-stat-value">{latest ? `${latest.percent}%` : '-'}</span>
                             <span className="attempt-stat-label">Latest</span>
                         </div>
                         <div className="attempt-stat">
@@ -111,6 +112,7 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
                                 </span>
                                 <span className="attempt-score">
                                     {a.correct}/{a.total} · {a.percent}%
+                                    {!currentAttempts.includes(a) && ' · older questions'}
                                 </span>
                             </li>
                         ))}
@@ -121,29 +123,28 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
             <section className="topic-section">
                 <h2>Knowledge Check</h2>
                 <p>Use the quiz to validate your understanding for this topic.</p>
-                <p>
-                    This topic will have {questionCount} {questionCount === 1 ? 'question' : 'questions'}.
-                </p>
-                <a
-                    className="primary-button"
-                    href={`/${subject.slug}/quiz?topic=${encodeURIComponent(topic.slug)}`}
-                >
-                    {level2Count > 0 ? 'Open Level 1 Quiz' : 'Open Quiz'}
-                </a>
-
+                <p>This topic has {formatQuestionCount(questionCount, level2Count)}.</p>
+                {level1Count > 0 && (
+                    <p>
+                        <a
+                            className="primary-button"
+                            href={`/${subject.slug}/quiz?topic=${encodeURIComponent(topic.slug)}`}
+                        >
+                            {level2Count > 0
+                                ? `Level 1: ${formatQuestionCount(level1Count)}`
+                                : 'Open Quiz'}
+                        </a>
+                    </p>
+                )}
                 {level2Count > 0 && (
-                    level2Unlocked ? (
-                        <p>
-                            <a
-                                className="primary-button"
-                                href={`/${subject.slug}/quiz?topic=${encodeURIComponent(topic.slug)}&level=2`}
-                            >
-                                Open Level 2: Code Questions
-                            </a>
-                        </p>
-                    ) : (
-                        <p>Score 70% or higher on the Level 1 quiz to unlock Level 2 code questions.</p>
-                    )
+                    <p>
+                        <a
+                            className="primary-button"
+                            href={`/${subject.slug}/quiz?topic=${encodeURIComponent(topic.slug)}&level=2`}
+                        >
+                            Level 2: {formatQuestionCount(level2Count)} with code
+                        </a>
+                    </p>
                 )}
             </section>
         </section>

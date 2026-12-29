@@ -1,5 +1,5 @@
 import React from 'react';
-import { getSubjects } from '../data/subjects';
+import { formatQuestionCount, getSubjects } from '../data/subjects';
 
 const SubjectPickerPage: React.FC = () => {
     const subjects = getSubjects();
@@ -14,6 +14,7 @@ const SubjectPickerPage: React.FC = () => {
                             <span className="subject-picker-label">{s.shortLabel}</span>
                             <span className="subject-picker-name">{s.name}</span>
                             <span className="subject-picker-tagline">{s.tagline}</span>
+                            <span className="topic-count">{formatQuestionCount(s.questions.length)}</span>
                         </a>
                     </li>
                 ))}

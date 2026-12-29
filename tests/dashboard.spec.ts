@@ -7,7 +7,7 @@ test('dashboard loads correctly', async ({ page }) => {
   await page.waitForSelector('.topics-list', { timeout: 10000 });
   await expect(page).toHaveTitle('StudyApp');
   await expect(page.locator('.topics-list')).toBeVisible();
-  await expect(page.getByText(/This topic will have \d+ questions?\./).first()).toBeVisible();
+  await expect(page.getByText(/^\d+ questions?(, \d+ with code)?$/).first()).toBeVisible();
   page.on('console', msg => {
     if (msg.type() === 'error') {
       consoleErrors.push(msg.text());

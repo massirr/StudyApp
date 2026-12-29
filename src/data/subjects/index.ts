@@ -26,8 +26,13 @@ export const getQuestionsForTopic = (subject: Subject, topicId: string) =>
 export const getCodeSnippetQuestionsForTopic = (subject: Subject, topicId: string) =>
   subject.questions.filter((q) => q.topicId === topicId && !!q.codeSnippet);
 
+// Counts shown to the learner cover both tiers, so they match what is stored.
 export const getQuestionCountForTopic = (subject: Subject, topicId: string) =>
-  getQuestionsForTopic(subject, topicId).length;
+  subject.questions.filter((q) => q.topicId === topicId).length;
+
+/** "1 question" / "35 questions" / "4 questions, 3 with code" */
+export const formatQuestionCount = (total: number, withCode = 0): string =>
+  `${total} ${total === 1 ? 'question' : 'questions'}${withCode > 0 ? `, ${withCode} with code` : ''}`;
 
 export const getAllQuestions = (subject: Subject) =>
   subject.questions.filter((q) => !q.codeSnippet);

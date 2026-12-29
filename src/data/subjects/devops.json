@@ -1212,6 +1212,38 @@
       },
       "level": 1,
       "id": "q-29"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In Compose, a container reads a file from a folder on your laptop. How do you give the same small file to a Pod?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Kubernetes copies the folder of your laptop by itself"
+        },
+        {
+          "id": "b",
+          "label": "Put the file in a ConfigMap and mount it as a volume"
+        },
+        {
+          "id": "c",
+          "label": "Write the path of the laptop in the Service"
+        },
+        {
+          "id": "d",
+          "label": "Use an emptyDir volume, it already has the file"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The cluster does not know the folder in your project. With a ConfigMap as volume, each key becomes a file in the mount folder. An emptyDir starts empty. For a secret file, use a Secret. Source: lecture 9, pages 26 to 28.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "level": 2,
+      "id": "q-30"
     }
   ],
   "notes": []

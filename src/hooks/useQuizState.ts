@@ -1,5 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { QuizQuestion } from '../types/quiz';
+import { deckHash } from '../utils/deckVersion';
 
 const isSelectionCorrect = (
     selectedOptionIds: string[],
@@ -81,17 +82,19 @@ export interface PersistedQuizState {
     index: number;
     completedQuestionIds: string[];
     correctQuestionIds: string[];
+    deck: string;
 }
 
 // ponytail: stores position + answered/correct question ids so a resumed quiz
-// survives a tab close. Question ids (not indices) keep it valid if the data
-// is later reordered; the resume `index` is best-effort if questions change.
+// survives a tab close. `deck` ties it to the exact questions it was saved with:
+// if they changed since, the entry is ignored and the quiz starts fresh.
 // Pure + exported so the parse/validation is unit-testable without a DOM.
-export const parsePersistedQuizState = (raw: string | null): PersistedQuizState | null => {
+export const parsePersistedQuizState = (raw: string | null, deck: string): PersistedQuizState | null => {
     if (!raw) return null;
     try {
         const p = JSON.parse(raw) as Partial<PersistedQuizState>;
         if (
+            p.deck === deck &&
             typeof p.index === 'number' &&
             Array.isArray(p.completedQuestionIds) &&
             Array.isArray(p.correctQuestionIds)
@@ -99,7 +102,8 @@ export const parsePersistedQuizState = (raw: string | null): PersistedQuizState 
             return {
                 index: p.index,
                 completedQuestionIds: p.completedQuestionIds,
-                correctQuestionIds: p.correctQuestionIds
+                correctQuestionIds: p.correctQuestionIds,
+                deck
             };
         }
     } catch {
@@ -108,11 +112,12 @@ export const parsePersistedQuizState = (raw: string | null): PersistedQuizState 
     return null;
 };
 
-const loadPersistedQuizState = (key?: string): PersistedQuizState | null =>
-    key ? parsePersistedQuizState(localStorage.getItem(key)) : null;
+const loadPersistedQuizState = (deck: string, key?: string): PersistedQuizState | null =>
+    key ? parsePersistedQuizState(localStorage.getItem(key), deck) : null;
 
 export const useQuizState = (questions: QuizQuestion[], persistKey?: string) => {
-    const [restored] = useState(() => loadPersistedQuizState(persistKey));
+    const deck = useMemo(() => deckHash(questions), [questions]);
+    const [restored] = useState(() => loadPersistedQuizState(deck, persistKey));
     const [index, setIndex] = useState(restored?.index ?? 0);
     const [selectedOptionIds, setSelectedOptionIds] = useState<string[]>([]);
     const [answerText, setAnswerText] = useState('');
@@ -136,9 +141,9 @@ export const useQuizState = (questions: QuizQuestion[], persistKey?: string) => 
         }
         localStorage.setItem(
             persistKey,
-            JSON.stringify({ index, completedQuestionIds, correctQuestionIds })
+            JSON.stringify({ index, completedQuestionIds, correctQuestionIds, deck })
         );
-    }, [persistKey, index, completedQuestionIds, correctQuestionIds, finished]);
+    }, [persistKey, deck, index, completedQuestionIds, correctQuestionIds, finished]);
 
     const currentQuestion = questions[index];
 

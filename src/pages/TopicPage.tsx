@@ -10,7 +10,7 @@ interface TopicPageProps {
 }
 
 const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
-    const { setLastVisitedTopic, attemptsFor } = useProgress(subject.id);
+    const { setLastVisitedTopic, attemptsFor, currentAttemptsFor } = useProgress(subject);
     const notes = getContentNotesForTopic(subject, topic.id);
     const questionCount = getQuestionCountForTopic(subject, topic.id);
     const level2Count = getCodeSnippetQuestionsForTopic(subject, topic.id).length;
@@ -18,8 +18,9 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
     // Derive from the list already in hand — bestFor/latestFor would each re-read
     // and re-validate the same stored array.
     const attempts = attemptsFor(topic.id);
-    const best = bestAttempt(attempts);
-    const latest = latestAttempt(attempts);
+    const currentAttempts = currentAttemptsFor(topic.id);
+    const best = bestAttempt(currentAttempts);
+    const latest = latestAttempt(currentAttempts);
 
     useEffect(() => {
         setLastVisitedTopic(topic.slug);
@@ -86,11 +87,11 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
                     <h2>Your attempts</h2>
                     <div className="attempt-summary">
                         <div className="attempt-stat">
-                            <span className="attempt-stat-value">{best?.percent ?? 0}%</span>
+                            <span className="attempt-stat-value">{best ? `${best.percent}%` : '-'}</span>
                             <span className="attempt-stat-label">Best</span>
                         </div>
                         <div className="attempt-stat">
-                            <span className="attempt-stat-value">{latest?.percent ?? 0}%</span>
+                            <span className="attempt-stat-value">{latest ? `${latest.percent}%` : '-'}</span>
                             <span className="attempt-stat-label">Latest</span>
                         </div>
                         <div className="attempt-stat">
@@ -111,6 +112,7 @@ const TopicPage: React.FC<TopicPageProps> = ({ subject, topic }) => {
                                 </span>
                                 <span className="attempt-score">
                                     {a.correct}/{a.total} · {a.percent}%
+                                    {!currentAttempts.includes(a) && ' · older questions'}
                                 </span>
                             </li>
                         ))}

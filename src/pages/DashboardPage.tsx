@@ -10,7 +10,8 @@ interface DashboardPageProps {
 }
 
 const DashboardPage: React.FC<DashboardPageProps> = ({ subject }) => {
-    const { progress, toggleTopicComplete, resetProgress, bestFor } = useProgress(subject.id);
+    const { progress, toggleTopicComplete, resetProgress, bestFor, hasNewQuestions } =
+        useProgress(subject);
 
     const completedCount = progress.completedTopicIds.length;
     const totalCount = subject.topics.length;
@@ -81,7 +82,11 @@ const DashboardPage: React.FC<DashboardPageProps> = ({ subject }) => {
                                     </span>
                                 )}
                                 <span className={completed ? 'pill completed' : 'pill pending'}>
-                                    {completed ? 'Completed' : 'In Progress'}
+                                    {completed
+                                        ? 'Completed'
+                                        : hasNewQuestions(topic.id)
+                                        ? 'New questions'
+                                        : 'In Progress'}
                                 </span>
                                 <button
                                     type="button"

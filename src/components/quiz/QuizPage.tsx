@@ -3,6 +3,7 @@ import { Subject } from '../../types/study';
 import { getAllQuestions, getCodeSnippetQuestionsForTopic, getQuestionsForTopic } from '../../data/subjects';
 import { useQuizState, scorePercent } from '../../hooks/useQuizState';
 import { useProgress } from '../../hooks/useProgress';
+import { deckHash } from '../../utils/deckVersion';
 import AnswerPicker from './AnswerPicker';
 import FeedbackPanel from './FeedbackPanel';
 import QuizHeader from './QuizHeader';
@@ -19,7 +20,7 @@ interface QuizPageProps {
 const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) => {
   const [showFeedback, setShowFeedback] = useState(false);
   const { progress, markTopicComplete, recordAttempt, latestFor } =
-    useProgress(subject.id);
+    useProgress(subject);
 
   const quizTitle = `${subject.shortLabel} Quiz`;
   const dashboardHref = `/${subject.slug}`;
@@ -76,7 +77,7 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
     if (isComplete && topicSlug && topic) {
       setPreviousPercent(latestFor(topic.id)?.percent ?? null);
       markTopicComplete(topic.id);
-      recordAttempt(topic.id, correctCount, total);
+      recordAttempt(topic.id, correctCount, total, deckHash(questions));
     }
   // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [isComplete]);
@@ -152,7 +153,7 @@ const QuizPage: React.FC<QuizPageProps> = ({ subject, topicSlug, level = 1 }) =>
           {topicSlug && (
             <p className={styles.attemptDelta}>
               {previousPercent === null
-                ? 'First attempt on this topic.'
+                ? 'First attempt on these questions.'
                 : pct > previousPercent
                 ? `+${pct - previousPercent}% since your last attempt (${previousPercent}%)`
                 : pct < previousPercent

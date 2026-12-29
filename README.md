@@ -9,7 +9,7 @@ A frontend-only study application for certification-exam prep. Study by topic, t
 ## Features
 
 - **Multiple subjects** — pick a subject on the landing page; each has its own topics, quizzes, sources, and notes (`src/data/subjects/<slug>.json`)
-- **Two-level quiz system** — Level 1 (conceptual MCQs) unlocks Level 2 (code-snippet questions) at 70%+
+- **Two-level quiz system** — Level 1 (conceptual MCQs) and Level 2 (code-snippet questions), both open from the start
 - **Progress tracking** — per-subject, persisted to browser `localStorage`, no sign-up needed
 - **Smart resume** — picks up where you left off, or jumps to the first incomplete topic
 - **Grounded source links** — every quiz explanation links its source; a subject can enforce a `microsoft-only` source policy (DP-750 does)

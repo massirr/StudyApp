@@ -178,14 +178,6 @@
   box-shadow: 9px 9px 0 rgba(230, 190, 144, 1);
 }
 
-.level2Hint {
-  margin: 0.25rem 0 0;
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: rgba(7, 7, 7, 0.55);
-  font-style: italic;
-}
-
 .scoreActions {
   display: flex;
   gap: 12px;

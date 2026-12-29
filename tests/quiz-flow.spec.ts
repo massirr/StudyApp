@@ -63,3 +63,11 @@ test('score screen shows after completing all topic questions', async ({ page })
     await expect(page.getByRole('button', { name: 'Retake Quiz' })).toBeVisible();
     await expect(page.getByRole('link', { name: 'Back to Dashboard' })).toBeVisible();
 });
+
+test('code questions are open before Level 1 is passed', async ({ page }) => {
+    await page.goto('/devops');
+    await page.locator('.topics-list a').first().click();
+    await page.getByRole('link', { name: /^Level 2: \d+ questions? with code$/ }).click();
+    await expect(page.getByRole('button', { name: 'Submit Answer' })).toBeVisible();
+    await expect(page.locator('pre code').first()).toBeVisible();
+});

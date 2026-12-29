@@ -1,6 +1,6 @@
 import React from 'react';
 import { Subject } from '../types/study';
-import { getQuestionCountForTopic } from '../data/subjects';
+import { formatQuestionCount, getCodeSnippetQuestionsForTopic, getQuestionCountForTopic } from '../data/subjects';
 import { useProgress } from '../hooks/useProgress';
 import { getResumeTopicSlug } from '../utils/resumeTopic';
 import { PixelLogo } from '../components/common/PixelLogo';
@@ -28,6 +28,7 @@ const DashboardPage: React.FC<DashboardPageProps> = ({ subject }) => {
             <header>
                 <PixelLogo text={subject.shortLabel} />
                 <p className="dashboard-subtitle">{subject.tagline}</p>
+                <p className="topic-count">{formatQuestionCount(subject.questions.length)} in total</p>
             </header>
 
             <div className="dashboard-stats" role="status" aria-live="polite">
@@ -62,6 +63,7 @@ const DashboardPage: React.FC<DashboardPageProps> = ({ subject }) => {
                 {subject.topics.map((topic) => {
                     const completed = progress.completedTopicIds.includes(topic.id);
                     const questionCount = getQuestionCountForTopic(subject, topic.id);
+                    const codeCount = getCodeSnippetQuestionsForTopic(subject, topic.id).length;
                     const best = bestFor(topic.id);
                     return (
                         <li key={topic.id} className="topic-card">
@@ -72,7 +74,7 @@ const DashboardPage: React.FC<DashboardPageProps> = ({ subject }) => {
                                 <p className="topic-summary">{topic.summary}</p>
                             </div>
                             <div className="topic-controls">
-                                <span className="topic-count">{questionCount} Q</span>
+                                <span className="topic-count">{formatQuestionCount(questionCount, codeCount)}</span>
                                 {best && (
                                     <span className="pill best-score" title="Best score so far">
                                         Best {best.percent}%

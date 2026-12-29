@@ -980,6 +980,1873 @@
       ],
       "level": 1,
       "id": "q-23"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "In the book, who are the 'divers' and the 'runners'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Divers make decisions, runners make charts"
+        },
+        {
+          "id": "b",
+          "label": "Divers are managers, runners are customers"
+        },
+        {
+          "id": "c",
+          "label": "Divers want a fast result, runners first study all the details"
+        },
+        {
+          "id": "d",
+          "label": "Divers jump into the data, runners want a fast result and skip it"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Divers are often analysts, runners are often managers. A good decision needs both, so the person who decides must take part in the analysis. Source: book, introduction, p. 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 1,
+      "id": "q-24"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "You have two car fleets. Fleet A goes from 10 to 20 miles per gallon. Fleet B goes from 20 to 50. All cars drive the same distance. Where do you save the most fuel?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Both the same"
+        },
+        {
+          "id": "b",
+          "label": "Fleet B"
+        },
+        {
+          "id": "c",
+          "label": "Fleet A"
+        },
+        {
+          "id": "d",
+          "label": "You cannot know"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Over 10,000 miles, a car in A goes from 1,000 to 500 gallons, so 500 saved. A car in B goes from 500 to 200, so 300 saved. The number you are given can point you to the wrong choice. Source: book, introduction.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-25"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A manager says: 'We have a lot of data. Let's see what we can do with it.' Which way of working is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Data-driven"
+        },
+        {
+          "id": "b",
+          "label": "Decision-driven"
+        },
+        {
+          "id": "c",
+          "label": "Preference-driven"
+        },
+        {
+          "id": "d",
+          "label": "Customer-driven"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "You start from the data that is there and look for a use. Decision-driven starts with the options you can choose from. Source: book, chapter 1, p. 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-26"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "AstraZeneca's vaccine scored 70%. Then the company showed 90% for one small group of only 33 cases. Which thinking trap is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The question is counterfactual"
+        },
+        {
+          "id": "b",
+          "label": "Your preference drives the analysis"
+        },
+        {
+          "id": "c",
+          "label": "There is too much data"
+        },
+        {
+          "id": "d",
+          "label": "The analysis is too precise"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "They cut the results into pieces until one looked very good. The antidote is to put several options on the table before you look at the data. Source: book, chapter 1.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-27"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "What is bounded awareness?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "You remember bad news better"
+        },
+        {
+          "id": "b",
+          "label": "You only see the few options that you already know"
+        },
+        {
+          "id": "c",
+          "label": "You know exactly how much you do not know yet"
+        },
+        {
+          "id": "d",
+          "label": "You trust a famous person"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "So look wide first, and talk to people from other departments. After that you make the list shorter. Source: book, chapter 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-28"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "A car maker wanted customers to be happier with the sound system. Better speakers were expensive. What did they find by asking others?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Less engine noise also makes the sound better"
+        },
+        {
+          "id": "b",
+          "label": "A longer warranty was enough to make them happy"
+        },
+        {
+          "id": "c",
+          "label": "Cheaper speakers were better"
+        },
+        {
+          "id": "d",
+          "label": "Customers did not listen to music"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The solution came from the engine team, not from the audio data. It shows why you look for options outside your own department. Source: book, chapter 2.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-29"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "'Which customers will probably leave next month?' What kind of question is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fuzzy: it cannot be answered"
+        },
+        {
+          "id": "b",
+          "label": "Counterfactual: you need an experiment"
+        },
+        {
+          "id": "c",
+          "label": "Factual: a prediction is enough"
+        },
+        {
+          "id": "d",
+          "label": "Not a question for data"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A factual question asks what is, or what will probably happen. 'Does a discount make them stay?' is counterfactual, because it asks what changes when you act. Source: book, chapter 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-30"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "'How can we improve our margins?' What does the book call this question, and what do you do first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Fussy: answer with one number"
+        },
+        {
+          "id": "b",
+          "label": "Counterfactual: do an A/B test at once"
+        },
+        {
+          "id": "c",
+          "label": "Factual: look it up"
+        },
+        {
+          "id": "d",
+          "label": "Fuzzy: make it precise first"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "It is too vague for data. Better: 'If we raise the price of product X by 5%, how much does the margin change?' Source: book, chapter 3.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 1,
+      "id": "q-31"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "HP Instant Ink gave a reward to the customers with the highest risk of leaving. What happened in the experiment?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "They bought more ink than before"
+        },
+        {
+          "id": "b",
+          "label": "They bought a new printer"
+        },
+        {
+          "id": "c",
+          "label": "They all stayed"
+        },
+        {
+          "id": "d",
+          "label": "Those customers left more, not less"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Perhaps the message reminded them of their subscription. So target the people that your action changes the most (lift), not those with the highest risk. Source: book, chapter 3; the 'perhaps' is my explanation.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-32"
+    },
+    {
+      "topicId": "t-5",
+      "prompt": "Open question: a gym manager says: 'We have three years of visitor data. Let's see what is in it.' What goes wrong, and what would you do?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "This is data-driven: it starts from the data that is there. First I name the decision: how do we keep more members? Then I list options that the gym controls, such as a cheaper plan, group lessons or a personal call. Then I ask a precise question: which option keeps the most members? Only then I choose the data, perhaps an experiment with random groups. The answer is a range, not one exact number.",
+      "explanation": "Use the four words of the course in order: decision, question, data, answer. Hans asked for the same order in his feedback on the assignment: options first, then questions about the options. Source: book, chapters 1 to 3; the case is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-33"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "The 'London Whale' cost a bank about 6 billion dollars. Which mistake helped to cause it?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A wrong password"
+        },
+        {
+          "id": "b",
+          "label": "A computer virus"
+        },
+        {
+          "id": "c",
+          "label": "A formula mistake in Excel"
+        },
+        {
+          "id": "d",
+          "label": "A chart without a title"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The lesson of the chapter: do not believe data or a model as it is. Look at how the number was made. Source: book, chapter 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-34"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Managers saw a correlation about restaurant ads. With '12,000 restaurants' two thirds trusted it more than an experiment. With 600, only a quarter did. What is this trap?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Compression"
+        },
+        {
+          "id": "b",
+          "label": "The Big Data fallacy"
+        },
+        {
+          "id": "c",
+          "label": "Simpson's paradox"
+        },
+        {
+          "id": "d",
+          "label": "Bounded awareness"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "More data does not turn a correlation into a cause. If advertising restaurants were already more popular, they still are in a larger file. Source: book, chapter 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-35"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Why are the 'A/B tests' for ads on Meta not a fair experiment?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The test takes too long"
+        },
+        {
+          "id": "b",
+          "label": "Meta shows both ads to the same people, so nobody can choose between them"
+        },
+        {
+          "id": "c",
+          "label": "People do not click on ads"
+        },
+        {
+          "id": "d",
+          "label": "The algorithm chooses who sees each ad, so the groups are not random"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "One ad may go to people who buy more anyway. Then you measure the difference between the people, not between the ads. Source: book, chapter 4.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-36"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Children with bigger feet read better. What is the most likely explanation?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Age causes both"
+        },
+        {
+          "id": "b",
+          "label": "Reading makes feet grow"
+        },
+        {
+          "id": "c",
+          "label": "It is a mistake in the data"
+        },
+        {
+          "id": "d",
+          "label": "Big feet help with reading"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "This is a third factor: C causes A and B. Always check three ways: A causes B, B causes A, or C causes both. Source: book, chapter 4, on correlation and causation; the example is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-37"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "One firm said that the Twitter brand was worth 3.9 billion dollars. Others said up to 20 billion. What does the book want to show?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "An exact number can hide a lot of uncertainty"
+        },
+        {
+          "id": "b",
+          "label": "Brands have no value"
+        },
+        {
+          "id": "c",
+          "label": "One firm lied"
+        },
+        {
+          "id": "d",
+          "label": "A brand is always worth less than people think"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Expect a range and ask how it was made. The trap of this chapter is: analysts should give exact numbers. Source: book, chapter 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-38"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "When is a precise number useful, according to the book?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Always, because a range shows that you are not sure"
+        },
+        {
+          "id": "b",
+          "label": "To convince people; a range is better to understand"
+        },
+        {
+          "id": "c",
+          "label": "Only in the title of a chart"
+        },
+        {
+          "id": "d",
+          "label": "Never, numbers are always wrong"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "So be careful when somebody convinces you with a very exact number. Ask for the range behind it. Source: book, chapter 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-39"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "You divide customers into 'Savers' and 'Spenders'. People now think that all Savers are the same. What is this effect?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Lift"
+        },
+        {
+          "id": "b",
+          "label": "Amplification"
+        },
+        {
+          "id": "c",
+          "label": "Compression"
+        },
+        {
+          "id": "d",
+          "label": "Causation"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Compression makes the differences inside a group look smaller. Amplification makes the differences between groups look bigger. Giving names to groups causes both. Source: book, chapter 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-40"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A segment must be valid and useful. When is it useful?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The groups have nice names"
+        },
+        {
+          "id": "b",
+          "label": "There are at least ten groups, so you have enough choice for a nice chart"
+        },
+        {
+          "id": "c",
+          "label": "The groups have the same size"
+        },
+        {
+          "id": "d",
+          "label": "The groups behave differently in a way that matters for your decision"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Valid means that the difference is real. A real difference that changes nothing in your choice is still not useful. Source: book, chapter 5.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-41"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "A company uses NPS because all other companies use it. What does the book call this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The base case"
+        },
+        {
+          "id": "b",
+          "label": "The halo effect"
+        },
+        {
+          "id": "c",
+          "label": "The London Whale"
+        },
+        {
+          "id": "d",
+          "label": "The metric bandwagon"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Ask first which decision the number helps with. Another example in the chapter: a brand survey in about a dozen countries that nobody used. Source: book, chapter 6.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-42"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Decision = 1, Question = 2, Data = 1. What is the score, and what does it mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "1.3: take the average"
+        },
+        {
+          "id": "b",
+          "label": "0: do not do it, because one part is too low"
+        },
+        {
+          "id": "c",
+          "label": "2: there may be value, because no part is zero"
+        },
+        {
+          "id": "d",
+          "label": "4: always do it"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You multiply: 1 x 2 x 1 = 2. The highest score is 8. With one zero, the total is zero and you stop. Source: book, chapter 6, p. 84-87.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-43"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Neptune was found with better data. Mercury's strange orbit was explained by Einstein. What is the lesson?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Sometimes you need better thinking, not more data"
+        },
+        {
+          "id": "b",
+          "label": "Old data is worthless"
+        },
+        {
+          "id": "c",
+          "label": "Planets are easy to predict"
+        },
+        {
+          "id": "d",
+          "label": "More data always gives the answer in the end"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "The book uses it to show what people add to machines: new questions and options, and responsibility. Source: book, conclusion, p. 91.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 2,
+      "id": "q-44"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Open question: members who use the gym app stay longer. The director wants everybody on the app. Explain the mistake, and say what you would do.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "The director thinks that the app causes people to stay. But it is only a correlation. Motivated members may use the app and also stay, so motivation can cause both. I would give the app to a random half of the new members and compare after six months. More data from the same app does not solve it, because that is the Big Data fallacy.",
+      "explanation": "A full answer names the concept (correlation is not causation), gives a third factor, and proposes a random experiment. Source: book, chapter 4; the case is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997133"
+      ],
+      "level": 3,
+      "id": "q-45"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What do you do in step 2 of reading a chart, the axes?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look for the highest and lowest value on the chart"
+        },
+        {
+          "id": "b",
+          "label": "Tell the story"
+        },
+        {
+          "id": "c",
+          "label": "Write a new title"
+        },
+        {
+          "id": "d",
+          "label": "Say what is on X and on Y, with the units"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "If an axis has no name, find the unit in the title and say that you did so. Source: slides Reading charts, slides 5 to 9.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137"
+      ],
+      "level": 1,
+      "id": "q-46"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "In a bubble chart, each circle is a country and the size is the population. In which step do you say this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Step 6, story"
+        },
+        {
+          "id": "b",
+          "label": "Step 3, chart"
+        },
+        {
+          "id": "c",
+          "label": "Step 1, title"
+        },
+        {
+          "id": "d",
+          "label": "Step 4, trends and deviations"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "In step 3 you explain what one line, bar, dot or circle stands for. Only then you can look for patterns. Source: slides Reading charts, slides 5 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137"
+      ],
+      "level": 2,
+      "id": "q-47"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "You write: 'Why did sales fall in May? I would like to see the numbers per shop.' Which step is this?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Step 4, trends and deviations"
+        },
+        {
+          "id": "b",
+          "label": "Step 2, axis"
+        },
+        {
+          "id": "c",
+          "label": "Step 5, questions"
+        },
+        {
+          "id": "d",
+          "label": "Step 6, story"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Step 5 is about what is missing and what you want to know next. The fall in May itself is step 4. Source: slides Reading charts, slides 5 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137"
+      ],
+      "level": 2,
+      "id": "q-48"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Write the six steps for this chart: a line chart with the title 'Bike rentals in Ghent (x 1,000), 2020 to 2025'. The line goes 40, 55, 70, 90, 60, 95.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Title: bike rentals in Ghent, in thousands, for six years. Axis: X shows the years 2020 to 2025, Y shows the rentals in thousands. Chart: each point is the total of one year. Trends and deviations: rentals more than double, from 40,000 to 95,000, but 2024 falls to 60,000. Questions: what happened in 2024, such as bad weather, a higher price or missing data? How many bikes were there? Story: more and more people rent a bike in Ghent. The drop in 2024 was temporary, and in 2025 rentals were higher than ever.",
+      "explanation": "Start each part with the name of the step, as in the solutions on Canvas. Do not give a reason as a fact: the chart does not say why 2024 was lower. The chart is invented. Source: slides Reading charts, slides 5 to 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997137",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3997140"
+      ],
+      "level": 3,
+      "id": "q-49"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "What does MoM +3% mean on a dashboard for June?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "3% more than June last year"
+        },
+        {
+          "id": "b",
+          "label": "3% of the yearly target"
+        },
+        {
+          "id": "c",
+          "label": "3% more since 1 January"
+        },
+        {
+          "id": "d",
+          "label": "3% more than in May"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "MoM is month over month. YoY compares with the same period last year. YTD counts from 1 January until now. Source: slides Navigating dashboards, slides 14 and 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+      ],
+      "level": 2,
+      "id": "q-50"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Why use 'rolling 12 months' and not only the last month?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "It always covers all seasons, so one strong month does not mislead you"
+        },
+        {
+          "id": "b",
+          "label": "It uses less data"
+        },
+        {
+          "id": "c",
+          "label": "It removes all mistakes"
+        },
+        {
+          "id": "d",
+          "label": "It shows only this year, so old and wrong data has no influence"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Each month, the newest month comes in and the oldest goes out. So you compare a full year with a full year. Source: slides Navigating dashboards, slides 14 and 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+      ],
+      "level": 2,
+      "id": "q-51"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "How do you choose two countries in a slicer?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Double-click one of them"
+        },
+        {
+          "id": "b",
+          "label": "Open two dashboards"
+        },
+        {
+          "id": "c",
+          "label": "Type them in the title"
+        },
+        {
+          "id": "d",
+          "label": "Hold Ctrl and click both"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "A slicer is a filter that you see on the page. A normal click usually keeps only the last one. Source: slides Navigating dashboards, slides 5 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+      ],
+      "level": 1,
+      "id": "q-52"
+    },
+    {
+      "topicId": "t-2",
+      "prompt": "Your answer from the dashboard is much too low, but you clicked the right year. What do you check first?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "If the computer is fast enough"
+        },
+        {
+          "id": "b",
+          "label": "If the title is correct"
+        },
+        {
+          "id": "c",
+          "label": "If an old filter is still on"
+        },
+        {
+          "id": "d",
+          "label": "If the colours are the same"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "A filter from the last question stays on until you remove it. Also look at the unit: thousands or millions? Source: slides Navigating dashboards, slides 5 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4040370"
+      ],
+      "level": 2,
+      "id": "q-53"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A shop writes: 'Was €200, now €120.' You think €120 is cheap, but you never checked the normal price. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Endowment effect"
+        },
+        {
+          "id": "b",
+          "label": "Anchoring"
+        },
+        {
+          "id": "c",
+          "label": "Authority"
+        },
+        {
+          "id": "d",
+          "label": "Outcome bias"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "The first number pulls your judgement. In a salary talk it works the same way: the first number counts most. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-54"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "The CEO likes the blue design, so the whole team now says that blue is best. Nobody looks at the test results. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Halo effect"
+        },
+        {
+          "id": "b",
+          "label": "Negativity bias"
+        },
+        {
+          "id": "c",
+          "label": "Anchoring"
+        },
+        {
+          "id": "d",
+          "label": "Authority bias"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "You believe it because an important person says it. With the halo effect, you trust a good impression, not a position. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-55"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "After news about a plane crash, Ana takes the car because 'flying is dangerous'. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bandwagon effect"
+        },
+        {
+          "id": "b",
+          "label": "Confirmation bias"
+        },
+        {
+          "id": "c",
+          "label": "Availability heuristic"
+        },
+        {
+          "id": "d",
+          "label": "Outcome bias"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "What you remember easily seems common. The news is full of the crash, but not of all the safe flights. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-56"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Everybody in class buys the same expensive headphones, so Sam buys them too. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Bandwagon effect"
+        },
+        {
+          "id": "b",
+          "label": "Authority bias"
+        },
+        {
+          "id": "c",
+          "label": "False consensus effect"
+        },
+        {
+          "id": "d",
+          "label": "Endowment effect"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Sam copies the others. With false consensus it is the other way: you think that others are like you. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-57"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A manager believes the new app is great. They ask only happy customers for feedback. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dunning-Kruger effect"
+        },
+        {
+          "id": "b",
+          "label": "Confirmation bias"
+        },
+        {
+          "id": "c",
+          "label": "Halo effect"
+        },
+        {
+          "id": "d",
+          "label": "Availability heuristic"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You look only for proof that you are right. The slides advise: look for evidence against your idea. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-58"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Joris watched two videos about investing and now gives everybody advice as an expert. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Dunning-Kruger effect"
+        },
+        {
+          "id": "b",
+          "label": "Anchoring"
+        },
+        {
+          "id": "c",
+          "label": "Authority bias"
+        },
+        {
+          "id": "d",
+          "label": "Negativity bias"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "With little knowledge, you do not see what you don't know. With more knowledge, people often become more careful. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-59"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Lina wants €150 for her old bike. For the same bike of somebody else she would pay €80. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Anchoring"
+        },
+        {
+          "id": "b",
+          "label": "Endowment effect"
+        },
+        {
+          "id": "c",
+          "label": "Halo effect"
+        },
+        {
+          "id": "d",
+          "label": "Outcome bias"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Something seems worth more because it is yours. The sign: the selling price is higher than what you would pay. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-60"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A team wins each time the coach wears a red scarf. Now the coach always wears it. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Confirmation bias"
+        },
+        {
+          "id": "b",
+          "label": "Bandwagon effect"
+        },
+        {
+          "id": "c",
+          "label": "Illusory correlation"
+        },
+        {
+          "id": "d",
+          "label": "Authority bias"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "You see a link between two things that have nothing to do with each other. Lucky objects are the classic example. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-61"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A restaurant has 95 good reviews and 2 bad ones. The owner can think only of the 2 bad ones. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "False consensus effect"
+        },
+        {
+          "id": "b",
+          "label": "Outcome bias"
+        },
+        {
+          "id": "c",
+          "label": "Availability heuristic"
+        },
+        {
+          "id": "d",
+          "label": "Negativity bias"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "One bad thing weighs more than many good things. Looking at the numbers helps: 95 of 97. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 1,
+      "id": "q-62"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "A project had a careful plan, but a storm destroyed the building site. The board calls it 'a stupid decision'. Which bias?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Confirmation bias"
+        },
+        {
+          "id": "b",
+          "label": "Negativity bias"
+        },
+        {
+          "id": "c",
+          "label": "Anchoring"
+        },
+        {
+          "id": "d",
+          "label": "Outcome bias"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "They judge the decision by how it ended, and not by what was known at that time. A post-mortem should look at how the decision was made. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-63"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Which actions help against biases, according to the slides? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "Look back at how you decided"
+        },
+        {
+          "id": "b",
+          "label": "Think in probabilities"
+        },
+        {
+          "id": "c",
+          "label": "Look for evidence against your idea"
+        },
+        {
+          "id": "d",
+          "label": "Decide as fast as you can"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "c"
+      ],
+      "explanation": "Take your time and know your emotions. A bias works without you noticing, so you need a fixed habit to catch it. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-64"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "Open question: explain the difference between bandwagon and false consensus, and between authority and halo. Give one short example each.",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "Bandwagon: I do it because the others do it, for example I buy the phone that everybody has. False consensus: I think that others are like me, for example 'everyone finds this film boring'. Authority: I believe it because of the position of the person, for example the director says it. Halo: one good quality makes everything look good, for example a friendly seller must also be honest.",
+      "explanation": "These two pairs are the easiest to mix up. A trick: bandwagon is 'I copy them', false consensus is 'I think they copy me'. Source: slides Biases, slides 7 to 15.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117"
+      ],
+      "level": 2,
+      "id": "q-65"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Codes are in A2:A50 and prices in B2:B50. Which formula finds the price of code P12?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "=XLOOKUP(\"P12\", B2:B50, A2:A50)"
+        },
+        {
+          "id": "b",
+          "label": "=IF(A2:A50, \"P12\", B2:B50)"
+        },
+        {
+          "id": "c",
+          "label": "=XLOOKUP(\"P12\", A2:A50, B2:B50)"
+        },
+        {
+          "id": "d",
+          "label": "=SUMIF(B2:B50, \"P12\", A2:A50)"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "The order is: what, where, give back. XLOOKUP stops at the first match and does not add up. Source: Canvas, Xlookup If.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055394"
+      ],
+      "level": 2,
+      "id": "q-66"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A table gives the discount from 0, 100 and 500 pieces. A customer orders 340 pieces. Which match mode in XLOOKUP gives the discount for 100?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "-1: exact match or the next smaller"
+        },
+        {
+          "id": "b",
+          "label": "1: exact match or the next larger"
+        },
+        {
+          "id": "c",
+          "label": "0: exact match"
+        },
+        {
+          "id": "d",
+          "label": "2: text with a star"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "340 is not in the list, so exact match gives an error. The next smaller value is 100. This is also how you look up a grade or a tax group. Source: Canvas, Xlookup If.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055394"
+      ],
+      "level": 3,
+      "id": "q-67"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What is the right order in SUMIFS?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Condition 1, where 1, what to add"
+        },
+        {
+          "id": "b",
+          "label": "What to add, condition 1, where 1, condition 2, where 2"
+        },
+        {
+          "id": "c",
+          "label": "Where 1, condition 1, what to add"
+        },
+        {
+          "id": "d",
+          "label": "What to add, where 1, condition 1, where 2, condition 2"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "In SUMIF, 'what to add' comes last. In SUMIFS it comes first. This change is a common mistake. Source: Canvas, Countif Sumif.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055393"
+      ],
+      "level": 2,
+      "id": "q-68"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You want to know how many orders are higher than 50. The amounts are in C2:C80. Which formula?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "=COUNTIF(C2:C80, \">50\")"
+        },
+        {
+          "id": "b",
+          "label": "=COUNTIF(C2:C80, >50)"
+        },
+        {
+          "id": "c",
+          "label": "=SUMIF(C2:C80, \">50\")"
+        },
+        {
+          "id": "d",
+          "label": "=IF(C2:C80 > 50, 1)"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "COUNTIF counts rows, SUMIF adds numbers. A comparison goes between quotes. Source: Canvas, Countif Sumif.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055393"
+      ],
+      "level": 1,
+      "id": "q-69"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You copy =SUMIF(A2:A90, E2, B2:B90) down, and the lower results are wrong. What did you forget?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "To put E2 between quotes and the ranges between brackets"
+        },
+        {
+          "id": "b",
+          "label": "To sort the list"
+        },
+        {
+          "id": "c",
+          "label": "To fix the ranges with F4: $A$2:$A$90 and $B$2:$B$90"
+        },
+        {
+          "id": "d",
+          "label": "To use COUNTIF"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "Without the dollar signs the ranges move down too: A3:A91, then A4:A92. E2 must move, so it has no dollar signs. Source: Canvas, Countif Sumif.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055393"
+      ],
+      "level": 2,
+      "id": "q-70"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A student passes with at least 10 for the exam AND at least 8 for the project. Which formula is right?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "=IF(B2>=10, C2>=8, \"Pass\")"
+        },
+        {
+          "id": "b",
+          "label": "=AND(IF(B2>=10), IF(C2>=8))"
+        },
+        {
+          "id": "c",
+          "label": "=IF(OR(B2>=10, C2>=8), \"Pass\", \"Fail\")"
+        },
+        {
+          "id": "d",
+          "label": "=IF(AND(B2>=10, C2>=8), \"Pass\", \"Fail\")"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "AND needs every test to be true. OR needs only one, so then a student with 3 for the exam could still pass. Source: Canvas, Xlookup If.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055394"
+      ],
+      "level": 2,
+      "id": "q-71"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Your tests count 20% each and the exam 60%. You have 4/20 and 12/20. You want 10/20 in total. What do you use to find the exam grade you need?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "SUMIF on the grades"
+        },
+        {
+          "id": "b",
+          "label": "Goal seek: set the total to 10 by changing the exam cell"
+        },
+        {
+          "id": "c",
+          "label": "A pivot table on the grades"
+        },
+        {
+          "id": "d",
+          "label": "A data table with the two tests as inputs and the total in the corner"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "You know the result and look for one input. The answer is 11.3, because 0.2 x 4 + 0.2 x 12 = 3.2, and 6.8 / 0.6 = 11.3. Source: Canvas, Goal seek (and Solver).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047053"
+      ],
+      "level": 2,
+      "id": "q-72"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "In goal seek, what may NOT be in the 'By changing cell'?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A number"
+        },
+        {
+          "id": "b",
+          "label": "A percentage"
+        },
+        {
+          "id": "c",
+          "label": "An empty value"
+        },
+        {
+          "id": "d",
+          "label": "A formula"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Excel must be able to type a new number there. The 'Set cell' is the opposite: it must hold a formula. For a percentage, type 8% and not 8. Source: Canvas, Goal seek (and Solver).",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047053"
+      ],
+      "level": 2,
+      "id": "q-73"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "What stands in the top-left corner of a data table with two inputs?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "A link to the cell with the result"
+        },
+        {
+          "id": "b",
+          "label": "The title"
+        },
+        {
+          "id": "c",
+          "label": "The lowest value of the first input"
+        },
+        {
+          "id": "d",
+          "label": "Nothing, it stays empty"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Excel uses that formula for every combination. If the corner is empty, the table cannot calculate. Source: Canvas, Scenarios in data tables.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047054"
+      ],
+      "level": 2,
+      "id": "q-74"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You want to know the profit for 5 prices and 6 quantities at once. Which tool?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "XLOOKUP"
+        },
+        {
+          "id": "b",
+          "label": "A data table"
+        },
+        {
+          "id": "c",
+          "label": "Goal seek"
+        },
+        {
+          "id": "d",
+          "label": "A slicer"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "A data table shows many scenarios: here 30 results. Goal seek gives one input for one result. Source: Canvas, Scenarios in data tables.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047054"
+      ],
+      "level": 2,
+      "id": "q-75"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "A pivot table shows the total salary per department. You need the average. What do you change?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The source data"
+        },
+        {
+          "id": "b",
+          "label": "The rows"
+        },
+        {
+          "id": "c",
+          "label": "The value settings: from Sum to Average"
+        },
+        {
+          "id": "d",
+          "label": "The filter: from All to one department"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "In the same settings you can show a value as % of the total. Double-click a number to see the rows behind it. Source: Canvas, Pivot tables & charts.xlsx.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055395"
+      ],
+      "level": 2,
+      "id": "q-76"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why is =B2*0.21 worse than =B2*$F$1 with 21% in F1?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The first formula is slower"
+        },
+        {
+          "id": "b",
+          "label": "If the rate changes, you must find and change every formula"
+        },
+        {
+          "id": "c",
+          "label": "The first formula rounds the VAT, so it gives another result"
+        },
+        {
+          "id": "d",
+          "label": "Excel cannot calculate with 0.21"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Put numbers in cells with a name next to them, and refer to the cell. If you must type a number, write where it comes from. Source: Canvas, good habits in Excel.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045124"
+      ],
+      "level": 1,
+      "id": "q-77"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Why do the course pages say: keep a copy of the original data?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Excel deletes old files"
+        },
+        {
+          "id": "b",
+          "label": "The law asks for two copies"
+        },
+        {
+          "id": "c",
+          "label": "Excel deletes old data after a while, and a copy stops that from happening"
+        },
+        {
+          "id": "d",
+          "label": "You can go back when you make a mistake, and check what you changed"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Clean the data in another sheet. Give each table a title and each sheet a name. Source: Canvas, good habits in Excel.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045125",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045122"
+      ],
+      "level": 2,
+      "id": "q-78"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "You ask an AI chat to add up 300 numbers. What does the course advise?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Ask the same question three times"
+        },
+        {
+          "id": "b",
+          "label": "Trust the answer when it is the same two times in a row"
+        },
+        {
+          "id": "c",
+          "label": "Let it make a formula or code, and calculate in Excel or Python"
+        },
+        {
+          "id": "d",
+          "label": "Ask it to be careful"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "AI is good with language and weak with numbers. A formula can be checked and explained. Source: Canvas, AI and numbers.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4047057"
+      ],
+      "level": 2,
+      "id": "q-79"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "Do it on paper: you get a list with columns Date, Country, Product, Amount. The question is: 'What was the total amount per product per month, only for Belgium?' How do you build the pivot table?",
+      "type": "freeText",
+      "options": [],
+      "correctOptionIds": [],
+      "sampleAnswer": "I click in the list and choose Insert, PivotTable. Amount goes to Values, as a sum. Product goes to Rows. Date goes to Columns, grouped by month. Country goes to Filter, and there I choose Belgium. At the end I check one number with a SUMIFS on the list.",
+      "explanation": "Read the question word by word: 'total amount' is Values, 'per' is Rows or Columns, 'only' is Filter. Source: Canvas, Pivot tables & charts.xlsx; the list is invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4055395"
+      ],
+      "level": 3,
+      "id": "q-80"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "What do you decide first when you make a storyboard?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Which colours you use"
+        },
+        {
+          "id": "b",
+          "label": "Who the audience is, and what they must do or know"
+        },
+        {
+          "id": "c",
+          "label": "How many charts you have, and which colours you use"
+        },
+        {
+          "id": "d",
+          "label": "Which program you open"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Only then you choose the visuals. The more senior the audience, the less content you show. Source: slides Story board.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4058305"
+      ],
+      "level": 2,
+      "id": "q-81"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which three parts does a good story have?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Characters, a challenge, a clear outcome"
+        },
+        {
+          "id": "b",
+          "label": "Red, green, blue"
+        },
+        {
+          "id": "c",
+          "label": "All the data, a table, and a summary at the end"
+        },
+        {
+          "id": "d",
+          "label": "A title, a table, a source"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Numbers alone are no story. Compare the actual numbers with the past or with the budget, so that people see if it is good or bad. Source: slides Story board.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4058305"
+      ],
+      "level": 2,
+      "id": "q-82"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Sales went up by 10%. The price went up by 12%. What do you tell the audience?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The customers are happier"
+        },
+        {
+          "id": "b",
+          "label": "The price has no influence"
+        },
+        {
+          "id": "c",
+          "label": "The customers bought 10% more pieces than before"
+        },
+        {
+          "id": "d",
+          "label": "The price rise explains it; fewer pieces were sold"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "Split a change into price and quantity. 1.10 / 1.12 = 0.98, so about 2% fewer pieces. Source: slides Story board; the numbers are invented.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4058305"
+      ],
+      "level": 2,
+      "id": "q-83"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "In a mind map for this course, what do red and green mean?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Red for risks and negative things, green for positive things"
+        },
+        {
+          "id": "b",
+          "label": "They have no meaning"
+        },
+        {
+          "id": "c",
+          "label": "Red for finished, green for to do"
+        },
+        {
+          "id": "d",
+          "label": "Red for things to do today, green for things that are finished"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "Use key words, no full sentences, and lines between topics that belong together. Draw it by hand. Source: slides Biases, slide 17; slides Mind maps.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/54687/modules/items/4045117",
+        "https://thomasmore.instructure.com/courses/54687/modules/items/3999822"
+      ],
+      "level": 1,
+      "id": "q-84"
     }
   ],
   "notes": []

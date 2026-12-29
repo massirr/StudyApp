@@ -1317,6 +1317,42 @@
       },
       "level": 2,
       "id": "q-32"
+    },
+    {
+      "topicId": "t-3",
+      "prompt": "You push twice to the same branch. The first run is still busy. What happens?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Both runs continue"
+        },
+        {
+          "id": "b",
+          "label": "The second run is refused"
+        },
+        {
+          "id": "c",
+          "label": "The first run is cancelled and the second one runs"
+        },
+        {
+          "id": "d",
+          "label": "Runs of all branches are cancelled"
+        }
+      ],
+      "correctOptionIds": [
+        "c"
+      ],
+      "explanation": "There is one run per group at a time. The group name has the workflow and the branch, so other branches are not touched. The older result is no longer useful, and this saves CI minutes. Source: lecture 10, page 37.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076807"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "concurrency:\n  group: ${{ github.workflow }}-${{ github.ref }}\n  cancel-in-progress: true"
+      },
+      "level": 1,
+      "id": "q-33"
     }
   ],
   "notes": []

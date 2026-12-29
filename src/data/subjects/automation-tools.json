@@ -808,6 +808,40 @@
       ],
       "level": 1,
       "id": "q-19"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "What belongs in an opportunity log? Choose all that apply.",
+      "type": "multiple",
+      "options": [
+        {
+          "id": "a",
+          "label": "How often the task happens"
+        },
+        {
+          "id": "b",
+          "label": "How many minutes it takes"
+        },
+        {
+          "id": "c",
+          "label": "The password of the system that is used"
+        },
+        {
+          "id": "d",
+          "label": "What a mistake costs"
+        }
+      ],
+      "correctOptionIds": [
+        "a",
+        "b",
+        "d"
+      ],
+      "explanation": "The log lists the candidates and scores them, so that you can defend your number one with facts. How clear the rules are is a useful fourth column. Passwords never belong in a list like this. Source: Canvas, course overview, pages 23 and 24, names the log; the columns come from your method page.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-20"
     }
   ],
   "notes": []

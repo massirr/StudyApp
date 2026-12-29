@@ -1244,6 +1244,42 @@
       ],
       "level": 2,
       "id": "q-30"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The ConfigMap is called app-config. The Pod does not start: configmap \"settings\" not found. What do you change?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "The mountPath"
+        },
+        {
+          "id": "b",
+          "label": "The name under volumeMounts"
+        },
+        {
+          "id": "c",
+          "label": "The name of the container"
+        },
+        {
+          "id": "d",
+          "label": "The name under configMap, to app-config"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "There are two different names. The volume name connects volumes and volumeMounts, so those two must be the same. The name under configMap is the real object in the cluster. Source: lecture 9, pages 28 and 29.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "containers:\n  - name: api\n    volumeMounts:\n      - name: settings\n        mountPath: /etc/config\nvolumes:\n  - name: settings\n    configMap:\n      name: settings"
+      },
+      "level": 3,
+      "id": "q-31"
     }
   ],
   "notes": []

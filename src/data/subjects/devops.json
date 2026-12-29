@@ -1175,6 +1175,43 @@
       },
       "level": 3,
       "id": "q-28"
+    },
+    {
+      "topicId": "t-4",
+      "prompt": "The app in the container listens on port 80. Which value must be 80?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "targetPort"
+        },
+        {
+          "id": "b",
+          "label": "port"
+        },
+        {
+          "id": "c",
+          "label": "nodePort"
+        },
+        {
+          "id": "d",
+          "label": "All three"
+        }
+      ],
+      "correctOptionIds": [
+        "a"
+      ],
+      "explanation": "targetPort is the port of the container. port is the port of the Service inside the cluster. nodePort is the door on the node for traffic from outside. If you leave out targetPort, it is the same as port. Sources: lecture 8, page 20; the ports in TaskFlow task 14.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796",
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+      ],
+      "codeSnippet": {
+        "language": "yaml",
+        "code": "type: NodePort\nports:\n  - port: 8080\n    targetPort: ___\n    nodePort: 30080"
+      },
+      "level": 1,
+      "id": "q-29"
     }
   ],
   "notes": []

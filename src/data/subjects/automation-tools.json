@@ -743,6 +743,38 @@
       ],
       "level": 2,
       "id": "q-17"
+    },
+    {
+      "topicId": "t-1",
+      "prompt": "Every automation has the same shape. What is the right order?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "Get the data, trigger, do, decide, result"
+        },
+        {
+          "id": "b",
+          "label": "Trigger, get the data, decide, do, result"
+        },
+        {
+          "id": "c",
+          "label": "Decide, trigger, do, get the data, result"
+        },
+        {
+          "id": "d",
+          "label": "Trigger, do, decide, get the data, result"
+        }
+      ],
+      "correctOptionIds": [
+        "b"
+      ],
+      "explanation": "Something happens, you get the data, you apply the rules, you do the action, and there is a result. No person does each step. In the exam you can use these five words to describe any workflow. Source: Canvas, course overview, page 11.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55104/modules/items/4020877"
+      ],
+      "level": 1,
+      "id": "q-18"
     }
   ],
   "notes": []

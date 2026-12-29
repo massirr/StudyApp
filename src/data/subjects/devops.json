@@ -175,6 +175,44 @@
       ],
       "studyOrder": 5,
       "id": "t-5"
+    },
+    {
+      "slug": "how-kubernetes-works",
+      "title": "How Kubernetes works",
+      "summary": "Who does what in the cluster, how a request travels, and what to run when something fails.",
+      "subtopics": [
+        {
+          "id": "parts",
+          "title": "Parts of the cluster",
+          "summary": "The control plane decides, the worker nodes run the containers."
+        },
+        {
+          "id": "operate",
+          "title": "Change and debug",
+          "summary": "Apply, restart, scale, and read the status and events."
+        },
+        {
+          "id": "local",
+          "title": "Local clusters",
+          "summary": "Docker Desktop, kind and minikube, and how your image gets in."
+        }
+      ],
+      "sourceLinks": [
+        {
+          "label": "Canvas: lecture 8, Kubernetes basics",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+        },
+        {
+          "label": "Canvas: lecture 9, Services and configuration",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4076605"
+        },
+        {
+          "label": "Canvas: TaskFlow task 14, Kubernetes",
+          "url": "https://thomasmore.instructure.com/courses/55415/modules/items/4066795"
+        }
+      ],
+      "studyOrder": 0,
+      "id": "t-6"
     }
   ],
   "questions": [

@@ -939,6 +939,38 @@
       ],
       "level": 1,
       "id": "q-21"
+    },
+    {
+      "topicId": "t-6",
+      "prompt": "Which part of Kubernetes chooses the node (machine) for a new Pod?",
+      "type": "single",
+      "options": [
+        {
+          "id": "a",
+          "label": "etcd"
+        },
+        {
+          "id": "b",
+          "label": "kubelet"
+        },
+        {
+          "id": "c",
+          "label": "kube-proxy"
+        },
+        {
+          "id": "d",
+          "label": "Scheduler"
+        }
+      ],
+      "correctOptionIds": [
+        "d"
+      ],
+      "explanation": "The scheduler chooses the node. etcd stores the state of the cluster. The kubelet makes sure the containers run on its node. kube-proxy sends network traffic to the right containers. Source: lecture 8, pages 11 and 12.",
+      "sourceUrls": [
+        "https://thomasmore.instructure.com/courses/55415/modules/items/4066796"
+      ],
+      "level": 1,
+      "id": "q-22"
     }
   ],
   "notes": []
